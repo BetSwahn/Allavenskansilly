@@ -1,0 +1,17 @@
+async function init() {
+    populateTeamDropdown();
+
+    try {
+        // Lägger till tidsstämpel i URL:en så webbläsaren aldrig visar gammal cachad data
+        const response = await fetch('silly.json?t=' + new Date().getTime());
+        const data = await response.json();
+        allItems = data.items || [];
+        document.getElementById('last-updated').textContent = `Uppdaterad: ${data.last_updated}`;
+    } catch (err) {
+        console.error("Kunde inte ladda silly.json", err);
+        document.getElementById('last-updated').textContent = "Väntar på första körningen...";
+    }
+
+    renderFeed();
+    setupEventListeners();
+}
