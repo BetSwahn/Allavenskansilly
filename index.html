@@ -21,8 +21,6 @@
 
             --status-rumor-bg: rgba(245, 158, 11, 0.15);
             --status-rumor-text: #fbbf24;
-            --status-bid-bg: rgba(59, 130, 246, 0.15);
-            --status-bid-text: #60a5fa;
             --status-done-bg: rgba(16, 185, 129, 0.15);
             --status-done-text: #34d399;
         }
@@ -48,7 +46,7 @@
             position: sticky;
             top: 0;
             z-index: 100;
-            backdrop-filter: blur: 12px;
+            backdrop-filter: blur(12px);
         }
 
         .container {
@@ -141,7 +139,7 @@
 
         .status-pills {
             display: flex;
-            gap: 0.4rem;
+            gap: 0.45rem;
             overflow-x: auto;
             padding-bottom: 0.25rem;
             scrollbar-width: none;
@@ -152,9 +150,9 @@
             background: transparent;
             border: 1px solid var(--border-color);
             color: var(--text-secondary);
-            padding: 0.35rem 0.85rem;
+            padding: 0.4rem 0.95rem;
             border-radius: 999px;
-            font-size: 0.8rem;
+            font-size: 0.82rem;
             font-weight: 600;
             cursor: pointer;
             white-space: nowrap;
@@ -241,7 +239,6 @@
         }
 
         .badge-rumor { background: var(--status-rumor-bg); color: var(--status-rumor-text); }
-        .badge-bid   { background: var(--status-bid-bg); color: var(--status-bid-text); }
         .badge-done  { background: var(--status-done-bg); color: var(--status-done-text); }
 
         .card-title {
@@ -337,10 +334,8 @@
                 </div>
 
                 <div class="status-pills" id="status-filters">
-                    <button class="pill active" data-status="ALL">Alla viskningar</button>
-                    <button class="pill" data-status="RUMOR">👀 Rykten</button>
-                    <button class="pill" data-status="BID">💰 Bud / Förhandling</button>
-                    <button class="pill" data-status="DONE">✅ Klara övergångar</button>
+                    <button class="pill active" data-tab="ALL">Alla viskningar</button>
+                    <button class="pill" data-tab="DONE">✅ Klara övergångar</button>
                 </div>
             </div>
         </div>
@@ -349,7 +344,7 @@
     <main class="container">
         <div class="stats-bar">
             <span id="result-count">Visar 0 viskningar</span>
-            <span>Sorterat: Senaste först</span>
+            <span id="sort-info">Sorterat: Senaste först</span>
         </div>
 
         <div class="feed" id="news-feed"></div>
@@ -365,14 +360,8 @@
 
         let allItems = [];
         let currentTeam = "ALL";
-        let currentStatus = "ALL";
+        let currentTab = "ALL";
         let searchQuery = "";
-
-        const statusMap = {
-            "RUMOR": { label: "Rykte", class: "badge-rumor" },
-            "BID":   { label: "Bud / Nära", class: "badge-bid" },
-            "DONE":  { label: "Klar", class: "badge-done" }
-        };
 
         async function init() {
             populateTeamDropdown();
@@ -421,7 +410,7 @@
                 btn.addEventListener('click', (e) => {
                     document.querySelectorAll('.pill').forEach(b => b.classList.remove('active'));
                     e.target.classList.add('active');
-                    currentStatus = e.target.dataset.status;
+                    currentTab = e.target.dataset.tab;
                     renderFeed();
                 });
             });
@@ -430,31 +419,41 @@
         function renderFeed() {
             const feedEl = document.getElementById('news-feed');
             const countEl = document.getElementById('result-count');
+            const sortEl = document.getElementById('sort-info');
 
             const filtered = allItems.filter(item => {
                 const teams = Array.isArray(item.teams) ? item.teams : [];
                 const matchesTeam = currentTeam === "ALL" || teams.includes(currentTeam);
-                const matchesStatus = currentStatus === "ALL" || item.status === currentStatus;
+                const matchesTab = currentTab === "ALL" || item.status === "DONE";
+                const heading = item.display_title || item.title || "";
                 const matchesSearch = !searchQuery ||
+                    heading.toLowerCase().includes(searchQuery) ||
                     (item.title && item.title.toLowerCase().includes(searchQuery)) ||
                     (item.player && item.player.toLowerCase().includes(searchQuery)) ||
                     (item.source && item.source.toLowerCase().includes(searchQuery)) ||
                     teams.some(t => t.toLowerCase().includes(searchQuery));
 
-                return matchesTeam && matchesStatus && matchesSearch;
+                return matchesTeam && matchesTab && matchesSearch;
             });
 
-            countEl.textContent = `Visar ${filtered.length} ${filtered.length === 1 ? 'viskning' : 'viskningar'}`;
+            const labelWord = currentTab === "DONE" ? "klar övergång" : "viskning";
+            const labelWordPlural = currentTab === "DONE" ? "klara övergångar" : "viskningar";
+            countEl.textContent = `Visar ${filtered.length} ${filtered.length === 1 ? labelWord : labelWordPlural}`;
+            sortEl.textContent = currentTab === "DONE" ? "Lista: Klara övergångar" : "Sorterat: Senaste först";
 
             if (filtered.length === 0) {
-                feedEl.innerHTML = `<div class="empty-state">Inga rykten eller viskningar matchade din filtrering.</div>`;
+                feedEl.innerHTML = `<div class="empty-state">Inga träffar matchade din filtrering.</div>`;
                 return;
             }
 
             feedEl.innerHTML = filtered.map(item => {
-                const statusInfo = statusMap[item.status] || statusMap["RUMOR"];
+                const isDone = item.status === "DONE";
+                const statusLabel = isDone ? "Klar" : "Rykte";
+                const statusClass = isDone ? "badge-done" : "badge-rumor";
+
                 const teams = Array.isArray(item.teams) && item.teams.length > 0 ? item.teams : ["Allsvenskan"];
                 const teamBadges = teams.map(t => `<span class="team-tag">${t}</span>`).join('');
+                const displayTitle = item.display_title || item.title || "Utan rubrik";
 
                 const transferInfo = (item.from_club && item.to_club)
                     ? `<div class="transfer-route">
@@ -471,9 +470,9 @@
                     <article class="card">
                         <div class="card-top">
                             <div class="team-tags">${teamBadges}</div>
-                            <span class="badge ${statusInfo.class}">${statusInfo.label}</span>
+                            <span class="badge ${statusClass}">${statusLabel}</span>
                         </div>
-                        <a href="${safeLink}" target="_blank" rel="noopener" class="card-title">${item.title || 'Utan rubrik'}</a>
+                        <a href="${safeLink}" target="_blank" rel="noopener" class="card-title">${displayTitle}</a>
                         ${transferInfo}
                         <div class="card-footer">
                             <div>
