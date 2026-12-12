@@ -1,0 +1,36 @@
+name: Uppdatera Silly Season
+
+on:
+  schedule:
+    # Körs var 30:e minut dygnet runt
+    - cron: '*/30 * * * *'
+  # Gör att du även kan klicka "Run workflow" manuellt inne på GitHub
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-silly:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Hämta filer från repo
+        uses: actions/checkout@v4
+
+      - name: Installera Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Installera feedparser
+        run: pip install feedparser
+
+      - name: Kör insamlingsskriptet
+        run: python fetch_silly.py
+
+      - name: Spara uppdaterad silly.json
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add silly.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Uppdatera silly.json" && git push)
