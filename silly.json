@@ -1,7 +1,31 @@
 {
-  "last_updated": "2026-12-12 11:46",
-  "count": 47,
+  "last_updated": "2026-12-12 23:58",
+  "count": 54,
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQS3NOLWtIUnIxMWJ5b3ZlZDNSLXVQX2wyQmEzV3dRVjdEck9HallVSnF3TjVyMTNHU2hfSVJxeXpWUFNEN3J3X2tBd0REUXNHY3oxNmR2MEFsWW5YRXRka1NBcDhUUXRPeUNRaDh5bkNCYlhhR0dpemp0WjMwakIzR0I0WER2b05WeC1aSGdlWUpkcnc?oc=5",
+      "source": "Expressen",
+      "title": "Martin Plüss avslöjar 20 år senare: ”Fick kapa”",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQS3NOLWtIUnIxMWJ5b3ZlZDNSLXVQX2wyQmEzV3dRVjdEck9HallVSnF3TjVyMTNHU2hfSVJxeXpWUFNEN3J3X2tBd0REUXNHY3oxNmR2MEFsWW5YRXRka1NBcDhUUXRPeUNRaDh5bkNCYlhhR0dpemp0WjMwakIzR0I0WER2b05WeC1aSGdlWUpkcnc?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-12 20:31",
+      "timestamp": 1797107506.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSFdkanF3MEt5aGFNdGNzdThiNVBhOGdMdmVNYlNicDlxSWJnNk9kRHNCU2QyNlprV1o3SGp4b1Btbm1IYnNBcWY0RGhSeF96QmFqMjc2RW4wSlM5YTFtSEo0bm50RzRLRUtRdG5wZkhOSzlhQmJPNFRIM0M3ZVFUQjU0NVF6ZEZmTlpPMVJoUnBtUnhVMEFUemx6cHZOdHla?oc=5",
+      "source": "Expressen",
+      "title": "Lämnar i panik – tröstas av ikon",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSFdkanF3MEt5aGFNdGNzdThiNVBhOGdMdmVNYlNicDlxSWJnNk9kRHNCU2QyNlprV1o3SGp4b1Btbm1IYnNBcWY0RGhSeF96QmFqMjc2RW4wSlM5YTFtSEo0bm50RzRLRUtRdG5wZkhOSzlhQmJPNFRIM0M3ZVFUQjU0NVF6ZEZmTlpPMVJoUnBtUnhVMEFUemx6cHZOdHla?oc=5",
+      "status": "DONE",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-12 18:29",
+      "timestamp": 1797100155.0
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbzl5cGpLWWlKWGs1TEZrQ1dIZ0VXNTAzQnJLTVd2d09zWjBQLTN4YnZ6OUFSVDRNZnNvNHZzQnhSeVMxemdpTlQ0TWxKeHY2TUtjSGhJRVozeGdSeUVJSUNOUnVwaU55TGZ3UEdEek83OXQySTVwa0RrVDBMNng4TzBHNFg2VmkyYlplLW05TU9QYmVVOVFiQWJTNldsemVpTnliTGJrT0dJWWl5U0wzZjNOY3otb3R4dVE?oc=5",
       "source": "Expressen",
@@ -352,6 +376,18 @@
       "timestamp": 1796806673.0
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZm9ZZzk1YURwM0xZbWg2Yl80TnlnazF1SDg3SEF6SUNUbEx0cmQ0QVppdUlMRldQLWE0aVlETkhMb3BfMTcyRVlwbnA3Q29WLTRKakJMUmJqY0QzNTdtNk9XWVNDYjZJa2ltdnlHaHg1cUk5ekpDazFnVFVWSXFiOExKN2pxYWk3UjQ5YTVsU01RM05SUUdRTXk5djZOLXlXTzdQbQ?oc=5",
+      "source": "Sportbladet",
+      "title": "Guldtränaren lämnar Mjällby – ”med sorg i hjärtat”",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZm9ZZzk1YURwM0xZbWg2Yl80TnlnazF1SDg3SEF6SUNUbEx0cmQ0QVppdUlMRldQLWE0aVlETkhMb3BfMTcyRVlwbnA3Q29WLTRKakJMUmJqY0QzNTdtNk9XWVNDYjZJa2ltdnlHaHg1cUk5ekpDazFnVFVWSXFiOExKN2pxYWk3UjQ5YTVsU01RM05SUUdRTXk5djZOLXlXTzdQbQ?oc=5",
+      "status": "DONE",
+      "teams": [
+        "Mjällby AIF"
+      ],
+      "published": "2026-12-08 20:55",
+      "timestamp": 1796763308.0
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcFVPaF83UmFlZnIwekNNZ084X3FnLTdqbVYtOHhoUVlEOU13d3dhSi00eUI4cnU3SnIwc2hXWjhCbGZBbURWSkJyWTRjYWFTZVg0aHBzVFFzcTg2RUk2d29JYlVnWUZGOWgtRHpYWlZNX3c2Y0pzNWlwM1QzTGZyaXgzcWZWSHlEc3hoa1RLVzlfQXh6bDUw?oc=5",
       "source": "Sportbladet",
       "title": "Björklund skriver på nytt kontrakt med IFK Göteborg",
@@ -450,6 +486,18 @@
       "timestamp": 1796637097.0
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcll2R1RZbXRMYUl4VllVVU9DcUp4RGRQSjd6RTFZbDNQVzg1b1hfZ3gwSXNEbW0wVWI0T3F6Q2dETTlxMVNkaFlPZ0twbmRTa1VuSVdGeGxLWFV2QnhpN19qWWRIcEg2LWRHeVJWdFJwT1kzSV9hRmpUUGM4Wjd3elFiQXIyNkVTMVRrUlFCdHJoU2h5WGhtSA?oc=5",
+      "source": "Sportbladet",
+      "title": "Tillbaka i Sverige – klar för Hammarby",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcll2R1RZbXRMYUl4VllVVU9DcUp4RGRQSjd6RTFZbDNQVzg1b1hfZ3gwSXNEbW0wVWI0T3F6Q2dETTlxMVNkaFlPZ0twbmRTa1VuSVdGeGxLWFV2QnhpN19qWWRIcEg2LWRHeVJWdFJwT1kzSV9hRmpUUGM4Wjd3elFiQXIyNkVTMVRrUlFCdHJoU2h5WGhtSA?oc=5",
+      "status": "DONE",
+      "teams": [
+        "Hammarby"
+      ],
+      "published": "2026-12-07 08:06",
+      "timestamp": 1796630771.0
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSHBFSWhydkNpWmRjS3lnMFVvMk1vVDU0WWRGbVI4VHRad3ZJQWhmMS05eE44Ql9vZGh1X3AwaC11eW5KcWlaQWxuVkdjTmZXZTAzYnZabkJXTUhxczI3cUFpekdKTHdmeXJfaG05c0VlTWtjTU9semRQSTRyeTlKYUNUNDh0YWNSTHJraFZtQmk3dXRNVHRwWWROTGE5V290b3FST2JqcWtBNkk?oc=5",
       "source": "Expressen",
       "title": "”Ge honom ett livstidskontrakt” • Analysen efter Öis kvalrysare",
@@ -472,6 +520,18 @@
       ],
       "published": "2026-12-06 14:32",
       "timestamp": 1796567550.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTWRsYXl1d3lwbGZRNndmSnFNd1dMQVhrOEFveXhyd1RvZDJRWVVUV3Zjd19pWVF0SWZyS2EzZE82Mks1OWxYR0ZkMWlSb0NkRzgtOFpHd3ZsLVBIOUMxWHdLdlhXbDdyVGExbUFPQ1AzbUdsVGhsZUQxQTBheDFtZXVpdEhHQ21HVkJCWnZrczNXYzVzMUd4c1E4MkhQQQ?oc=5",
+      "source": "Sportbladet",
+      "title": "(+) MARCUS LEIFBY: Ingen har toppat Johnny Holms bragd",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTWRsYXl1d3lwbGZRNndmSnFNd1dMQVhrOEFveXhyd1RvZDJRWVVUV3Zjd19pWVF0SWZyS2EzZE82Mks1OWxYR0ZkMWlSb0NkRzgtOFpHd3ZsLVBIOUMxWHdLdlhXbDdyVGExbUFPQ1AzbUdsVGhsZUQxQTBheDFtZXVpdEhHQ21HVkJCWnZrczNXYzVzMUd4c1E4MkhQQQ?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-06 06:28",
+      "timestamp": 1796538495.0
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZU1ZNmFQSDVyc1JjQkhHZnB4bUtyTURJN1BFR0s5bW0wQ2U1eWw3WFB2d2lTR2V3R1Rfak1fQk5Ra202UkstQ1hubHRQTmhWUWJrek9lbTBudTROcFp5ZUFWaXVMSEduYWxDWHJCeURHZmlsYm5la2d3akhhbC1EU2lJa0t3MWxPT2E0?oc=5",
@@ -546,6 +606,18 @@
       "timestamp": 1781247600.0
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OYVhUOFFLVXVJSjM2ZnluZmZ3bVNkbHgyU3g5cDNhaUpiT0hWZGFaR0VIQ0toQ1FaQVpUS3BGVlhxdEtpS01mOUNFZ2JFSzBQSC1aT1JQWm01THpNRll3Q1gtcWZEYWtEdUE?oc=5",
+      "source": "Sportbladet",
+      "title": "Silly Season",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OYVhUOFFLVXVJSjM2ZnluZmZ3bVNkbHgyU3g5cDNhaUpiT0hWZGFaR0VIQ0toQ1FaQVpUS3BGVlhxdEtpS01mOUNFZ2JFSzBQSC1aT1JQWm01THpNRll3Q1gtcWZEYWtEdUE?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2024-10-02 12:32",
+      "timestamp": 1727872356.0
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObUNSREpLRFI5Tkl6WmJtUXRWY2VlaDJPdnl5NGpVRjNmZ01xbUdWS0JsNE9Sc0dRaWJ2bS0xTmpuVW91MDA3RnVrVi0wd09jZ0YzZEl0TEpjcDZMbi0tY1lRQ0xKZzNyQmF1Z285Zzh5OHpHMkJXV0FvMkRiQXl1ZzcxSVhuUE9CY2tXUHNFZzQtLUMzTFVZNllKM3NQOXo4dUU0?oc=5",
       "source": "Sportbladet",
       "title": "Allsvenskan: Stefano Vecchia klar för Malmö FF",
@@ -556,6 +628,18 @@
       ],
       "published": "2023-03-10 08:00",
       "timestamp": 1678435200.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeVlWMUlhT2lKcmRWbHFvVG1XWWtoclhVanhfLU5OT29PbkU4UlZZWUZhVnAxNmVWeGo3VVJyd2VJREVlVEhrYzBvcEZ4RXZEOE9yNDk2TS0xLUFYWHVBLUJGNDJJN0t4dXZQUVo2SC16b3Y2WnhDNXIwOEZibW55M2RGSV81OHdyYXhVNkExU05QMmc5WHFn?oc=5",
+      "source": "Sportbladet",
+      "title": "Allsvenskan: Sead Haksabanovic klar för IFK Norrköping",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeVlWMUlhT2lKcmRWbHFvVG1XWWtoclhVanhfLU5OT29PbkU4UlZZWUZhVnAxNmVWeGo3VVJyd2VJREVlVEhrYzBvcEZ4RXZEOE9yNDk2TS0xLUFYWHVBLUJGNDJJN0t4dXZQUVo2SC16b3Y2WnhDNXIwOEZibW55M2RGSV81OHdyYXhVNkExU05QMmc5WHFn?oc=5",
+      "status": "DONE",
+      "teams": [
+        "IFK Norrköping"
+      ],
+      "published": "2019-01-17 08:00",
+      "timestamp": 1547712000.0
     },
     {
       "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdWtTQ2JSSXZTRWtycTFka2xHTk1BTVE1V1RWQjNaNHFKLW1ZQXJlYkg2VjVscUdkaUNrX1ZqckFkNWpKWldLVUs5UHZfVWhHZTk1VkRnbTg5VVBJQjRmVFFYTHdKR3lNa0x0ZmtYWUlSbjBvNkdVZ1U3YXdYSGR1WHg3cnJmUTR2SFJOTHdkNURqbDN5ekZsbTZn?oc=5",
