@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Allsvenskan Silly Tracker</title>
+    <title>Allsvenska Viskningar</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -48,7 +48,7 @@
             position: sticky;
             top: 0;
             z-index: 100;
-            backdrop-filter: blur(12px);
+            backdrop-filter: blur: 12px;
         }
 
         .container {
@@ -319,8 +319,8 @@
         <div class="container">
             <div class="header-top">
                 <div class="logo">
-                    <span>⚽</span>
-                    <h1>ALLSVENSKAN SILLY</h1>
+                    <span>🗣️</span>
+                    <h1>ALLSVENSKA VISKNINGAR</h1>
                 </div>
                 <div class="live-badge">
                     <span class="live-dot"></span>
@@ -330,17 +330,17 @@
 
             <div class="controls">
                 <div class="search-row">
-                    <input type="text" id="search-input" placeholder="Sök spelare, klubb eller källa (t.ex. Disco)...">
+                    <input type="text" id="search-input" placeholder="Sök rykte, spelare, lag eller källa...">
                     <select id="team-select">
                         <option value="ALL">Alla allsvenska lag</option>
                     </select>
                 </div>
 
                 <div class="status-pills" id="status-filters">
-                    <button class="pill active" data-status="ALL">Alla händelser</button>
-                    <button class="pill" data-status="DONE">✅ Klara övergångar</button>
-                    <button class="pill" data-status="BID">💰 Bud / Förhandling</button>
+                    <button class="pill active" data-status="ALL">Alla viskningar</button>
                     <button class="pill" data-status="RUMOR">👀 Rykten</button>
+                    <button class="pill" data-status="BID">💰 Bud / Förhandling</button>
+                    <button class="pill" data-status="DONE">✅ Klara övergångar</button>
                 </div>
             </div>
         </div>
@@ -348,7 +348,7 @@
 
     <main class="container">
         <div class="stats-bar">
-            <span id="result-count">Visar 0 händelser</span>
+            <span id="result-count">Visar 0 viskningar</span>
             <span>Sorterat: Senaste först</span>
         </div>
 
@@ -444,10 +444,10 @@
                 return matchesTeam && matchesStatus && matchesSearch;
             });
 
-            countEl.textContent = `Visar ${filtered.length} ${filtered.length === 1 ? 'händelse' : 'händelser'}`;
+            countEl.textContent = `Visar ${filtered.length} ${filtered.length === 1 ? 'viskning' : 'viskningar'}`;
 
             if (filtered.length === 0) {
-                feedEl.innerHTML = `<div class="empty-state">Inga rykten eller övergångar matchade din filtrering.</div>`;
+                feedEl.innerHTML = `<div class="empty-state">Inga rykten eller viskningar matchade din filtrering.</div>`;
                 return;
             }
 
