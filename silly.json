@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12 08:00",
-  "count": 41,
+  "last_updated": "2026-12-12 11:46",
+  "count": 47,
   "items": [
     {
       "id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbzl5cGpLWWlKWGs1TEZrQ1dIZ0VXNTAzQnJLTVd2d09zWjBQLTN4YnZ6OUFSVDRNZnNvNHZzQnhSeVMxemdpTlQ0TWxKeHY2TUtjSGhJRVozeGdSeUVJSUNOUnVwaU55TGZ3UEdEek83OXQySTVwa0RrVDBMNng4TzBHNFg2VmkyYlplLW05TU9QYmVVOVFiQWJTNldsemVpTnliTGJrT0dJWWl5U0wzZjNOY3otb3R4dVE?oc=5",
@@ -424,6 +424,32 @@
       "timestamp": 1796640499.0
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZVpwQWVEc1NjM0RxUlF3QVFURXlscEdZUnNnajNiWi0xbTctSW9aa2hjejd3bEx3TVBVUXFWZDIwcmFja3lJem9BYmtvbHc3d080RlFGWWgxUDRXX25OMDVSc1piOTM0dTdTOGJQTVRyTVItWlNVaFUyLS03eVVLanJYT19pZkgtaHg3cElzcmJtUFVkekUzS3BqU0FYdw?oc=5",
+      "source": "Expressen",
+      "title": "Lämnar Sirius – ansluter till Dif",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZVpwQWVEc1NjM0RxUlF3QVFURXlscEdZUnNnajNiWi0xbTctSW9aa2hjejd3bEx3TVBVUXFWZDIwcmFja3lJem9BYmtvbHc3d080RlFGWWgxUDRXX25OMDVSc1piOTM0dTdTOGJQTVRyTVItWlNVaFUyLS03eVVLanJYT19pZkgtaHg3cElzcmJtUFVkekUzS3BqU0FYdw?oc=5",
+      "status": "DONE",
+      "teams": [
+        "Djurgården",
+        "IK Sirius"
+      ],
+      "published": "2026-12-07 10:03",
+      "timestamp": 1796637783.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMXItMmZLRkdVZ2JiSUVhcWVmcnRZVWJvMk5jRkNUSFBTRi1mNG9obVAwdl81VnM1dS1IUFFGd3g5dW14U1h3MnBVck13TjN0VEIxRUg2eTYtVnFnNkpMb0Vobi0tRFVJVDlHcjFDLXBzTXk5cVg1WGRyYlNUNjA5Ujd4cl92a0xjQndzVGY1T2h3bU51VUxGeG80VkhXYTZaR0E?oc=5",
+      "source": "Sportbladet",
+      "title": "Klar för Dif – lämnar Sirius",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMXItMmZLRkdVZ2JiSUVhcWVmcnRZVWJvMk5jRkNUSFBTRi1mNG9obVAwdl81VnM1dS1IUFFGd3g5dW14U1h3MnBVck13TjN0VEIxRUg2eTYtVnFnNkpMb0Vobi0tRFVJVDlHcjFDLXBzTXk5cVg1WGRyYlNUNjA5Ujd4cl92a0xjQndzVGY1T2h3bU51VUxGeG80VkhXYTZaR0E?oc=5",
+      "status": "DONE",
+      "teams": [
+        "Djurgården",
+        "IK Sirius"
+      ],
+      "published": "2026-12-07 09:51",
+      "timestamp": 1796637097.0
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSHBFSWhydkNpWmRjS3lnMFVvMk1vVDU0WWRGbVI4VHRad3ZJQWhmMS05eE44Ql9vZGh1X3AwaC11eW5KcWlaQWxuVkdjTmZXZTAzYnZabkJXTUhxczI3cUFpekdKTHdmeXJfaG05c0VlTWtjTU9semRQSTRyeTlKYUNUNDh0YWNSTHJraFZtQmk3dXRNVHRwWWROTGE5V290b3FST2JqcWtBNkk?oc=5",
       "source": "Expressen",
       "title": "”Ge honom ett livstidskontrakt” • Analysen efter Öis kvalrysare",
@@ -494,6 +520,54 @@
       ],
       "published": "2026-12-04 08:57",
       "timestamp": 1796374639.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSEx5bzJISDNQbWZPd1J6V2lkZUNKQzdYZTlOSmk5XzV4RFJDNWp0UllCZ3lUeS15d1dNa29LcnNfTVFqbTZIOTlWTFlPMW5ER19HeUZ0Y1ZqY3ppdWdiX1FoajQ1bzRpVDRfUjVGeF82YXVPdk14QmNwVFhuNV9nLUlncUs0YjNTU1NFeEJNdEx5ZVdWQzJWZkdibmExWml0azlUUXdn?oc=5",
+      "source": "Sportbladet",
+      "title": "Lahdo tillbaka i allsvenskan – klar för MFF",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSEx5bzJISDNQbWZPd1J6V2lkZUNKQzdYZTlOSmk5XzV4RFJDNWp0UllCZ3lUeS15d1dNa29LcnNfTVFqbTZIOTlWTFlPMW5ER19HeUZ0Y1ZqY3ppdWdiX1FoajQ1bzRpVDRfUjVGeF82YXVPdk14QmNwVFhuNV9nLUlncUs0YjNTU1NFeEJNdEx5ZVdWQzJWZkdibmExWml0azlUUXdn?oc=5",
+      "status": "DONE",
+      "teams": [
+        "Malmö FF"
+      ],
+      "published": "2026-08-31 07:00",
+      "timestamp": 1788159600.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTVo2WTFMUnRSSU5waU5OSzlXUl9OMjVXSlhBTkZZXzQzUzRLbnIwZDFHQ1o2MVN2Sm5BNl9LelZWaHlidEo0Mm56TGFEY2oxd2ZtVm5nakI5S2dodmdSbmpITzdDeHNpSGx1SUZzWDJZRFZRM2lNdVRieEpVWF94M19wdFVyTnR2TzV0MWZSN05pRWZrUzlxeWNmRS1PeUQwR0pJcFRqaw?oc=5",
+      "source": "Sportbladet",
+      "title": "Nobbade kontrakt från konkurrenten",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTVo2WTFMUnRSSU5waU5OSzlXUl9OMjVXSlhBTkZZXzQzUzRLbnIwZDFHQ1o2MVN2Sm5BNl9LelZWaHlidEo0Mm56TGFEY2oxd2ZtVm5nakI5S2dodmdSbmpITzdDeHNpSGx1SUZzWDJZRFZRM2lNdVRieEpVWF94M19wdFVyTnR2TzV0MWZSN05pRWZrUzlxeWNmRS1PeUQwR0pJcFRqaw?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-06-12 07:00",
+      "timestamp": 1781247600.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObUNSREpLRFI5Tkl6WmJtUXRWY2VlaDJPdnl5NGpVRjNmZ01xbUdWS0JsNE9Sc0dRaWJ2bS0xTmpuVW91MDA3RnVrVi0wd09jZ0YzZEl0TEpjcDZMbi0tY1lRQ0xKZzNyQmF1Z285Zzh5OHpHMkJXV0FvMkRiQXl1ZzcxSVhuUE9CY2tXUHNFZzQtLUMzTFVZNllKM3NQOXo4dUU0?oc=5",
+      "source": "Sportbladet",
+      "title": "Allsvenskan: Stefano Vecchia klar för Malmö FF",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObUNSREpLRFI5Tkl6WmJtUXRWY2VlaDJPdnl5NGpVRjNmZ01xbUdWS0JsNE9Sc0dRaWJ2bS0xTmpuVW91MDA3RnVrVi0wd09jZ0YzZEl0TEpjcDZMbi0tY1lRQ0xKZzNyQmF1Z285Zzh5OHpHMkJXV0FvMkRiQXl1ZzcxSVhuUE9CY2tXUHNFZzQtLUMzTFVZNllKM3NQOXo4dUU0?oc=5",
+      "status": "DONE",
+      "teams": [
+        "Malmö FF"
+      ],
+      "published": "2023-03-10 08:00",
+      "timestamp": 1678435200.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdWtTQ2JSSXZTRWtycTFka2xHTk1BTVE1V1RWQjNaNHFKLW1ZQXJlYkg2VjVscUdkaUNrX1ZqckFkNWpKWldLVUs5UHZfVWhHZTk1VkRnbTg5VVBJQjRmVFFYTHdKR3lNa0x0ZmtYWUlSbjBvNkdVZ1U3YXdYSGR1WHg3cnJmUTR2SFJOTHdkNURqbDN5ekZsbTZn?oc=5",
+      "source": "Sportbladet",
+      "title": "Officiellt: Simon Thern klar för ”Peking”",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdWtTQ2JSSXZTRWtycTFka2xHTk1BTVE1V1RWQjNaNHFKLW1ZQXJlYkg2VjVscUdkaUNrX1ZqckFkNWpKWldLVUs5UHZfVWhHZTk1VkRnbTg5VVBJQjRmVFFYTHdKR3lNa0x0ZmtYWUlSbjBvNkdVZ1U3YXdYSGR1WHg3cnJmUTR2SFJOTHdkNURqbDN5ekZsbTZn?oc=5",
+      "status": "DONE",
+      "teams": [
+        "IFK Norrköping"
+      ],
+      "published": "2018-01-15 08:00",
+      "timestamp": 1516003200.0
     }
   ]
 }
