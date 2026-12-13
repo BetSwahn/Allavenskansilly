@@ -1,7 +1,19 @@
 {
-  "last_updated": "2026-12-12 23:58",
-  "count": 54,
+  "last_updated": "2026-12-13 13:11",
+  "count": 63,
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA5cDVITUtLekRic2R1Y003UVZqR1BZbUdkUkQxbUV4RWI3YURsUjJFMFNnX0Y2SEwwUmdWRUhCU0ZvTURPaFZnZFdQbVMzZllnejlGZ3o1Z1EzbzA5UEY3OVdxcGxDQ0d0UlEwZ3hmU2dtOVZ3WGp6XzE4a2J1QQ?oc=5",
+      "source": "Expressen",
+      "title": "Putins karta i tv förvirrar",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA5cDVITUtLekRic2R1Y003UVZqR1BZbUdkUkQxbUV4RWI3YURsUjJFMFNnX0Y2SEwwUmdWRUhCU0ZvTURPaFZnZFdQbVMzZllnejlGZ3o1Z1EzbzA5UEY3OVdxcGxDQ0d0UlEwZ3hmU2dtOVZ3WGp6XzE4a2J1QQ?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-13 06:25",
+      "timestamp": 1797143125.0
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQS3NOLWtIUnIxMWJ5b3ZlZDNSLXVQX2wyQmEzV3dRVjdEck9HallVSnF3TjVyMTNHU2hfSVJxeXpWUFNEN3J3X2tBd0REUXNHY3oxNmR2MEFsWW5YRXRka1NBcDhUUXRPeUNRaDh5bkNCYlhhR0dpemp0WjMwakIzR0I0WER2b05WeC1aSGdlWUpkcnc?oc=5",
       "source": "Expressen",
@@ -606,6 +618,18 @@
       "timestamp": 1781247600.0
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRmVXci1Sei1LTlo1Tmh6bVpOWThEd1FMVXpoYUN4TGNFZ0VjNGVoeEdlUVZCZGR5cnNSbFhmWDVCUm0xalo1M3RkMTJyeEZMOVpKUHVPM0hadmtFMzIzc2tYY25VY0Q3Sm14Y0lmaXJ4ZkpUR2hqMWdLeGg1dU83WnU2c1RtQTJXa0I2c19MNUFkVWNjTW16YUJFcG5lbFhCR1E?oc=5",
+      "source": "Sportbladet",
+      "title": "AVSLÖJAR: AIK jagar norsk forward",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRmVXci1Sei1LTlo1Tmh6bVpOWThEd1FMVXpoYUN4TGNFZ0VjNGVoeEdlUVZCZGR5cnNSbFhmWDVCUm0xalo1M3RkMTJyeEZMOVpKUHVPM0hadmtFMzIzc2tYY25VY0Q3Sm14Y0lmaXJ4ZkpUR2hqMWdLeGg1dU83WnU2c1RtQTJXa0I2c19MNUFkVWNjTW16YUJFcG5lbFhCR1E?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "AIK"
+      ],
+      "published": "2025-07-10 07:00",
+      "timestamp": 1752130800.0
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OYVhUOFFLVXVJSjM2ZnluZmZ3bVNkbHgyU3g5cDNhaUpiT0hWZGFaR0VIQ0toQ1FaQVpUS3BGVlhxdEtpS01mOUNFZ2JFSzBQSC1aT1JQWm01THpNRll3Q1gtcWZEYWtEdUE?oc=5",
       "source": "Sportbladet",
       "title": "Silly Season",
@@ -618,6 +642,30 @@
       "timestamp": 1727872356.0
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVXJvRmF5YXpidXlCQlRSendDWGJ3Q3loU1FWaFE0VGY5MGJvQmtIZ1M1Ti0xZWlqd2UxanhJbGlvQVhjYlc0V3BLM0lkNTAtVmpzOTRlUTUySTlCd25NUGtFOHlwWGYzbXY4UXNKZDhzeXpsM09VcGlHSmFCdHhXazk3SzlRTGFRN3JVRlBBazNZSGJnZU0wUmxUQThvQQ?oc=5",
+      "source": "Sportbladet",
+      "title": "Uppgifter: Jacob Rinne klar för Djurgården • Allsvenskan",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVXJvRmF5YXpidXlCQlRSendDWGJ3Q3loU1FWaFE0VGY5MGJvQmtIZ1M1Ti0xZWlqd2UxanhJbGlvQVhjYlc0V3BLM0lkNTAtVmpzOTRlUTUySTlCd25NUGtFOHlwWGYzbXY4UXNKZDhzeXpsM09VcGlHSmFCdHhXazk3SzlRTGFRN3JVRlBBazNZSGJnZU0wUmxUQThvQQ?oc=5",
+      "status": "DONE",
+      "teams": [
+        "Djurgården"
+      ],
+      "published": "2024-08-05 07:00",
+      "timestamp": 1722841200.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVGtOdWlsUFNFNmI1Vnc2bE1zX0RCTWdYRG5NNDBtdzBIRFFwZ3ZIYmlRRHBXX0xoNThWYTJxc2hpb1c1Sm8xWUt2cFAtTDNBV25LX1lNdHJKeTlRaFYwVUt4M0NMZExPbTRSbGRQRWdDVHBCT3V6SjI2MWpKQ3hYUTZWWG1fcXJ6QjRnVFZjOU4tZFpGbEVLUG4xcExHWDZSaHlGSlNvbjEzMDVwMExNZ1J4dGc3eDRVNUE?oc=5",
+      "source": "Sportbladet",
+      "title": "Officiellt: Han lämnar AIK",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVGtOdWlsUFNFNmI1Vnc2bE1zX0RCTWdYRG5NNDBtdzBIRFFwZ3ZIYmlRRHBXX0xoNThWYTJxc2hpb1c1Sm8xWUt2cFAtTDNBV25LX1lNdHJKeTlRaFYwVUt4M0NMZExPbTRSbGRQRWdDVHBCT3V6SjI2MWpKQ3hYUTZWWG1fcXJ6QjRnVFZjOU4tZFpGbEVLUG4xcExHWDZSaHlGSlNvbjEzMDVwMExNZ1J4dGc3eDRVNUE?oc=5",
+      "status": "DONE",
+      "teams": [
+        "AIK"
+      ],
+      "published": "2024-01-11 08:00",
+      "timestamp": 1704960000.0
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObUNSREpLRFI5Tkl6WmJtUXRWY2VlaDJPdnl5NGpVRjNmZ01xbUdWS0JsNE9Sc0dRaWJ2bS0xTmpuVW91MDA3RnVrVi0wd09jZ0YzZEl0TEpjcDZMbi0tY1lRQ0xKZzNyQmF1Z285Zzh5OHpHMkJXV0FvMkRiQXl1ZzcxSVhuUE9CY2tXUHNFZzQtLUMzTFVZNllKM3NQOXo4dUU0?oc=5",
       "source": "Sportbladet",
       "title": "Allsvenskan: Stefano Vecchia klar för Malmö FF",
@@ -628,6 +676,42 @@
       ],
       "published": "2023-03-10 08:00",
       "timestamp": 1678435200.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYUN0UUFudjBIam5kazJMT252QURaZUotUWR6U0kxSDZBWUdPWVNPcUdtT0lZejJxQ1BCekpvVEg2OXo2aHRyaW9BQ2JiM1ZBekpIY2dqeEdXT0JrSHdtWmRTak9ZNlh2ZE1ieFo0NmxkREh5enQ3NVhON2dwaU9vbUpwaHdETzA3Z2FzQTVvN1p2M0pBTzBkcU5GMjhxMlZk?oc=5",
+      "source": "Sportbladet",
+      "title": "Officiellt: Sean Sabetkar klar för Degerfors",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYUN0UUFudjBIam5kazJMT252QURaZUotUWR6U0kxSDZBWUdPWVNPcUdtT0lZejJxQ1BCekpvVEg2OXo2aHRyaW9BQ2JiM1ZBekpIY2dqeEdXT0JrSHdtWmRTak9ZNlh2ZE1ieFo0NmxkREh5enQ3NVhON2dwaU9vbUpwaHdETzA3Z2FzQTVvN1p2M0pBTzBkcU5GMjhxMlZk?oc=5",
+      "status": "DONE",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2021-03-16 07:00",
+      "timestamp": 1615878000.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPR0hNTTIzcWRoN2Z1Qlgza19ic0dadkY0S0R1TEJLQXk3eE1YX18zMHIwZnFIWFB1OGZiMnJoeHducHp4TGt3T2pndV9IbWVMZlJFTUVteWFEdTBXRkJPeEFxLXdnWUd4bjVxUl9KR19FckV5MFJMZld1TmJNVmV1RVBLTWQ1S2xXU0g1WHlaYlQ4amI0cXc?oc=5",
+      "source": "Sportbladet",
+      "title": "Magnus Eriksson klar för Djurgården i allsvenskan",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPR0hNTTIzcWRoN2Z1Qlgza19ic0dadkY0S0R1TEJLQXk3eE1YX18zMHIwZnFIWFB1OGZiMnJoeHducHp4TGt3T2pndV9IbWVMZlJFTUVteWFEdTBXRkJPeEFxLXdnWUd4bjVxUl9KR19FckV5MFJMZld1TmJNVmV1RVBLTWQ1S2xXU0g1WHlaYlQ4amI0cXc?oc=5",
+      "status": "DONE",
+      "teams": [
+        "Djurgården"
+      ],
+      "published": "2020-08-21 07:00",
+      "timestamp": 1597993200.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUGQtUlFmbU8tQTh0LTBkM0ZMa0IzN21tYWlfemJqbHFSSHlxRW50Nkd2U0pLYTFuSFItV1NXRERsUTVOT0pJUkxnMmctbm41RmQ5TDlfaU9EUGFhWmNsT3EtNXBORl9LNnl1ek5ZRkZXRXZ4SEZGYk5XRElNMGNoYnViYVltam5VeHhzNV85dW9qVk1KanJkdklvc0k?oc=5",
+      "source": "Sportbladet",
+      "title": "Batanero stannar i allsvenskan – klar för Mjällby",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUGQtUlFmbU8tQTh0LTBkM0ZMa0IzN21tYWlfemJqbHFSSHlxRW50Nkd2U0pLYTFuSFItV1NXRERsUTVOT0pJUkxnMmctbm41RmQ5TDlfaU9EUGFhWmNsT3EtNXBORl9LNnl1ek5ZRkZXRXZ4SEZGYk5XRElNMGNoYnViYVltam5VeHhzNV85dW9qVk1KanJkdklvc0k?oc=5",
+      "status": "DONE",
+      "teams": [
+        "Mjällby AIF"
+      ],
+      "published": "2020-02-04 08:00",
+      "timestamp": 1580803200.0
     },
     {
       "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeVlWMUlhT2lKcmRWbHFvVG1XWWtoclhVanhfLU5OT29PbkU4UlZZWUZhVnAxNmVWeGo3VVJyd2VJREVlVEhrYzBvcEZ4RXZEOE9yNDk2TS0xLUFYWHVBLUJGNDJJN0t4dXZQUVo2SC16b3Y2WnhDNXIwOEZibW55M2RGSV81OHdyYXhVNkExU05QMmc5WHFn?oc=5",
@@ -652,6 +736,30 @@
       ],
       "published": "2018-01-15 08:00",
       "timestamp": 1516003200.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZ3Zob3lISEFteVFZX0U4MzRMa0NBemgtMzhNOXFVTFNCeXFYd2xPbVZrQWgwSndLT0FxdnY1eTM5X19Od1VYQm43ZEhPTjloQVdYUVM3X3VWTFRpMWFsY25oQl9QZnlkek1WQ0RZYmpoWmNIV205ZjlFNG9ORjFPX1lwVm9xT3lmRGgzMUhGVllmaWxFZWJvMlQ0RzZLaE5uOUE?oc=5",
+      "source": "Sportbladet",
+      "title": "AVSLÖJAR: Svensk fotboll på väg mot miljonregn",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZ3Zob3lISEFteVFZX0U4MzRMa0NBemgtMzhNOXFVTFNCeXFYd2xPbVZrQWgwSndLT0FxdnY1eTM5X19Od1VYQm43ZEhPTjloQVdYUVM3X3VWTFRpMWFsY25oQl9QZnlkek1WQ0RZYmpoWmNIV205ZjlFNG9ORjFPX1lwVm9xT3lmRGgzMUhGVllmaWxFZWJvMlQ0RzZLaE5uOUE?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2017-02-13 08:00",
+      "timestamp": 1486972800.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNktzeWdLb211dGlOQndNTlA1c25HWmprRWM1eEFFUlg5TThXTzVRc0cyR3laSnpoalU1R3BWbXFMOGNWSjFNUFlwVHZHV2l5T2s0UTRVRzJPbkk3dWlVd19wbkVlMWtFd0oxTFNQcHpYMDdENDFrSkpLNjNJU3JtVjZzLTVQZGdGS1lvZTdha1hIS05oa1hj?oc=5",
+      "source": "Sportbladet",
+      "title": "Silly-extra: Betyg – Så bra är DITT lag just nu",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNktzeWdLb211dGlOQndNTlA1c25HWmprRWM1eEFFUlg5TThXTzVRc0cyR3laSnpoalU1R3BWbXFMOGNWSjFNUFlwVHZHV2l5T2s0UTRVRzJPbkk3dWlVd19wbkVlMWtFd0oxTFNQcHpYMDdENDFrSkpLNjNJU3JtVjZzLTVQZGdGS1lvZTdha1hIS05oa1hj?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2017-01-02 08:00",
+      "timestamp": 1483344000.0
     }
   ]
 }
