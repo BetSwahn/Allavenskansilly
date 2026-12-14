@@ -1,7 +1,67 @@
 {
-  "last_updated": "2026-12-14 04:32",
-  "count": 67,
+  "last_updated": "2026-12-14 22:08",
+  "count": 72,
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZ0J2TmhQdXpfWjYtM2hUaFFHTkRndkpVQjdzalBLSl9XWllobnNKcjVOOGFSQl9MNlJ1TFg5MV9KcGE1Tmcya2FhR2hGUzU0cnMwZG91ZGFQWVhGc1pxZVZSamdNbEFfNGhkVjNNTlA1bDNPel9wcW9MUUpPQ3M0MW9WWm1RMDAzOWxHSWh5Z2VOWFhR?oc=5",
+      "source": "Expressen",
+      "title": "AVSLÖJAR: Målvaktens val – skriver på för Örebro",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZ0J2TmhQdXpfWjYtM2hUaFFHTkRndkpVQjdzalBLSl9XWllobnNKcjVOOGFSQl9MNlJ1TFg5MV9KcGE1Tmcya2FhR2hGUzU0cnMwZG91ZGFQWVhGc1pxZVZSamdNbEFfNGhkVjNNTlA1bDNPel9wcW9MUUpPQ3M0MW9WWm1RMDAzOWxHSWh5Z2VOWFhR?oc=5",
+      "status": "DONE",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-14 16:16",
+      "timestamp": 1797264981.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNS0hTS09xZURWcXgtR01GelAwd0plN3ZCam54Q3ZnLVJSUTZwRWpsb0FSZk5ES0sybHNjRG5Rc0kyTVIzVDZfa3pCWEVocDVGbUdlTGRkMW15aVl0UlFSV0JfcWhsSkFYTksxQnB5bno2RFY5akFsVnQ5bFpOTXM1Z2lRLTNmMEFldFFB?oc=5",
+      "source": "Expressen",
+      "title": "Avslöjar sent sms: ”Ledsen”",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNS0hTS09xZURWcXgtR01GelAwd0plN3ZCam54Q3ZnLVJSUTZwRWpsb0FSZk5ES0sybHNjRG5Rc0kyTVIzVDZfa3pCWEVocDVGbUdlTGRkMW15aVl0UlFSV0JfcWhsSkFYTksxQnB5bno2RFY5akFsVnQ5bFpOTXM1Z2lRLTNmMEFldFFB?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-14 15:55",
+      "timestamp": 1797263747.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPal91VWZUQk1TOW9JYlNCUDhGcmpvZENDUV9WSlFPZ3BFbnVxcHAtLUZQSXFUYldzWHIzTmV3dWloeWZ1V3pWUURSeWpIZ2Vwd1puckFVaVphNWlMZHJyM18wZFhnTFdGTE93YjVLVEtxVUhkT0xRY0xNbm9JeWVoOF9Pakw0M25tczFJSUdfUjZNeXdmR1k4MEFBMXJMa2dOMmNsd3hhRDc5U2VnZmZ3cUFoSC1nZENaMVh3MTZZbTNaZw?oc=5",
+      "source": "Sportbladet",
+      "title": "AVSLÖJAR: Örgryte väntas presentera Dijan Vukojevic närmaste veckorna",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPal91VWZUQk1TOW9JYlNCUDhGcmpvZENDUV9WSlFPZ3BFbnVxcHAtLUZQSXFUYldzWHIzTmV3dWloeWZ1V3pWUURSeWpIZ2Vwd1puckFVaVphNWlMZHJyM18wZFhnTFdGTE93YjVLVEtxVUhkT0xRY0xNbm9JeWVoOF9Pakw0M25tczFJSUdfUjZNeXdmR1k4MEFBMXJMa2dOMmNsd3hhRDc5U2VnZmZ3cUFoSC1nZENaMVh3MTZZbTNaZw?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-14 11:27",
+      "timestamp": 1797247633.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTGQ5djM0a3BRU1RoaUtaTlBXUEE1bXlEb0FpZjZNSnRCZVVCM09GQTRFemFpTFRnMlZiTmtyUmxnaWx0NU12SVF5VjcxQ05PQmpQMHFiY2tNNFNSNEZkV1FLYl9oT3c5N3NkMUdLZ3dDR0czSFlZenIyOTJxSDZrUDFxVDhOeWc0X3RSZGVCYjZwM3hMU3BfQ0ZDY25VMkFGQXp3RVg4cGQ5dVppMzJIMmcyT2NfcktiZ0E?oc=5",
+      "source": "Expressen",
+      "title": "Avslöjar: Mittbacken som Dif kan värva i vinter ✓ Målvakt vill lämna",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTGQ5djM0a3BRU1RoaUtaTlBXUEE1bXlEb0FpZjZNSnRCZVVCM09GQTRFemFpTFRnMlZiTmtyUmxnaWx0NU12SVF5VjcxQ05PQmpQMHFiY2tNNFNSNEZkV1FLYl9oT3c5N3NkMUdLZ3dDR0czSFlZenIyOTJxSDZrUDFxVDhOeWc0X3RSZGVCYjZwM3hMU3BfQ0ZDY25VMkFGQXp3RVg4cGQ5dVppMzJIMmcyT2NfcktiZ0E?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Djurgården"
+      ],
+      "published": "2026-12-14 08:31",
+      "timestamp": 1797237118.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUDhFOVdYRjFxQmZPak5ISko3Z1JBeDd0NXpMdGw4WUZWNU4yU3BUSG85UVJpU0pfWGg0S0NnQVo0clFOdzhyV0VuX0hiS01ZOF9JWGg3SzB3bGF2ZDBzc1NmQ0FUcTV4bDJZWlNLeE91ZTBNM3ExcHJRdWxXaFV1UlNYRzlHMW9R?oc=5",
+      "source": "Expressen",
+      "title": "Så länge har de varit gamers – Steam avslöjar",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUDhFOVdYRjFxQmZPak5ISko3Z1JBeDd0NXpMdGw4WUZWNU4yU3BUSG85UVJpU0pfWGg0S0NnQVo0clFOdzhyV0VuX0hiS01ZOF9JWGg3SzB3bGF2ZDBzc1NmQ0FUcTV4bDJZWlNLeE91ZTBNM3ExcHJRdWxXaFV1UlNYRzlHMW9R?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-14 06:02",
+      "timestamp": 1797228177.0
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA5cDVITUtLekRic2R1Y003UVZqR1BZbUdkUkQxbUV4RWI3YURsUjJFMFNnX0Y2SEwwUmdWRUhCU0ZvTURPaFZnZFdQbVMzZllnejlGZ3o1Z1EzbzA5UEY3OVdxcGxDQ0d0UlEwZ3hmU2dtOVZ3WGp6XzE4a2J1QQ?oc=5",
       "source": "Expressen",
