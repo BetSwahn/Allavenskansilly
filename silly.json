@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-13 13:11",
-  "count": 63,
+  "last_updated": "2026-12-14 04:32",
+  "count": 67,
   "items": [
     {
       "id": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA5cDVITUtLekRic2R1Y003UVZqR1BZbUdkUkQxbUV4RWI3YURsUjJFMFNnX0Y2SEwwUmdWRUhCU0ZvTURPaFZnZFdQbVMzZllnejlGZ3o1Z1EzbzA5UEY3OVdxcGxDQ0d0UlEwZ3hmU2dtOVZ3WGp6XzE4a2J1QQ?oc=5",
@@ -630,6 +630,30 @@
       "timestamp": 1752130800.0
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeHR1VGdIekE5ckRxeEZMNTdxejVkUlVseWNyU0xJVlpwOExKaG1BYkVsZG5KaFkxczJYcFpJbDBGNVU0UXNpcDJNRy1nd2xjWF9LcWF5MWNoUW1aQlB4U1lka3BxYlhMVzZiUUl1NXo1UzFFVTRSc20wUG5kR1paa2k0RnNFUjJwY3lNWkFTZENGMTY3ZllPbjgzbzZ4Zw?oc=5",
+      "source": "Sportbladet",
+      "title": "Officiellt: AIK värvar Áron Csongvai",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeHR1VGdIekE5ckRxeEZMNTdxejVkUlVseWNyU0xJVlpwOExKaG1BYkVsZG5KaFkxczJYcFpJbDBGNVU0UXNpcDJNRy1nd2xjWF9LcWF5MWNoUW1aQlB4U1lka3BxYlhMVzZiUUl1NXo1UzFFVTRSc20wUG5kR1paa2k0RnNFUjJwY3lNWkFTZENGMTY3ZllPbjgzbzZ4Zw?oc=5",
+      "status": "DONE",
+      "teams": [
+        "AIK"
+      ],
+      "published": "2025-02-13 08:00",
+      "timestamp": 1739433600.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTjRZU1YzOGZlVS13NkVMVEZPb183amxscXZpLTNEVTdNQXVTNDN4dEpXUkNxbV84dlFyWWVzeEM0anVpYTRSd3JxLVNkSmhjOVp0WXJIR0dEYnh0RWF0bHUzSTVBd01iRmgzRXFjNGd1REs3RS1fWFcwRDJwMDFrQTNKWU1jVm9id0VheFFNUTNqWGt2aTBkTUdJVVlSVkF1UEkxWHdB?oc=5",
+      "source": "Sportbladet",
+      "title": "AVSLÖJAR: Lens med nytt försök på Taha Ali och klubben som vill värva Ioannis Pittas",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTjRZU1YzOGZlVS13NkVMVEZPb183amxscXZpLTNEVTdNQXVTNDN4dEpXUkNxbV84dlFyWWVzeEM0anVpYTRSd3JxLVNkSmhjOVp0WXJIR0dEYnh0RWF0bHUzSTVBd01iRmgzRXFjNGd1REs3RS1fWFcwRDJwMDFrQTNKWU1jVm9id0VheFFNUTNqWGt2aTBkTUdJVVlSVkF1UEkxWHdB?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2025-01-10 08:00",
+      "timestamp": 1736496000.0
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OYVhUOFFLVXVJSjM2ZnluZmZ3bVNkbHgyU3g5cDNhaUpiT0hWZGFaR0VIQ0toQ1FaQVpUS3BGVlhxdEtpS01mOUNFZ2JFSzBQSC1aT1JQWm01THpNRll3Q1gtcWZEYWtEdUE?oc=5",
       "source": "Sportbladet",
       "title": "Silly Season",
@@ -676,6 +700,30 @@
       ],
       "published": "2023-03-10 08:00",
       "timestamp": 1678435200.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTnEtWTZZdW1PWVY4S0xiUFpPM3VCcnlZQktsVEJDR0xVSy1kMUs5dU52YmVuYWx1bGttVGJkQ1ZTejkyYWV6Z2Q3eExRamVYWlZPZ0pVMWpMYTBEdnpkOWw0T3dqN183a0ZrS1VfR3NCQzREWS1LUFM1UjAybkFFaEVHdzFjWmo1SnYyRDQzT1ZUUzh1YmczaWxORUI?oc=5",
+      "source": "Sportbladet",
+      "title": "Officiellt: Ayari klar för Brighton",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTnEtWTZZdW1PWVY4S0xiUFpPM3VCcnlZQktsVEJDR0xVSy1kMUs5dU52YmVuYWx1bGttVGJkQ1ZTejkyYWV6Z2Q3eExRamVYWlZPZ0pVMWpMYTBEdnpkOWw0T3dqN183a0ZrS1VfR3NCQzREWS1LUFM1UjAybkFFaEVHdzFjWmo1SnYyRDQzT1ZUUzh1YmczaWxORUI?oc=5",
+      "status": "DONE",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2023-01-30 08:00",
+      "timestamp": 1675065600.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUG5UblZheVMxUXFXRndfZFFUb01vcFNOb01RcDdTVnNqNW5pNEV2M2c2VXJEbkQzQWVWY0ZOcGdZN1Vxckw5Vk1uc2lxcGNubk52NGQwTVd5Vlptc2JCWEZ5a3NHYkhfc2tTc2N3QWkza1ZQaDNKSFQxRldJRGIwd2ZJSjRlLUFmdXg0MS0zTXZxZXpBMV9vUnJWWE1xUQ?oc=5",
+      "source": "Sportbladet",
+      "title": "Allsvenskan – avslöjar: Varberg värvar från Hammarby",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUG5UblZheVMxUXFXRndfZFFUb01vcFNOb01RcDdTVnNqNW5pNEV2M2c2VXJEbkQzQWVWY0ZOcGdZN1Vxckw5Vk1uc2lxcGNubk52NGQwTVd5Vlptc2JCWEZ5a3NHYkhfc2tTc2N3QWkza1ZQaDNKSFQxRldJRGIwd2ZJSjRlLUFmdXg0MS0zTXZxZXpBMV9vUnJWWE1xUQ?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Hammarby"
+      ],
+      "published": "2022-03-02 08:00",
+      "timestamp": 1646208000.0
     },
     {
       "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYUN0UUFudjBIam5kazJMT252QURaZUotUWR6U0kxSDZBWUdPWVNPcUdtT0lZejJxQ1BCekpvVEg2OXo2aHRyaW9BQ2JiM1ZBekpIY2dqeEdXT0JrSHdtWmRTak9ZNlh2ZE1ieFo0NmxkREh5enQ3NVhON2dwaU9vbUpwaHdETzA3Z2FzQTVvN1p2M0pBTzBkcU5GMjhxMlZk?oc=5",
