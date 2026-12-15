@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-14 22:08",
-  "count": 72,
+  "last_updated": "2026-12-15 16:11",
+  "count": 88,
   "items": [
     {
       "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZ0J2TmhQdXpfWjYtM2hUaFFHTkRndkpVQjdzalBLSl9XWllobnNKcjVOOGFSQl9MNlJ1TFg5MV9KcGE1Tmcya2FhR2hGUzU0cnMwZG91ZGFQWVhGc1pxZVZSamdNbEFfNGhkVjNNTlA1bDNPel9wcW9MUUpPQ3M0MW9WWm1RMDAzOWxHSWh5Z2VOWFhR?oc=5",
@@ -654,6 +654,78 @@
       "timestamp": 1796374639.0
     },
     {
+      "id": "https://fotbolldirekt.se/allsvenskan/klart-netabay-lamnar-degerfors/",
+      "source": "FotbollDirekt",
+      "title": "Klart: Netabay lämnar Degerfors",
+      "link": "https://fotbolldirekt.se/allsvenskan/klart-netabay-lamnar-degerfors/",
+      "status": "DONE",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-03 17:25",
+      "timestamp": 1796318736.0
+    },
+    {
+      "id": "https://fotbolldirekt.se/silly-season/uppgifter-mazraoui-kan-lamna-united-redan-i-januari/",
+      "source": "FotbollDirekt",
+      "title": "Uppgifter: Mazraoui kan lämna United redan i januari",
+      "link": "https://fotbolldirekt.se/silly-season/uppgifter-mazraoui-kan-lamna-united-redan-i-januari/",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-03 17:23",
+      "timestamp": 1796318610.0
+    },
+    {
+      "id": "https://fotbolldirekt.se/internationellt/officiellt-bellingham-missar-real-sociedad/",
+      "source": "FotbollDirekt",
+      "title": "Officiellt: Bellingham missar Real Sociedad",
+      "link": "https://fotbolldirekt.se/internationellt/officiellt-bellingham-missar-real-sociedad/",
+      "status": "DONE",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-02 17:00",
+      "timestamp": 1796230800.0
+    },
+    {
+      "id": "https://fotbolldirekt.se/silly-season/uppgifter-bayern-vill-ha-inters-anfallsjuvel/",
+      "source": "FotbollDirekt",
+      "title": "Uppgifter: Bayern vill ha Inters anfallsjuvel",
+      "link": "https://fotbolldirekt.se/silly-season/uppgifter-bayern-vill-ha-inters-anfallsjuvel/",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-02 15:50",
+      "timestamp": 1796226600.0
+    },
+    {
+      "id": "https://fotbolldirekt.se/allsvenskan/klart-moro-lamnar-degerfors/",
+      "source": "FotbollDirekt",
+      "title": "Klart: Moro lämnar Degerfors",
+      "link": "https://fotbolldirekt.se/allsvenskan/klart-moro-lamnar-degerfors/",
+      "status": "DONE",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-02 14:46",
+      "timestamp": 1796222785.0
+    },
+    {
+      "id": "https://fotbolldirekt.se/silly-season/uppgifter-manchester-united-spanar-pa-spansk-anfallare/",
+      "source": "FotbollDirekt",
+      "title": "Uppgifter: Manchester United spanar på spansk anfallare",
+      "link": "https://fotbolldirekt.se/silly-season/uppgifter-manchester-united-spanar-pa-spansk-anfallare/",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-02 14:42",
+      "timestamp": 1796222562.0
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSEx5bzJISDNQbWZPd1J6V2lkZUNKQzdYZTlOSmk5XzV4RFJDNWp0UllCZ3lUeS15d1dNa29LcnNfTVFqbTZIOTlWTFlPMW5ER19HeUZ0Y1ZqY3ppdWdiX1FoajQ1bzRpVDRfUjVGeF82YXVPdk14QmNwVFhuNV9nLUlncUs0YjNTU1NFeEJNdEx5ZVdWQzJWZkdibmExWml0azlUUXdn?oc=5",
       "source": "Sportbladet",
       "title": "Lahdo tillbaka i allsvenskan – klar för MFF",
@@ -676,6 +748,30 @@
       ],
       "published": "2026-06-12 07:00",
       "timestamp": 1781247600.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNmNkbGZfcGljeWdYamRJeUxxeFNSWE1XUDlhX2JWN0t2V0U2Wk41OGRmNW1fYzRTbV9MYlN1XzN4c2FrNnVKYXpxV0pMTFJBdDAwRjNyWnJFUFQxRUt4OXF1bjE3NDdjOEpzaGhqZlpqb3c0bzRBNFBkZFBVMGJCZ1otdThOYTVrZm15bjZja0JxUzhBS2N3YklGa2IwQk93cTNQZEdZbDc2aVNlMExlSnNTMA?oc=5",
+      "source": "Sportbladet",
+      "title": "Officiellt: Wallinder klar för Mjällby",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNmNkbGZfcGljeWdYamRJeUxxeFNSWE1XUDlhX2JWN0t2V0U2Wk41OGRmNW1fYzRTbV9MYlN1XzN4c2FrNnVKYXpxV0pMTFJBdDAwRjNyWnJFUFQxRUt4OXF1bjE3NDdjOEpzaGhqZlpqb3c0bzRBNFBkZFBVMGJCZ1otdThOYTVrZm15bjZja0JxUzhBS2N3YklGa2IwQk93cTNQZEdZbDc2aVNlMExlSnNTMA?oc=5",
+      "status": "DONE",
+      "teams": [
+        "Mjällby AIF"
+      ],
+      "published": "2025-11-14 08:00",
+      "timestamp": 1763107200.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdFM1OVpQWVNDcjhUQnNCdkplbHFPZE9mNWdZY0l2Y2VBajdnbUxDU0F4bV9WR3VIa0UtaVRwbDlSUEtTbDhxaUU3SVBGdzZWdDN0bkZ6cWhnNnpTYWpQeDVLT25CTVJuOVlUb0VZRXd3RzNKcHUwa2lGdWhiUlliVjJUY3ZaNzVTOGt5anNuWVhOOFhNVGx1STNxaU1vcEJmM1Q4VG9yTVVrbVRBSTByVC00MXk3Yjc4N0ozSmVxQ0U?oc=5",
+      "source": "Sportbladet",
+      "title": "AVSLÖJAR: Simon Skrabb klar för Polonia Warszawa – nobbade allsvenskan",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdFM1OVpQWVNDcjhUQnNCdkplbHFPZE9mNWdZY0l2Y2VBajdnbUxDU0F4bV9WR3VIa0UtaVRwbDlSUEtTbDhxaUU3SVBGdzZWdDN0bkZ6cWhnNnpTYWpQeDVLT25CTVJuOVlUb0VZRXd3RzNKcHUwa2lGdWhiUlliVjJUY3ZaNzVTOGt5anNuWVhOOFhNVGx1STNxaU1vcEJmM1Q4VG9yTVVrbVRBSTByVC00MXk3Yjc4N0ozSmVxQ0U?oc=5",
+      "status": "DONE",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2025-08-07 07:00",
+      "timestamp": 1754550000.0
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRmVXci1Sei1LTlo1Tmh6bVpOWThEd1FMVXpoYUN4TGNFZ0VjNGVoeEdlUVZCZGR5cnNSbFhmWDVCUm0xalo1M3RkMTJyeEZMOVpKUHVPM0hadmtFMzIzc2tYY25VY0Q3Sm14Y0lmaXJ4ZkpUR2hqMWdLeGg1dU83WnU2c1RtQTJXa0I2c19MNUFkVWNjTW16YUJFcG5lbFhCR1E?oc=5",
@@ -702,6 +798,18 @@
       "timestamp": 1739433600.0
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOclNtT0VwNWlsWTRWVVdCZTNSWnJfMWp0RzhISEh0LWZWV0xseHVzR2NJTERoWTU4bEVvbWwyYkRIc0FGTldlbGtNSHZ3VXVCa2lhcDZ1aHNwSFhCemUzUGFWa2VwQ0ppcjFJb3c2ZElwYjNGMW5BS2FxZGVJOUNlRjNtNnVabmJnWjRPUUdZSmkzc2NTRFozby02ZWt1ZkJVRll6ZQ?oc=5",
+      "source": "Sportbladet",
+      "title": "Allsvenskan: Daniel Sundgren klar för Degerfors",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOclNtT0VwNWlsWTRWVVdCZTNSWnJfMWp0RzhISEh0LWZWV0xseHVzR2NJTERoWTU4bEVvbWwyYkRIc0FGTldlbGtNSHZ3VXVCa2lhcDZ1aHNwSFhCemUzUGFWa2VwQ0ppcjFJb3c2ZElwYjNGMW5BS2FxZGVJOUNlRjNtNnVabmJnWjRPUUdZSmkzc2NTRFozby02ZWt1ZkJVRll6ZQ?oc=5",
+      "status": "DONE",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2025-02-10 08:00",
+      "timestamp": 1739174400.0
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTjRZU1YzOGZlVS13NkVMVEZPb183amxscXZpLTNEVTdNQXVTNDN4dEpXUkNxbV84dlFyWWVzeEM0anVpYTRSd3JxLVNkSmhjOVp0WXJIR0dEYnh0RWF0bHUzSTVBd01iRmgzRXFjNGd1REs3RS1fWFcwRDJwMDFrQTNKWU1jVm9id0VheFFNUTNqWGt2aTBkTUdJVVlSVkF1UEkxWHdB?oc=5",
       "source": "Sportbladet",
       "title": "AVSLÖJAR: Lens med nytt försök på Taha Ali och klubben som vill värva Ioannis Pittas",
@@ -712,6 +820,19 @@
       ],
       "published": "2025-01-10 08:00",
       "timestamp": 1736496000.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdmg2SlhKNlZJa2RMZ1dmcjRYMFV6V1pGZ3dWWTRzMXRGNUEyM3dlbzBIcXYtSFRfcktlNkxZZkRlNVlMcWhjRm13c1lWZ3NWZUI5cUlZRlppNVNvLVVzMTBhTGRZQU9TUlNBMGk0akJkQnJpMmlmM0JMRktGWXM1Q05DMERRN2FXQTdOQ3JQZ2d3bDZxY0ItUDhZREViTTNTam1vUHZ4MGlla0NQaEFWLUpR?oc=5",
+      "source": "Sportbladet",
+      "title": "(+) Allsvenskan inifrån – avslöjar: AIK jagar Gais succéspelare",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdmg2SlhKNlZJa2RMZ1dmcjRYMFV6V1pGZ3dWWTRzMXRGNUEyM3dlbzBIcXYtSFRfcktlNkxZZkRlNVlMcWhjRm13c1lWZ3NWZUI5cUlZRlppNVNvLVVzMTBhTGRZQU9TUlNBMGk0akJkQnJpMmlmM0JMRktGWXM1Q05DMERRN2FXQTdOQ3JQZ2d3bDZxY0ItUDhZREViTTNTam1vUHZ4MGlla0NQaEFWLUpR?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "AIK",
+        "GAIS"
+      ],
+      "published": "2024-10-03 07:00",
+      "timestamp": 1727938800.0
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OYVhUOFFLVXVJSjM2ZnluZmZ3bVNkbHgyU3g5cDNhaUpiT0hWZGFaR0VIQ0toQ1FaQVpUS3BGVlhxdEtpS01mOUNFZ2JFSzBQSC1aT1JQWm01THpNRll3Q1gtcWZEYWtEdUE?oc=5",
@@ -738,6 +859,18 @@
       "timestamp": 1722841200.0
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQb1VBdHNZVHVNWmRieUxjX1NOZHRNbGVId0laR0lMZGZHaC1mMjlNTE8tMmExMzhTU29JQ1hXUFZGbktwM2lSdXFSN1BWT0llQTFBTk9HcFFPbzdjbFB2UDdab19YaGtYd1dMRmJscWpUNmdjUE8tSFRQVE1lcDBZRm9CWUpCWFpabUdSMGhhbmxXalkzdnhncEh2b2RzQ0syMkotUlFYNFZWdlNOQk1rRHFNYw?oc=5",
+      "source": "Sportbladet",
+      "title": "Avslöjar: PL-klubben jagar Samuel Dahl – scoutats en lång tid",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQb1VBdHNZVHVNWmRieUxjX1NOZHRNbGVId0laR0lMZGZHaC1mMjlNTE8tMmExMzhTU29JQ1hXUFZGbktwM2lSdXFSN1BWT0llQTFBTk9HcFFPbzdjbFB2UDdab19YaGtYd1dMRmJscWpUNmdjUE8tSFRQVE1lcDBZRm9CWUpCWFpabUdSMGhhbmxXalkzdnhncEh2b2RzQ0syMkotUlFYNFZWdlNOQk1rRHFNYw?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2024-06-28 07:00",
+      "timestamp": 1719558000.0
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVGtOdWlsUFNFNmI1Vnc2bE1zX0RCTWdYRG5NNDBtdzBIRFFwZ3ZIYmlRRHBXX0xoNThWYTJxc2hpb1c1Sm8xWUt2cFAtTDNBV25LX1lNdHJKeTlRaFYwVUt4M0NMZExPbTRSbGRQRWdDVHBCT3V6SjI2MWpKQ3hYUTZWWG1fcXJ6QjRnVFZjOU4tZFpGbEVLUG4xcExHWDZSaHlGSlNvbjEzMDVwMExNZ1J4dGc3eDRVNUE?oc=5",
       "source": "Sportbladet",
       "title": "Officiellt: Han lämnar AIK",
@@ -748,6 +881,54 @@
       ],
       "published": "2024-01-11 08:00",
       "timestamp": 1704960000.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQmtqT1ZLSFJMa09YYzFiOF9XUUJOb29GYTFhWUZ5WmVneXlrM0ExN3h6NWt6eW1zMzgzejFQeVlfNjBOQmdYYll3aDR6T0l2UjZlYmlKelc4TmVadG5JWklkcTFrUExqaTNiM2FsOEFQLUFqaURjdVlFcXZKS2Z2dDJnczJHYzRRd2h5Y01KZVpaYXNKNWRoTW0yRkRWMVdnNXhR?oc=5",
+      "source": "Sportbladet",
+      "title": "Dansk försvarare klar för AIK",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQmtqT1ZLSFJMa09YYzFiOF9XUUJOb29GYTFhWUZ5WmVneXlrM0ExN3h6NWt6eW1zMzgzejFQeVlfNjBOQmdYYll3aDR6T0l2UjZlYmlKelc4TmVadG5JWklkcTFrUExqaTNiM2FsOEFQLUFqaURjdVlFcXZKS2Z2dDJnczJHYzRRd2h5Y01KZVpaYXNKNWRoTW0yRkRWMVdnNXhR?oc=5",
+      "status": "DONE",
+      "teams": [
+        "AIK"
+      ],
+      "published": "2023-06-30 07:00",
+      "timestamp": 1688108400.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUlBGT0FWNUpRdUU2SUJVRm90Z3FuV0tDQ0UwdFlmQzYtVjBhM0xOQmo5bkljZWxhWWxmdGxaS0JjeGlBVlQ0cjVhaGswQ2RnRUVZbjNtVHNiWThDQVZmQ1VyQ3RNZkNPb0V6SzFLR1dYbXBnMG03d2E3NEN1bF9GZkFiRDl3bWNPM2hoeEE1b0Jjc3Zy?oc=5",
+      "source": "Sportbladet",
+      "title": "Avslöjar: Castegren klar för Sirius",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUlBGT0FWNUpRdUU2SUJVRm90Z3FuV0tDQ0UwdFlmQzYtVjBhM0xOQmo5bkljZWxhWWxmdGxaS0JjeGlBVlQ0cjVhaGswQ2RnRUVZbjNtVHNiWThDQVZmQ1VyQ3RNZkNPb0V6SzFLR1dYbXBnMG03d2E3NEN1bF9GZkFiRDl3bWNPM2hoeEE1b0Jjc3Zy?oc=5",
+      "status": "DONE",
+      "teams": [
+        "IK Sirius"
+      ],
+      "published": "2023-06-21 07:00",
+      "timestamp": 1687330800.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNX1hrdzNWMEVzSm1heEhOTHlYMDl5Y0dTdHlBMXNvdlJDY0phY0lkU2tNX1lYb2dGMkxtZzFSX052M2M4ci0yVmRMc0tFZFFJVlN4QnFzaGhnVjY2eHZ0M2R5YkNyTVl6MWxvUlY1bndrVFZfc1dXeDdRSElyQzdkQWdvR3dfUmVySzFMWlEzcUdQRVBWeVdnMlc2RQ?oc=5",
+      "source": "Sportbladet",
+      "title": "Bosnisk mittfältare klar för AIK",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNX1hrdzNWMEVzSm1heEhOTHlYMDl5Y0dTdHlBMXNvdlJDY0phY0lkU2tNX1lYb2dGMkxtZzFSX052M2M4ci0yVmRMc0tFZFFJVlN4QnFzaGhnVjY2eHZ0M2R5YkNyTVl6MWxvUlY1bndrVFZfc1dXeDdRSElyQzdkQWdvR3dfUmVySzFMWlEzcUdQRVBWeVdnMlc2RQ?oc=5",
+      "status": "DONE",
+      "teams": [
+        "AIK"
+      ],
+      "published": "2023-06-19 07:00",
+      "timestamp": 1687158000.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSDBTTFFxMThpRC1XV1Z2VmxqUTA0eEpxTmJVenI3XzZHZ04wNlMteE4yMlBsS2xDOFlhUU1sRmRCbG8zZU95ZDNvQXRIaUE2WjBVeUszbTFPNi1xZVhEYnBCZlhCSTFMTVBTYUtkeW9lQjZMUXJpdEVJeko0ODh4OVZCdkhnVzF0MmNZN210VGdqZkkyRUE0NU9NTTVwN0RXZlhKU0F3STQ?oc=5",
+      "source": "Sportbladet",
+      "title": "Avslöjar: Ny digital kanal ska sända SHL och allsvenskan",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSDBTTFFxMThpRC1XV1Z2VmxqUTA0eEpxTmJVenI3XzZHZ04wNlMteE4yMlBsS2xDOFlhUU1sRmRCbG8zZU95ZDNvQXRIaUE2WjBVeUszbTFPNi1xZVhEYnBCZlhCSTFMTVBTYUtkeW9lQjZMUXJpdEVJeko0ODh4OVZCdkhnVzF0MmNZN210VGdqZkkyRUE0NU9NTTVwN0RXZlhKU0F3STQ?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2023-06-07 07:00",
+      "timestamp": 1686121200.0
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObUNSREpLRFI5Tkl6WmJtUXRWY2VlaDJPdnl5NGpVRjNmZ01xbUdWS0JsNE9Sc0dRaWJ2bS0xTmpuVW91MDA3RnVrVi0wd09jZ0YzZEl0TEpjcDZMbi0tY1lRQ0xKZzNyQmF1Z285Zzh5OHpHMkJXV0FvMkRiQXl1ZzcxSVhuUE9CY2tXUHNFZzQtLUMzTFVZNllKM3NQOXo4dUU0?oc=5",
@@ -868,6 +1049,18 @@
       ],
       "published": "2017-01-02 08:00",
       "timestamp": 1483344000.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcGNPTmRPcUluNTMtNEJJQTh5cGp0LTBHcHFzbThXcEhsVTZwMVJ0a2VWdnlhdjY3ZGNIRFRTMlZoNWNQWGxlYmlPN0hqb2RWUWtKVHdPRTlnUC14aDBHVTFpZS1xZzJuMU9ObGlONzdUYmtaNl9XMU85NEQ2RzllMUtsQXZLaG1mMWJMSHdzUzlHUzZEYXZqZENjd2c?oc=5",
+      "source": "Sportbladet",
+      "title": "(+) Lista: Allsvenskans 15 hetaste silly-namn",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcGNPTmRPcUluNTMtNEJJQTh5cGp0LTBHcHFzbThXcEhsVTZwMVJ0a2VWdnlhdjY3ZGNIRFRTMlZoNWNQWGxlYmlPN0hqb2RWUWtKVHdPRTlnUC14aDBHVTFpZS1xZzJuMU9ObGlONzdUYmtaNl9XMU85NEQ2RzllMUtsQXZLaG1mMWJMSHdzUzlHUzZEYXZqZENjd2c?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2015-11-17 08:00",
+      "timestamp": 1447747200.0
     }
   ]
 }
