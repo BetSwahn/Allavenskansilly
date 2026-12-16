@@ -1,7 +1,103 @@
 {
-  "last_updated": "2026-12-15 16:11",
-  "count": 88,
+  "last_updated": "2026-12-16 07:45",
+  "count": 100,
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcmJvbFJ4VWdmT0dmU2NDVWNKallLc3lnU0JpVnNzeEZ6ZjV5Y0hDM1RBejZ6ZndiS3IyMzhTOVlHNVc2RUI0RXh0SEZXMS1hUDNtdHNTR202ejg4VFNNbUpHVTVXNkVsaFFfSDI3TmtNeWZwU1dLZHh3THlhTjhYbzNoQVk4d0tMRjlyam1YbUdrZzhNUVFnZFdB?oc=5",
+      "source": "Expressen",
+      "title": "”Jag frågade henne varför”",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcmJvbFJ4VWdmT0dmU2NDVWNKallLc3lnU0JpVnNzeEZ6ZjV5Y0hDM1RBejZ6ZndiS3IyMzhTOVlHNVc2RUI0RXh0SEZXMS1hUDNtdHNTR202ejg4VFNNbUpHVTVXNkVsaFFfSDI3TmtNeWZwU1dLZHh3THlhTjhYbzNoQVk4d0tMRjlyam1YbUdrZzhNUVFnZFdB?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-15 21:02",
+      "timestamp": 1797368523.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMWhKMWlKQ0QyTnhva0hob1hPakhhVzRvRHpHV3RCaVF1RnFCdHVDeFVwcFlXdzQ1ZV9xVG91a3loUVB6bDU4OVNoNDJDc1BSS1R6NmpqMkpfelc5MVFXWmUxdGZqbERTSHEwc29MUC1WNHpqUXJIb3hZTW5tS1pmWmlMUWpVa1htV2VIbUdleXlBVmxabXF0ZGMybm0tQQ?oc=5",
+      "source": "Expressen",
+      "title": "Snuvat på straff i slutsekunderna",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMWhKMWlKQ0QyTnhva0hob1hPakhhVzRvRHpHV3RCaVF1RnFCdHVDeFVwcFlXdzQ1ZV9xVG91a3loUVB6bDU4OVNoNDJDc1BSS1R6NmpqMkpfelc5MVFXWmUxdGZqbERTSHEwc29MUC1WNHpqUXJIb3hZTW5tS1pmWmlMUWpVa1htV2VIbUdleXlBVmxabXF0ZGMybm0tQQ?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-15 20:10",
+      "timestamp": 1797365435.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdFQxNzluVGpSakZXR3R1b0RKTkI5Sm82aG9RNHI4WXJBbXVsbDNvZU42YmZ1YS15Ul85bHZLX3NDMGFaWVNvc09SZWtqaFRsMEViQmg4MFRPcDVOdUMyRFNKZWN4anVWa1A2cG5yOTFtN083Mm5VcVZTX0FmQXoyMkNXclhucmc1Q0lGVEZpYWpieU0?oc=5",
+      "source": "Expressen",
+      "title": "Galna vikthetsen: ”Står i kontraktet”",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdFQxNzluVGpSakZXR3R1b0RKTkI5Sm82aG9RNHI4WXJBbXVsbDNvZU42YmZ1YS15Ul85bHZLX3NDMGFaWVNvc09SZWtqaFRsMEViQmg4MFRPcDVOdUMyRFNKZWN4anVWa1A2cG5yOTFtN083Mm5VcVZTX0FmQXoyMkNXclhucmc1Q0lGVEZpYWpieU0?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-15 19:00",
+      "timestamp": 1797361214.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPS1dsRjJWTmJxSm42ZEstTWk0cWh0QVRkbWZHQU1PV3JtTXZOd0wyWnlTbm13ZmRPQ1NnZXJEaFd2M09ZZ1hEcEMtdWJReVVVTUl5R1pkci1QX1J3V09DSGQyTWp6UVB0XzdHQjlYRGxBQml4YS0zRjJqdlVoTFdoaTVHZkNmcm9Rd01FX2tqQWxXLUk?oc=5",
+      "source": "Expressen",
+      "title": "Lämnar BP för 25 miljoner kr",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPS1dsRjJWTmJxSm42ZEstTWk0cWh0QVRkbWZHQU1PV3JtTXZOd0wyWnlTbm13ZmRPQ1NnZXJEaFd2M09ZZ1hEcEMtdWJReVVVTUl5R1pkci1QX1J3V09DSGQyTWp6UVB0XzdHQjlYRGxBQml4YS0zRjJqdlVoTFdoaTVHZkNmcm9Rd01FX2tqQWxXLUk?oc=5",
+      "status": "DONE",
+      "teams": [
+        "IF Brommapojkarna"
+      ],
+      "published": "2026-12-15 17:46",
+      "timestamp": 1797356804.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOckVtN1JGZG1iZmcyZXg5S2EzbEs0RE91c2RhR0JKZEdzd2tUQmJMbjVqRVJ2dTJ2YnUxZHM4ekZaeWxubzJKN3dON3lPUE52WVlxMGZ1WlhEU3lsamw4c0VkdnZxSHA3MGF6R2s0T3ZvVVNiTkFqcXJCeW9fc2hCVkZ1R19nNXZMUzFNcXB1R3V3dGN3bXJSckZVcmlUa1NQaDRuSDFXaUlHY1U?oc=5",
+      "source": "Expressen",
+      "title": "Erika Eleniak avslöjar märkligaste onlydans-önskemålen",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOckVtN1JGZG1iZmcyZXg5S2EzbEs0RE91c2RhR0JKZEdzd2tUQmJMbjVqRVJ2dTJ2YnUxZHM4ekZaeWxubzJKN3dON3lPUE52WVlxMGZ1WlhEU3lsamw4c0VkdnZxSHA3MGF6R2s0T3ZvVVNiTkFqcXJCeW9fc2hCVkZ1R19nNXZMUzFNcXB1R3V3dGN3bXJSckZVcmlUa1NQaDRuSDFXaUlHY1U?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-15 14:03",
+      "timestamp": 1797343425.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxON1JnU1hhZ1NFeW1QMHQ0UnRUY1NSZlFtbXNheGZWVDFISVluYndZVk9jYkdWeGRTU3JoTk01TnkzSzdHTVYzVldoZHdqOG10WTRtTDVacEJnbC1HLVk3YVBwWTV0YmQzUmNWQm9UWTlycWRxR2xXWEJ0RUVNbW9vbklHTWk3eEhsY0h2bHN2dVdIaUpUMU11Vzk4SEdiT1AwdWc?oc=5",
+      "source": "Expressen",
+      "title": "SVT-experten avslöjar – så får han skidåkarna att prata",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxON1JnU1hhZ1NFeW1QMHQ0UnRUY1NSZlFtbXNheGZWVDFISVluYndZVk9jYkdWeGRTU3JoTk01TnkzSzdHTVYzVldoZHdqOG10WTRtTDVacEJnbC1HLVk3YVBwWTV0YmQzUmNWQm9UWTlycWRxR2xXWEJ0RUVNbW9vbklHTWk3eEhsY0h2bHN2dVdIaUpUMU11Vzk4SEdiT1AwdWc?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-15 05:30",
+      "timestamp": 1797312641.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVHMwNnF6NzIyVG5qYWRMTjlwdHJYMEVIeEtxTE9IMF9nUXpOS2VFajEwNUJjRzBkbWJoSzdGZVZYbGVrQUR2a2p1bjhGRGV1MjljcTlkZk82VVgxbGxYS2h1cW5QMzNDRlFXajRrbzVOU3lFMzl6Ry1fMWNPVU1rVktUaw?oc=5",
+      "source": "Expressen",
+      "title": "Avslöjar lönerna i doldisligorna: ”En no-brainer”",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVHMwNnF6NzIyVG5qYWRMTjlwdHJYMEVIeEtxTE9IMF9nUXpOS2VFajEwNUJjRzBkbWJoSzdGZVZYbGVrQUR2a2p1bjhGRGV1MjljcTlkZk82VVgxbGxYS2h1cW5QMzNDRlFXajRrbzVOU3lFMzl6Ry1fMWNPVU1rVktUaw?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-15 04:00",
+      "timestamp": 1797307202.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSTBTWDgwNFNNejdjYW1tS3RId1lOOTl2bFBJMnFQcERqNndhZzgwUFJHZFFoMDhqU0lFRjdadHI5c1FZcVNBOUQ3T2ZwUVQwNjhYcWNieXNoSGswNTFXTmkxNlFrd19WOUdkZnBxSzFfV1ctQkpnX2xlUTRmUEdSc2ItYjl3dExjSEo5aU5VLVlLMWRVRkUzQ0hlbmtDa1c5R0dWZFZhMEZ4SzlSZHc?oc=5",
+      "source": "Expressen",
+      "title": "Medlemsmötet inifrån: ”Blåvitt hänger inte med” • Sanningen om kontraktet",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSTBTWDgwNFNNejdjYW1tS3RId1lOOTl2bFBJMnFQcERqNndhZzgwUFJHZFFoMDhqU0lFRjdadHI5c1FZcVNBOUQ3T2ZwUVQwNjhYcWNieXNoSGswNTFXTmkxNlFrd19WOUdkZnBxSzFfV1ctQkpnX2xlUTRmUEdSc2ItYjl3dExjSEo5aU5VLVlLMWRVRkUzQ0hlbmtDa1c5R0dWZFZhMEZ4SzlSZHc?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "IFK Göteborg"
+      ],
+      "published": "2026-12-15 00:15",
+      "timestamp": 1797293701.0
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZ0J2TmhQdXpfWjYtM2hUaFFHTkRndkpVQjdzalBLSl9XWllobnNKcjVOOGFSQl9MNlJ1TFg5MV9KcGE1Tmcya2FhR2hGUzU0cnMwZG91ZGFQWVhGc1pxZVZSamdNbEFfNGhkVjNNTlA1bDNPel9wcW9MUUpPQ3M0MW9WWm1RMDAzOWxHSWh5Z2VOWFhR?oc=5",
       "source": "Expressen",
@@ -726,6 +822,18 @@
       "timestamp": 1796222562.0
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc0RqZFc1aUhURGRrX2pBSUlfdnpUVVVMNWVzZFQ3VmU4SFVuTmNXcURrRUx5QU1vWlQ5WkZHVzhrQUo4YWdoTndyS2dmSjl0ZWtjaVdwUlgzenRpY2NVbEdjblF0ZU4zVWxSRWs5ZlZaVFE2Yk5NVV9mT1F6OVlQd21Gd1hQTEVQTVdKMlZkTU9RdnV4ZUJnWFk1NG9fRWx0VFY3bWFEaWtFajdrX0E?oc=5",
+      "source": "Sportbladet",
+      "title": "Allsvenskan inifrån: Avslöjar – AIK beredd med rekordbud",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc0RqZFc1aUhURGRrX2pBSUlfdnpUVVVMNWVzZFQ3VmU4SFVuTmNXcURrRUx5QU1vWlQ5WkZHVzhrQUo4YWdoTndyS2dmSjl0ZWtjaVdwUlgzenRpY2NVbEdjblF0ZU4zVWxSRWs5ZlZaVFE2Yk5NVV9mT1F6OVlQd21Gd1hQTEVQTVdKMlZkTU9RdnV4ZUJnWFk1NG9fRWx0VFY3bWFEaWtFajdrX0E?oc=5",
+      "status": "BID",
+      "teams": [
+        "AIK"
+      ],
+      "published": "2026-10-22 07:00",
+      "timestamp": 1792652400.0
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSEx5bzJISDNQbWZPd1J6V2lkZUNKQzdYZTlOSmk5XzV4RFJDNWp0UllCZ3lUeS15d1dNa29LcnNfTVFqbTZIOTlWTFlPMW5ER19HeUZ0Y1ZqY3ppdWdiX1FoajQ1bzRpVDRfUjVGeF82YXVPdk14QmNwVFhuNV9nLUlncUs0YjNTU1NFeEJNdEx5ZVdWQzJWZkdibmExWml0azlUUXdn?oc=5",
       "source": "Sportbladet",
       "title": "Lahdo tillbaka i allsvenskan – klar för MFF",
@@ -748,6 +856,18 @@
       ],
       "published": "2026-06-12 07:00",
       "timestamp": 1781247600.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUWtCV21HVXlWNG1MRDZhNV8zSWVfQ29LQXRnQ1RWZjZIaHRfX2hKbTlSdGViclZSYnpONTVQSTAwTVJwUlJoZTNqeXRXOGNvUlhyUHJUbXdoZ2xuN2FGc193Mkh2Qjl3MnA5VWo0U1FmV2ZmV293S3J2T0FCVkw2X1A5UFhranZwTE1CUUFSVXROd0lwVDhlbHUzS3RxYi1xc0cwRm5TMTdHamJKOWNjcUM5R2QweHJOMWZvOXdUcXpPdw?oc=5",
+      "source": "Sportbladet",
+      "title": "AVSLÖJAR: Allsvensk konkurrent jagar Fesshaie",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUWtCV21HVXlWNG1MRDZhNV8zSWVfQ29LQXRnQ1RWZjZIaHRfX2hKbTlSdGViclZSYnpONTVQSTAwTVJwUlJoZTNqeXRXOGNvUlhyUHJUbXdoZ2xuN2FGc193Mkh2Qjl3MnA5VWo0U1FmV2ZmV293S3J2T0FCVkw2X1A5UFhranZwTE1CUUFSVXROd0lwVDhlbHUzS3RxYi1xc0cwRm5TMTdHamJKOWNjcUM5R2QweHJOMWZvOXdUcXpPdw?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-01-26 08:00",
+      "timestamp": 1769414400.0
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNmNkbGZfcGljeWdYamRJeUxxeFNSWE1XUDlhX2JWN0t2V0U2Wk41OGRmNW1fYzRTbV9MYlN1XzN4c2FrNnVKYXpxV0pMTFJBdDAwRjNyWnJFUFQxRUt4OXF1bjE3NDdjOEpzaGhqZlpqb3c0bzRBNFBkZFBVMGJCZ1otdThOYTVrZm15bjZja0JxUzhBS2N3YklGa2IwQk93cTNQZEdZbDc2aVNlMExlSnNTMA?oc=5",
@@ -784,6 +904,18 @@
       ],
       "published": "2025-07-10 07:00",
       "timestamp": 1752130800.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSE1Delkyd0UzeEVUQnF3RTdIT04zdGZyZGgwbEVtQ2xheXBQY3lnZHUwYVZRN095UXRzUkNUWmUyX015UWFxbVMzd1NxTC1xN3VaYzZJclZzTktuMW9PZGlBV25oQmk3cEVzNXpxMDE5cEl2SFRaM3J1VnpCajZ5UHNnUzN0Q0U5R29zVDl1anRMS0lSdGZ1QjFHM28weF9qTF9tUHhMaWc1UU9iY3ZjWmlDVQ?oc=5",
+      "source": "Sportbladet",
+      "title": "Robin Olsen klar för Malmö FF – återvänder till allsvenskan",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSE1Delkyd0UzeEVUQnF3RTdIT04zdGZyZGgwbEVtQ2xheXBQY3lnZHUwYVZRN095UXRzUkNUWmUyX015UWFxbVMzd1NxTC1xN3VaYzZJclZzTktuMW9PZGlBV25oQmk3cEVzNXpxMDE5cEl2SFRaM3J1VnpCajZ5UHNnUzN0Q0U5R29zVDl1anRMS0lSdGZ1QjFHM28weF9qTF9tUHhMaWc1UU9iY3ZjWmlDVQ?oc=5",
+      "status": "DONE",
+      "teams": [
+        "Malmö FF"
+      ],
+      "published": "2025-04-24 07:00",
+      "timestamp": 1745478000.0
     },
     {
       "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeHR1VGdIekE5ckRxeEZMNTdxejVkUlVseWNyU0xJVlpwOExKaG1BYkVsZG5KaFkxczJYcFpJbDBGNVU0UXNpcDJNRy1nd2xjWF9LcWF5MWNoUW1aQlB4U1lka3BxYlhMVzZiUUl1NXo1UzFFVTRSc20wUG5kR1paa2k0RnNFUjJwY3lNWkFTZENGMTY3ZllPbjgzbzZ4Zw?oc=5",
@@ -881,6 +1013,19 @@
       ],
       "published": "2024-01-11 08:00",
       "timestamp": 1704960000.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWUtldnBwTUNCZ3QycGYxaGRES0xyV0ViQ0hYMnhOMUxydUhLQWIwZm4wY1lOVW01UU9mLTZwZEdSTUFSRG4xMEhPU0dBT3dzOGp6RjRIeUM5dVBUTlJsLTF2NHRoUlBjNHh1Q0ZYbTVfeE5IYnFZM3ZoUXFqTW5kTWVvUVk5TFJWTHNFNUNZSkdfY1duMFY4REdsRERHVHZ2WjdjZ2dHaDNTbFRibE9scg?oc=5",
+      "source": "Sportbladet",
+      "title": "Allsvenskan: Ismael Diawara lämnar Malmö FF klar för AIK",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWUtldnBwTUNCZ3QycGYxaGRES0xyV0ViQ0hYMnhOMUxydUhLQWIwZm4wY1lOVW01UU9mLTZwZEdSTUFSRG4xMEhPU0dBT3dzOGp6RjRIeUM5dVBUTlJsLTF2NHRoUlBjNHh1Q0ZYbTVfeE5IYnFZM3ZoUXFqTW5kTWVvUVk5TFJWTHNFNUNZSkdfY1duMFY4REdsRERHVHZ2WjdjZ2dHaDNTbFRibE9scg?oc=5",
+      "status": "DONE",
+      "teams": [
+        "AIK",
+        "Malmö FF"
+      ],
+      "published": "2023-12-28 08:00",
+      "timestamp": 1703750400.0
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQmtqT1ZLSFJMa09YYzFiOF9XUUJOb29GYTFhWUZ5WmVneXlrM0ExN3h6NWt6eW1zMzgzejFQeVlfNjBOQmdYYll3aDR6T0l2UjZlYmlKelc4TmVadG5JWklkcTFrUExqaTNiM2FsOEFQLUFqaURjdVlFcXZKS2Z2dDJnczJHYzRRd2h5Y01KZVpaYXNKNWRoTW0yRkRWMVdnNXhR?oc=5",
