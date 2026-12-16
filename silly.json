@@ -1,7 +1,31 @@
 {
-  "last_updated": "2026-12-16 07:45",
+  "last_updated": "2026-12-16 18:45",
   "count": 100,
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNczEyX3h2bmZuaFRtM2daczlySDVjYUc2Q2l0akl0TXVmRnpTVHJFNjhobG5rWFpmRVROSDdOZkdMUGhTdDZ2TnpfV3d2RWlKS205X21LTFF0dm9JNzdaaWhzQ3FRWTlTQXU0bTdtNzV6cnJKVXhWSzZJQ2VxSWFrV0JwVEtIcUg3T0FZNDJRYkEzWlBpRUV4bXZmT2tkWml1RndLN0VGRQ?oc=5",
+      "source": "Expressen",
+      "title": "AVSLÖJAR: Hammarby är i dialog med Manchester United",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNczEyX3h2bmZuaFRtM2daczlySDVjYUc2Q2l0akl0TXVmRnpTVHJFNjhobG5rWFpmRVROSDdOZkdMUGhTdDZ2TnpfV3d2RWlKS205X21LTFF0dm9JNzdaaWhzQ3FRWTlTQXU0bTdtNzV6cnJKVXhWSzZJQ2VxSWFrV0JwVEtIcUg3T0FZNDJRYkEzWlBpRUV4bXZmT2tkWml1RndLN0VGRQ?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Hammarby"
+      ],
+      "published": "2026-12-16 16:48",
+      "timestamp": 1797439724.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOanFSUm1hUVpHcnVSZGdUSWVwaHlfaUh5REtqLTk2WXowX0E2b3l4ejhSM1pXMFhaYWNKQlJNMkdVdVJlZTdxTURXdzJZeGlYTDQxcllpcmNYTlpISlJOTVVfLVZDUU5FMlpCaUwxbXZhTFdLelpwcGNJR3dvZmhoY2ZSMExVZHJuVjhlalhRLXhmeEtIOVdUQ1pib1o3TUNGMVB4bVUzNkg?oc=5",
+      "source": "Sportbladet",
+      "title": "Avslöjar: Palicka blir tv-expert på VM",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOanFSUm1hUVpHcnVSZGdUSWVwaHlfaUh5REtqLTk2WXowX0E2b3l4ejhSM1pXMFhaYWNKQlJNMkdVdVJlZTdxTURXdzJZeGlYTDQxcllpcmNYTlpISlJOTVVfLVZDUU5FMlpCaUwxbXZhTFdLelpwcGNJR3dvZmhoY2ZSMExVZHJuVjhlalhRLXhmeEtIOVdUQ1pib1o3TUNGMVB4bVUzNkg?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-16 16:27",
+      "timestamp": 1797438424.0
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcmJvbFJ4VWdmT0dmU2NDVWNKallLc3lnU0JpVnNzeEZ6ZjV5Y0hDM1RBejZ6ZndiS3IyMzhTOVlHNVc2RUI0RXh0SEZXMS1hUDNtdHNTR202ejg4VFNNbUpHVTVXNkVsaFFfSDI3TmtNeWZwU1dLZHh3THlhTjhYbzNoQVk4d0tMRjlyam1YbUdrZzhNUVFnZFdB?oc=5",
       "source": "Expressen",
@@ -1182,30 +1206,6 @@
       ],
       "published": "2017-02-13 08:00",
       "timestamp": 1486972800.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNktzeWdLb211dGlOQndNTlA1c25HWmprRWM1eEFFUlg5TThXTzVRc0cyR3laSnpoalU1R3BWbXFMOGNWSjFNUFlwVHZHV2l5T2s0UTRVRzJPbkk3dWlVd19wbkVlMWtFd0oxTFNQcHpYMDdENDFrSkpLNjNJU3JtVjZzLTVQZGdGS1lvZTdha1hIS05oa1hj?oc=5",
-      "source": "Sportbladet",
-      "title": "Silly-extra: Betyg – Så bra är DITT lag just nu",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNktzeWdLb211dGlOQndNTlA1c25HWmprRWM1eEFFUlg5TThXTzVRc0cyR3laSnpoalU1R3BWbXFMOGNWSjFNUFlwVHZHV2l5T2s0UTRVRzJPbkk3dWlVd19wbkVlMWtFd0oxTFNQcHpYMDdENDFrSkpLNjNJU3JtVjZzLTVQZGdGS1lvZTdha1hIS05oa1hj?oc=5",
-      "status": "RUMOR",
-      "teams": [
-        "Allsvenskan"
-      ],
-      "published": "2017-01-02 08:00",
-      "timestamp": 1483344000.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcGNPTmRPcUluNTMtNEJJQTh5cGp0LTBHcHFzbThXcEhsVTZwMVJ0a2VWdnlhdjY3ZGNIRFRTMlZoNWNQWGxlYmlPN0hqb2RWUWtKVHdPRTlnUC14aDBHVTFpZS1xZzJuMU9ObGlONzdUYmtaNl9XMU85NEQ2RzllMUtsQXZLaG1mMWJMSHdzUzlHUzZEYXZqZENjd2c?oc=5",
-      "source": "Sportbladet",
-      "title": "(+) Lista: Allsvenskans 15 hetaste silly-namn",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcGNPTmRPcUluNTMtNEJJQTh5cGp0LTBHcHFzbThXcEhsVTZwMVJ0a2VWdnlhdjY3ZGNIRFRTMlZoNWNQWGxlYmlPN0hqb2RWUWtKVHdPRTlnUC14aDBHVTFpZS1xZzJuMU9ObGlONzdUYmtaNl9XMU85NEQ2RzllMUtsQXZLaG1mMWJMSHdzUzlHUzZEYXZqZENjd2c?oc=5",
-      "status": "RUMOR",
-      "teams": [
-        "Allsvenskan"
-      ],
-      "published": "2015-11-17 08:00",
-      "timestamp": 1447747200.0
     }
   ]
 }
