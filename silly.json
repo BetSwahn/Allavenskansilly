@@ -1,7 +1,19 @@
 {
-  "last_updated": "2026-12-16 18:45",
+  "last_updated": "2026-12-17 00:49",
   "count": 100,
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNajB5VGpnSTkybnl4ZDdpWTJGZ1lLYkpNbVRLS0VOa0ZFb2RMcnlSeE40RmJwR2l0LVlBYW1CQzNPaDhhdkR5UWI1UUhLNnAzS1YtNGZHWnR1ODR1M0RQNjgzNnNWUTJJYnVMRGJkZHdPdnZReU5kV0dIbUlzU19CRXluR2hjLXQ3MjB5bk9LaHFNQ3V6bFcwS1NYSVdDY1otR29TbEh1Uk13bzktSUtyeg?oc=5",
+      "source": "Sportbladet",
+      "title": "AVSLÖJAR: Allsvenska klubben värvar norskt",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNajB5VGpnSTkybnl4ZDdpWTJGZ1lLYkpNbVRLS0VOa0ZFb2RMcnlSeE40RmJwR2l0LVlBYW1CQzNPaDhhdkR5UWI1UUhLNnAzS1YtNGZHWnR1ODR1M0RQNjgzNnNWUTJJYnVMRGJkZHdPdnZReU5kV0dIbUlzU19CRXluR2hjLXQ3MjB5bk9LaHFNQ3V6bFcwS1NYSVdDY1otR29TbEh1Uk13bzktSUtyeg?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-16 18:57",
+      "timestamp": 1797447428.0
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNczEyX3h2bmZuaFRtM2daczlySDVjYUc2Q2l0akl0TXVmRnpTVHJFNjhobG5rWFpmRVROSDdOZkdMUGhTdDZ2TnpfV3d2RWlKS205X21LTFF0dm9JNzdaaWhzQ3FRWTlTQXU0bTdtNzV6cnJKVXhWSzZJQ2VxSWFrV0JwVEtIcUg3T0FZNDJRYkEzWlBpRUV4bXZmT2tkWml1RndLN0VGRQ?oc=5",
       "source": "Expressen",
@@ -25,6 +37,18 @@
       ],
       "published": "2026-12-16 16:27",
       "timestamp": 1797438424.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRGdRZ3NlZC1zajQwbUdHaUVkMWlDY1NkX3ZJd0lVZXo4NldvLUhBd2o0VzZVZmdiMUpLSnJzeWtpR2VHbVBSVFJ3cWc2ejZzQW1lVU5QaHJ0elBWMkJMZGo3c1RLNUJYUFdZRElSYU5FeE9jcXdFYkRWWW13dUQ4M01n?oc=5",
+      "source": "Expressen",
+      "title": "De spelar på Rosendal Garden Party i sommar",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRGdRZ3NlZC1zajQwbUdHaUVkMWlDY1NkX3ZJd0lVZXo4NldvLUhBd2o0VzZVZmdiMUpLSnJzeWtpR2VHbVBSVFJ3cWc2ejZzQW1lVU5QaHJ0elBWMkJMZGo3c1RLNUJYUFdZRElSYU5FeE9jcXdFYkRWWW13dUQ4M01n?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-16 11:09",
+      "timestamp": 1797419374.0
     },
     {
       "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcmJvbFJ4VWdmT0dmU2NDVWNKallLc3lnU0JpVnNzeEZ6ZjV5Y0hDM1RBejZ6ZndiS3IyMzhTOVlHNVc2RUI0RXh0SEZXMS1hUDNtdHNTR202ejg4VFNNbUpHVTVXNkVsaFFfSDI3TmtNeWZwU1dLZHh3THlhTjhYbzNoQVk4d0tMRjlyam1YbUdrZzhNUVFnZFdB?oc=5",
@@ -846,6 +870,18 @@
       "timestamp": 1796222562.0
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBRMm44eDNYMzJDeXRZbTBaTlpnejJTN1pGZWZQeUZzelN3djhXZno4dmRYeC1acUFFQUkzLXBvWjZKbDJRNjNwZUQ3TzhPMVJNWXdXdTZpMTlPaWdROHZ3SUdkMVhGWjQ5?oc=5",
+      "source": "Sportbladet",
+      "title": "20/11 Sillyklubben",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBRMm44eDNYMzJDeXRZbTBaTlpnejJTN1pGZWZQeUZzelN3djhXZno4dmRYeC1acUFFQUkzLXBvWjZKbDJRNjNwZUQ3TzhPMVJNWXdXdTZpMTlPaWdROHZ3SUdkMVhGWjQ5?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-11-20 08:00",
+      "timestamp": 1795161600.0
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc0RqZFc1aUhURGRrX2pBSUlfdnpUVVVMNWVzZFQ3VmU4SFVuTmNXcURrRUx5QU1vWlQ5WkZHVzhrQUo4YWdoTndyS2dmSjl0ZWtjaVdwUlgzenRpY2NVbEdjblF0ZU4zVWxSRWs5ZlZaVFE2Yk5NVV9mT1F6OVlQd21Gd1hQTEVQTVdKMlZkTU9RdnV4ZUJnWFk1NG9fRWx0VFY3bWFEaWtFajdrX0E?oc=5",
       "source": "Sportbladet",
       "title": "Allsvenskan inifrån: Avslöjar – AIK beredd med rekordbud",
@@ -1170,42 +1206,6 @@
       ],
       "published": "2020-02-04 08:00",
       "timestamp": 1580803200.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeVlWMUlhT2lKcmRWbHFvVG1XWWtoclhVanhfLU5OT29PbkU4UlZZWUZhVnAxNmVWeGo3VVJyd2VJREVlVEhrYzBvcEZ4RXZEOE9yNDk2TS0xLUFYWHVBLUJGNDJJN0t4dXZQUVo2SC16b3Y2WnhDNXIwOEZibW55M2RGSV81OHdyYXhVNkExU05QMmc5WHFn?oc=5",
-      "source": "Sportbladet",
-      "title": "Allsvenskan: Sead Haksabanovic klar för IFK Norrköping",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeVlWMUlhT2lKcmRWbHFvVG1XWWtoclhVanhfLU5OT29PbkU4UlZZWUZhVnAxNmVWeGo3VVJyd2VJREVlVEhrYzBvcEZ4RXZEOE9yNDk2TS0xLUFYWHVBLUJGNDJJN0t4dXZQUVo2SC16b3Y2WnhDNXIwOEZibW55M2RGSV81OHdyYXhVNkExU05QMmc5WHFn?oc=5",
-      "status": "DONE",
-      "teams": [
-        "IFK Norrköping"
-      ],
-      "published": "2019-01-17 08:00",
-      "timestamp": 1547712000.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdWtTQ2JSSXZTRWtycTFka2xHTk1BTVE1V1RWQjNaNHFKLW1ZQXJlYkg2VjVscUdkaUNrX1ZqckFkNWpKWldLVUs5UHZfVWhHZTk1VkRnbTg5VVBJQjRmVFFYTHdKR3lNa0x0ZmtYWUlSbjBvNkdVZ1U3YXdYSGR1WHg3cnJmUTR2SFJOTHdkNURqbDN5ekZsbTZn?oc=5",
-      "source": "Sportbladet",
-      "title": "Officiellt: Simon Thern klar för ”Peking”",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdWtTQ2JSSXZTRWtycTFka2xHTk1BTVE1V1RWQjNaNHFKLW1ZQXJlYkg2VjVscUdkaUNrX1ZqckFkNWpKWldLVUs5UHZfVWhHZTk1VkRnbTg5VVBJQjRmVFFYTHdKR3lNa0x0ZmtYWUlSbjBvNkdVZ1U3YXdYSGR1WHg3cnJmUTR2SFJOTHdkNURqbDN5ekZsbTZn?oc=5",
-      "status": "DONE",
-      "teams": [
-        "IFK Norrköping"
-      ],
-      "published": "2018-01-15 08:00",
-      "timestamp": 1516003200.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZ3Zob3lISEFteVFZX0U4MzRMa0NBemgtMzhNOXFVTFNCeXFYd2xPbVZrQWgwSndLT0FxdnY1eTM5X19Od1VYQm43ZEhPTjloQVdYUVM3X3VWTFRpMWFsY25oQl9QZnlkek1WQ0RZYmpoWmNIV205ZjlFNG9ORjFPX1lwVm9xT3lmRGgzMUhGVllmaWxFZWJvMlQ0RzZLaE5uOUE?oc=5",
-      "source": "Sportbladet",
-      "title": "AVSLÖJAR: Svensk fotboll på väg mot miljonregn",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZ3Zob3lISEFteVFZX0U4MzRMa0NBemgtMzhNOXFVTFNCeXFYd2xPbVZrQWgwSndLT0FxdnY1eTM5X19Od1VYQm43ZEhPTjloQVdYUVM3X3VWTFRpMWFsY25oQl9QZnlkek1WQ0RZYmpoWmNIV205ZjlFNG9ORjFPX1lwVm9xT3lmRGgzMUhGVllmaWxFZWJvMlQ0RzZLaE5uOUE?oc=5",
-      "status": "RUMOR",
-      "teams": [
-        "Allsvenskan"
-      ],
-      "published": "2017-02-13 08:00",
-      "timestamp": 1486972800.0
     }
   ]
 }
