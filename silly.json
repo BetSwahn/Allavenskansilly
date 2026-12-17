@@ -1,7 +1,43 @@
 {
-  "last_updated": "2026-12-17 06:58",
+  "last_updated": "2026-12-17 14:10",
   "count": 100,
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSFh6NW8wdkRVNll3TWsyM0Z3dVBMWUdVQkM3M0xzN3hfVVFmRTdaOVFZd0o2VmFUQU0tTms3VEJBUUlhcXdkeGRualp3dkZzc1hVSjF3RTlHcS1lbTVTT19wc0NMdEdkNjEteEVhMFlxNmhxYXB1R1M4UzNfUjF1dkZ3?oc=5",
+      "source": "Expressen",
+      "title": "Avslöjar: Lämnar SHL för Schweiz • har dömt två VM-finaler",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSFh6NW8wdkRVNll3TWsyM0Z3dVBMWUdVQkM3M0xzN3hfVVFmRTdaOVFZd0o2VmFUQU0tTms3VEJBUUlhcXdkeGRualp3dkZzc1hVSjF3RTlHcS1lbTVTT19wc0NMdEdkNjEteEVhMFlxNmhxYXB1R1M4UzNfUjF1dkZ3?oc=5",
+      "status": "DONE",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-17 11:20",
+      "timestamp": 1797506414.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaFdtd1FXY0dRaTFRUmdMU0tTc3phU1hDbGN6QWZ1UU44cC1tUHZzTUVPb2JJaG5KVlFqeUlnTzN1MFlGTVZNdUdzZTJFUFlXT05YUkwyUEE3MWRHZ1lDXzJoVlY0NFhLN0Z5blFZb2JhUFpZbnRxdHk4Z3dpQnVXZFYxdmg?oc=5",
+      "source": "Expressen",
+      "title": "Han lämnar AIK efter en säsong",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaFdtd1FXY0dRaTFRUmdMU0tTc3phU1hDbGN6QWZ1UU44cC1tUHZzTUVPb2JJaG5KVlFqeUlnTzN1MFlGTVZNdUdzZTJFUFlXT05YUkwyUEE3MWRHZ1lDXzJoVlY0NFhLN0Z5blFZb2JhUFpZbnRxdHk4Z3dpQnVXZFYxdmg?oc=5",
+      "status": "DONE",
+      "teams": [
+        "AIK"
+      ],
+      "published": "2026-12-17 11:13",
+      "timestamp": 1797505983.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQlhZLVBSYmtfMW1RRlFNQUFFTkhvRkg2TS1kbVJSaEtSbnl0OEtrZHZNcndlTTh3Z2lmVU9oT0hTOUpQRFFFR2QwVDg1OHM5Y0VyMFl4Umh4cUJmdEpsVThWdi1Fdm5Tcko0Uk1XdWRKbjRzWnFKdnp3bXE4ZFJhQURScHFEd2FfNWxrQWplTldpTExYUDlhUmF5cEhrLXkxNlJNQ1FGb1c4NmJscXdnYmJvb2hRZGF0M0Rn?oc=5",
+      "source": "Sportbladet",
+      "title": "AVSLÖJAR: Sebastian Banozic är nära att återvända till BK Häcken",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQlhZLVBSYmtfMW1RRlFNQUFFTkhvRkg2TS1kbVJSaEtSbnl0OEtrZHZNcndlTTh3Z2lmVU9oT0hTOUpQRFFFR2QwVDg1OHM5Y0VyMFl4Umh4cUJmdEpsVThWdi1Fdm5Tcko0Uk1XdWRKbjRzWnFKdnp3bXE4ZFJhQURScHFEd2FfNWxrQWplTldpTExYUDlhUmF5cEhrLXkxNlJNQ1FGb1c4NmJscXdnYmJvb2hRZGF0M0Rn?oc=5",
+      "status": "BID",
+      "teams": [
+        "BK Häcken"
+      ],
+      "published": "2026-12-17 09:13",
+      "timestamp": 1797498788.0
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNajB5VGpnSTkybnl4ZDdpWTJGZ1lLYkpNbVRLS0VOa0ZFb2RMcnlSeE40RmJwR2l0LVlBYW1CQzNPaDhhdkR5UWI1UUhLNnAzS1YtNGZHWnR1ODR1M0RQNjgzNnNWUTJJYnVMRGJkZHdPdnZReU5kV0dIbUlzU19CRXluR2hjLXQ3MjB5bk9LaHFNQ3V6bFcwS1NYSVdDY1otR29TbEh1Uk13bzktSUtyeg?oc=5",
       "source": "Sportbladet",
@@ -870,6 +906,18 @@
       "timestamp": 1796222562.0
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQamRPWUw4WXhrcFdBOTBLSUZLakw0TjVhOEFrTWtoeWo2eDZpbVRseWlhcFNLTl92R3FNNlJpdG1LLXNCbnJncVdrZDhiSVlQN2ppTm94YXVhNG1WTmpCdnNubDZzdGQxd2FySW9qX011Ml9vOXVyM2xGeW85UlVneGgzV09DNi1qeER3Y2JfRDE3RkNIOFhNZmlES04?oc=5",
+      "source": "Sportbladet",
+      "title": "Avslöjar: Han nobbar Sirius – stannar i konkurrenten",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQamRPWUw4WXhrcFdBOTBLSUZLakw0TjVhOEFrTWtoeWo2eDZpbVRseWlhcFNLTl92R3FNNlJpdG1LLXNCbnJncVdrZDhiSVlQN2ppTm94YXVhNG1WTmpCdnNubDZzdGQxd2FySW9qX011Ml9vOXVyM2xGeW85UlVneGgzV09DNi1qeER3Y2JfRDE3RkNIOFhNZmlES04?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "IK Sirius"
+      ],
+      "published": "2026-11-24 08:00",
+      "timestamp": 1795507200.0
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBRMm44eDNYMzJDeXRZbTBaTlpnejJTN1pGZWZQeUZzelN3djhXZno4dmRYeC1acUFFQUkzLXBvWjZKbDJRNjNwZUQ3TzhPMVJNWXdXdTZpMTlPaWdROHZ3SUdkMVhGWjQ5?oc=5",
       "source": "Sportbladet",
       "title": "20/11 Sillyklubben",
@@ -1158,54 +1206,6 @@
       ],
       "published": "2023-03-10 08:00",
       "timestamp": 1678435200.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTnEtWTZZdW1PWVY4S0xiUFpPM3VCcnlZQktsVEJDR0xVSy1kMUs5dU52YmVuYWx1bGttVGJkQ1ZTejkyYWV6Z2Q3eExRamVYWlZPZ0pVMWpMYTBEdnpkOWw0T3dqN183a0ZrS1VfR3NCQzREWS1LUFM1UjAybkFFaEVHdzFjWmo1SnYyRDQzT1ZUUzh1YmczaWxORUI?oc=5",
-      "source": "Sportbladet",
-      "title": "Officiellt: Ayari klar för Brighton",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTnEtWTZZdW1PWVY4S0xiUFpPM3VCcnlZQktsVEJDR0xVSy1kMUs5dU52YmVuYWx1bGttVGJkQ1ZTejkyYWV6Z2Q3eExRamVYWlZPZ0pVMWpMYTBEdnpkOWw0T3dqN183a0ZrS1VfR3NCQzREWS1LUFM1UjAybkFFaEVHdzFjWmo1SnYyRDQzT1ZUUzh1YmczaWxORUI?oc=5",
-      "status": "DONE",
-      "teams": [
-        "Allsvenskan"
-      ],
-      "published": "2023-01-30 08:00",
-      "timestamp": 1675065600.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUG5UblZheVMxUXFXRndfZFFUb01vcFNOb01RcDdTVnNqNW5pNEV2M2c2VXJEbkQzQWVWY0ZOcGdZN1Vxckw5Vk1uc2lxcGNubk52NGQwTVd5Vlptc2JCWEZ5a3NHYkhfc2tTc2N3QWkza1ZQaDNKSFQxRldJRGIwd2ZJSjRlLUFmdXg0MS0zTXZxZXpBMV9vUnJWWE1xUQ?oc=5",
-      "source": "Sportbladet",
-      "title": "Allsvenskan – avslöjar: Varberg värvar från Hammarby",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUG5UblZheVMxUXFXRndfZFFUb01vcFNOb01RcDdTVnNqNW5pNEV2M2c2VXJEbkQzQWVWY0ZOcGdZN1Vxckw5Vk1uc2lxcGNubk52NGQwTVd5Vlptc2JCWEZ5a3NHYkhfc2tTc2N3QWkza1ZQaDNKSFQxRldJRGIwd2ZJSjRlLUFmdXg0MS0zTXZxZXpBMV9vUnJWWE1xUQ?oc=5",
-      "status": "RUMOR",
-      "teams": [
-        "Hammarby"
-      ],
-      "published": "2022-03-02 08:00",
-      "timestamp": 1646208000.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPc1BOcXRnWW54S0hOUFlialRTYnlmWHBmVTh5Szh4SmxnNDNUZmUtal90WTBuU3BfWVZHal9JMnVLUDRBOEhCd0ZVNEptdjlERDZBX1JGLVJUNjNlZXoydnBQdm5BN0xpS1RPcUJpU1FjbWZBeFQzLXhqelZNTTZ5cXljQmZlX3pXYnVxRVROdkVJaUdQY29RcnFGWVA?oc=5",
-      "source": "Sportbladet",
-      "title": "Sergio Peña klar för Malmö FF: ”Jag ser möjligheter här”",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPc1BOcXRnWW54S0hOUFlialRTYnlmWHBmVTh5Szh4SmxnNDNUZmUtal90WTBuU3BfWVZHal9JMnVLUDRBOEhCd0ZVNEptdjlERDZBX1JGLVJUNjNlZXoydnBQdm5BN0xpS1RPcUJpU1FjbWZBeFQzLXhqelZNTTZ5cXljQmZlX3pXYnVxRVROdkVJaUdQY29RcnFGWVA?oc=5",
-      "status": "DONE",
-      "teams": [
-        "Malmö FF"
-      ],
-      "published": "2021-08-04 07:00",
-      "timestamp": 1628060400.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYUN0UUFudjBIam5kazJMT252QURaZUotUWR6U0kxSDZBWUdPWVNPcUdtT0lZejJxQ1BCekpvVEg2OXo2aHRyaW9BQ2JiM1ZBekpIY2dqeEdXT0JrSHdtWmRTak9ZNlh2ZE1ieFo0NmxkREh5enQ3NVhON2dwaU9vbUpwaHdETzA3Z2FzQTVvN1p2M0pBTzBkcU5GMjhxMlZk?oc=5",
-      "source": "Sportbladet",
-      "title": "Officiellt: Sean Sabetkar klar för Degerfors",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYUN0UUFudjBIam5kazJMT252QURaZUotUWR6U0kxSDZBWUdPWVNPcUdtT0lZejJxQ1BCekpvVEg2OXo2aHRyaW9BQ2JiM1ZBekpIY2dqeEdXT0JrSHdtWmRTak9ZNlh2ZE1ieFo0NmxkREh5enQ3NVhON2dwaU9vbUpwaHdETzA3Z2FzQTVvN1p2M0pBTzBkcU5GMjhxMlZk?oc=5",
-      "status": "DONE",
-      "teams": [
-        "Allsvenskan"
-      ],
-      "published": "2021-03-16 07:00",
-      "timestamp": 1615878000.0
     }
   ]
 }
