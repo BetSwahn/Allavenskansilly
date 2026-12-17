@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17 00:49",
+  "last_updated": "2026-12-17 06:58",
   "count": 100,
   "items": [
     {
@@ -882,6 +882,18 @@
       "timestamp": 1795161600.0
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQ29sYjZab21wcG04V25qSTRES2FvdEJoSVpqSlBzM0xmMEhvenN3blUzOGQtWjB6aHNjcm1rMjQ1TDBmWWloMUl4a1BtdWRINkc2eW1WSmtzTTV3d2FOVGlqM0VtbFpNWU5UQTkwYWtxUUQyQzNndEZWSlhFZFdPWGZXQWI0dXVGbENJaEZsbWNzeGp3Q3F6YV9ZMnBxcG0xNWtaMzVEWTFGZklaR0ZsVlFmc2ZWQ002azloZGpoNFpMZjA5ZTlYZ0NuM3BoaE0?oc=5",
+      "source": "Sportbladet",
+      "title": "(+) AVSLÖJAR: Storklubbarna som Häckens succéspelare kan gå till – jakten trappas upp",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQ29sYjZab21wcG04V25qSTRES2FvdEJoSVpqSlBzM0xmMEhvenN3blUzOGQtWjB6aHNjcm1rMjQ1TDBmWWloMUl4a1BtdWRINkc2eW1WSmtzTTV3d2FOVGlqM0VtbFpNWU5UQTkwYWtxUUQyQzNndEZWSlhFZFdPWGZXQWI0dXVGbENJaEZsbWNzeGp3Q3F6YV9ZMnBxcG0xNWtaMzVEWTFGZklaR0ZsVlFmc2ZWQ002azloZGpoNFpMZjA5ZTlYZ0NuM3BoaE0?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-11-17 08:00",
+      "timestamp": 1794902400.0
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc0RqZFc1aUhURGRrX2pBSUlfdnpUVVVMNWVzZFQ3VmU4SFVuTmNXcURrRUx5QU1vWlQ5WkZHVzhrQUo4YWdoTndyS2dmSjl0ZWtjaVdwUlgzenRpY2NVbEdjblF0ZU4zVWxSRWs5ZlZaVFE2Yk5NVV9mT1F6OVlQd21Gd1hQTEVQTVdKMlZkTU9RdnV4ZUJnWFk1NG9fRWx0VFY3bWFEaWtFajdrX0E?oc=5",
       "source": "Sportbladet",
       "title": "Allsvenskan inifrån: Avslöjar – AIK beredd med rekordbud",
@@ -1172,6 +1184,18 @@
       "timestamp": 1646208000.0
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPc1BOcXRnWW54S0hOUFlialRTYnlmWHBmVTh5Szh4SmxnNDNUZmUtal90WTBuU3BfWVZHal9JMnVLUDRBOEhCd0ZVNEptdjlERDZBX1JGLVJUNjNlZXoydnBQdm5BN0xpS1RPcUJpU1FjbWZBeFQzLXhqelZNTTZ5cXljQmZlX3pXYnVxRVROdkVJaUdQY29RcnFGWVA?oc=5",
+      "source": "Sportbladet",
+      "title": "Sergio Peña klar för Malmö FF: ”Jag ser möjligheter här”",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPc1BOcXRnWW54S0hOUFlialRTYnlmWHBmVTh5Szh4SmxnNDNUZmUtal90WTBuU3BfWVZHal9JMnVLUDRBOEhCd0ZVNEptdjlERDZBX1JGLVJUNjNlZXoydnBQdm5BN0xpS1RPcUJpU1FjbWZBeFQzLXhqelZNTTZ5cXljQmZlX3pXYnVxRVROdkVJaUdQY29RcnFGWVA?oc=5",
+      "status": "DONE",
+      "teams": [
+        "Malmö FF"
+      ],
+      "published": "2021-08-04 07:00",
+      "timestamp": 1628060400.0
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYUN0UUFudjBIam5kazJMT252QURaZUotUWR6U0kxSDZBWUdPWVNPcUdtT0lZejJxQ1BCekpvVEg2OXo2aHRyaW9BQ2JiM1ZBekpIY2dqeEdXT0JrSHdtWmRTak9ZNlh2ZE1ieFo0NmxkREh5enQ3NVhON2dwaU9vbUpwaHdETzA3Z2FzQTVvN1p2M0pBTzBkcU5GMjhxMlZk?oc=5",
       "source": "Sportbladet",
       "title": "Officiellt: Sean Sabetkar klar för Degerfors",
@@ -1182,30 +1206,6 @@
       ],
       "published": "2021-03-16 07:00",
       "timestamp": 1615878000.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPR0hNTTIzcWRoN2Z1Qlgza19ic0dadkY0S0R1TEJLQXk3eE1YX18zMHIwZnFIWFB1OGZiMnJoeHducHp4TGt3T2pndV9IbWVMZlJFTUVteWFEdTBXRkJPeEFxLXdnWUd4bjVxUl9KR19FckV5MFJMZld1TmJNVmV1RVBLTWQ1S2xXU0g1WHlaYlQ4amI0cXc?oc=5",
-      "source": "Sportbladet",
-      "title": "Magnus Eriksson klar för Djurgården i allsvenskan",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPR0hNTTIzcWRoN2Z1Qlgza19ic0dadkY0S0R1TEJLQXk3eE1YX18zMHIwZnFIWFB1OGZiMnJoeHducHp4TGt3T2pndV9IbWVMZlJFTUVteWFEdTBXRkJPeEFxLXdnWUd4bjVxUl9KR19FckV5MFJMZld1TmJNVmV1RVBLTWQ1S2xXU0g1WHlaYlQ4amI0cXc?oc=5",
-      "status": "DONE",
-      "teams": [
-        "Djurgården"
-      ],
-      "published": "2020-08-21 07:00",
-      "timestamp": 1597993200.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUGQtUlFmbU8tQTh0LTBkM0ZMa0IzN21tYWlfemJqbHFSSHlxRW50Nkd2U0pLYTFuSFItV1NXRERsUTVOT0pJUkxnMmctbm41RmQ5TDlfaU9EUGFhWmNsT3EtNXBORl9LNnl1ek5ZRkZXRXZ4SEZGYk5XRElNMGNoYnViYVltam5VeHhzNV85dW9qVk1KanJkdklvc0k?oc=5",
-      "source": "Sportbladet",
-      "title": "Batanero stannar i allsvenskan – klar för Mjällby",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUGQtUlFmbU8tQTh0LTBkM0ZMa0IzN21tYWlfemJqbHFSSHlxRW50Nkd2U0pLYTFuSFItV1NXRERsUTVOT0pJUkxnMmctbm41RmQ5TDlfaU9EUGFhWmNsT3EtNXBORl9LNnl1ek5ZRkZXRXZ4SEZGYk5XRElNMGNoYnViYVltam5VeHhzNV85dW9qVk1KanJkdklvc0k?oc=5",
-      "status": "DONE",
-      "teams": [
-        "Mjällby AIF"
-      ],
-      "published": "2020-02-04 08:00",
-      "timestamp": 1580803200.0
     }
   ]
 }
