@@ -1,7 +1,19 @@
 {
-  "last_updated": "2026-12-17 14:10",
+  "last_updated": "2026-12-17 19:13",
   "count": 100,
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNc1ZkelpNWkR4ZUVsend5bDgyVFhMSk1oZmJLbmx0QV9GaEdRdEdZdDRxMHlWOWVDaHlvMzFkaUxzM2txSlRXUkVGYU1pTkRnbWFGVUF1ZFJSaXdwVjRsb2hEQmdpN0kzMUhSWEREYW52U3NNZ3Z6Q3ZpOHdlMGdERTh2OHByVC04MzA1SHdRVUh6akx5dk9RYVRFUWItR290ZDFiQTU4dTV4b2hVVXN4UDM0UGQtTFFBYXFDa2liMDN5SHhX?oc=5",
+      "source": "Sportbladet",
+      "title": "Utländska klubbar uppges jaga Carneil",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNc1ZkelpNWkR4ZUVsend5bDgyVFhMSk1oZmJLbmx0QV9GaEdRdEdZdDRxMHlWOWVDaHlvMzFkaUxzM2txSlRXUkVGYU1pTkRnbWFGVUF1ZFJSaXdwVjRsb2hEQmdpN0kzMUhSWEREYW52U3NNZ3Z6Q3ZpOHdlMGdERTh2OHByVC04MzA1SHdRVUh6akx5dk9RYVRFUWItR290ZDFiQTU4dTV4b2hVVXN4UDM0UGQtTFFBYXFDa2liMDN5SHhX?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-17 15:52",
+      "timestamp": 1797522772.0
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSFh6NW8wdkRVNll3TWsyM0Z3dVBMWUdVQkM3M0xzN3hfVVFmRTdaOVFZd0o2VmFUQU0tTms3VEJBUUlhcXdkeGRualp3dkZzc1hVSjF3RTlHcS1lbTVTT19wc0NMdEdkNjEteEVhMFlxNmhxYXB1R1M4UzNfUjF1dkZ3?oc=5",
       "source": "Expressen",
@@ -1194,18 +1206,6 @@
       ],
       "published": "2023-06-07 07:00",
       "timestamp": 1686121200.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObUNSREpLRFI5Tkl6WmJtUXRWY2VlaDJPdnl5NGpVRjNmZ01xbUdWS0JsNE9Sc0dRaWJ2bS0xTmpuVW91MDA3RnVrVi0wd09jZ0YzZEl0TEpjcDZMbi0tY1lRQ0xKZzNyQmF1Z285Zzh5OHpHMkJXV0FvMkRiQXl1ZzcxSVhuUE9CY2tXUHNFZzQtLUMzTFVZNllKM3NQOXo4dUU0?oc=5",
-      "source": "Sportbladet",
-      "title": "Allsvenskan: Stefano Vecchia klar för Malmö FF",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObUNSREpLRFI5Tkl6WmJtUXRWY2VlaDJPdnl5NGpVRjNmZ01xbUdWS0JsNE9Sc0dRaWJ2bS0xTmpuVW91MDA3RnVrVi0wd09jZ0YzZEl0TEpjcDZMbi0tY1lRQ0xKZzNyQmF1Z285Zzh5OHpHMkJXV0FvMkRiQXl1ZzcxSVhuUE9CY2tXUHNFZzQtLUMzTFVZNllKM3NQOXo4dUU0?oc=5",
-      "status": "DONE",
-      "teams": [
-        "Malmö FF"
-      ],
-      "published": "2023-03-10 08:00",
-      "timestamp": 1678435200.0
     }
   ]
 }
