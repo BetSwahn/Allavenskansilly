@@ -1,7 +1,19 @@
 {
-  "last_updated": "2026-12-18 02:06",
+  "last_updated": "2026-12-18 08:40",
   "count": 100,
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVkdjRVJEcmtWQ1BEWkt5Tk9JV0FOMVBCcmg3d0I0RDdITUNvdF96cWdqeVFPTF96bk1MdzBLREo5MWE0S3lTcGNHREo4LXlFMmo0OVEwVWIzdUZvbi14QkJxZjlaMkRicWpfUjg2eWg3enptc2VUTl9RVXA4Z08xcEN5d01OOVlrRHJ3TnNxRFVLRXpINFJiMno1V2hBanRtUURzeVFiUEo2V05pOFVTajNFdDIxQkFkOHUzSGl3?oc=5",
+      "source": "Expressen",
+      "title": "Halvtidsanalys Örebro ✓ Center klar ✓ Har förlängt ✓ Lämnar nästa säsong",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVkdjRVJEcmtWQ1BEWkt5Tk9JV0FOMVBCcmg3d0I0RDdITUNvdF96cWdqeVFPTF96bk1MdzBLREo5MWE0S3lTcGNHREo4LXlFMmo0OVEwVWIzdUZvbi14QkJxZjlaMkRicWpfUjg2eWg3enptc2VUTl9RVXA4Z08xcEN5d01OOVlrRHJ3TnNxRFVLRXpINFJiMno1V2hBanRtUURzeVFiUEo2V05pOFVTajNFdDIxQkFkOHUzSGl3?oc=5",
+      "status": "DONE",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-18 04:00",
+      "timestamp": 1797566401.0
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNc1ZkelpNWkR4ZUVsend5bDgyVFhMSk1oZmJLbmx0QV9GaEdRdEdZdDRxMHlWOWVDaHlvMzFkaUxzM2txSlRXUkVGYU1pTkRnbWFGVUF1ZFJSaXdwVjRsb2hEQmdpN0kzMUhSWEREYW52U3NNZ3Z6Q3ZpOHdlMGdERTh2OHByVC04MzA1SHdRVUh6akx5dk9RYVRFUWItR290ZDFiQTU4dTV4b2hVVXN4UDM0UGQtTFFBYXFDa2liMDN5SHhX?oc=5",
       "source": "Sportbladet",
@@ -361,6 +373,18 @@
       ],
       "published": "2026-12-11 13:19",
       "timestamp": 1796995174.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWTFNdGZtLTFnOFBnVWE3bTljMElnNmU5dFJUQ01JRF9BY0dFbkpKUVFqY2pwREE2TTdOdm8wQWp6eUg3YzRYUEQ0TE5Rbm9sSEZwOXNBenREeDcyTS1jSko2TzBadk1FQkV6cDdLMjEyM3J4bVB5R3ltejNJYjRsY281bFdfWTVwd2lHVFBoU0Q?oc=5",
+      "source": "Expressen",
+      "title": "Avslöjar: Djurgården förlänger med Bo Hegland",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWTFNdGZtLTFnOFBnVWE3bTljMElnNmU5dFJUQ01JRF9BY0dFbkpKUVFqY2pwREE2TTdOdm8wQWp6eUg3YzRYUEQ0TE5Rbm9sSEZwOXNBenREeDcyTS1jSko2TzBadk1FQkV6cDdLMjEyM3J4bVB5R3ltejNJYjRsY281bFdfWTVwd2lHVFBoU0Q?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Djurgården"
+      ],
+      "published": "2026-12-11 12:53",
+      "timestamp": 1796993636.0
     },
     {
       "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOHZkMGhfS08xOWJGVW00ZWpxV1pTNGQ4UkpuWnJGZklaOVBCaDFXZXBaRjJqb2dtY2RCSTJqOGdyaGZDRlJ0WE9ReGQtNU9ob25HSktYd180dVN3ZllzRDBjaWtZRDQzOHRZaFVxMmRyZmVXZnhwZ29kRDVpemVLZllpSEtZY3VPUXR5QklKYnN1cDZ0dnJVOUU3NHFmU1k?oc=5",
@@ -1182,30 +1206,6 @@
       ],
       "published": "2023-06-21 07:00",
       "timestamp": 1687330800.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNX1hrdzNWMEVzSm1heEhOTHlYMDl5Y0dTdHlBMXNvdlJDY0phY0lkU2tNX1lYb2dGMkxtZzFSX052M2M4ci0yVmRMc0tFZFFJVlN4QnFzaGhnVjY2eHZ0M2R5YkNyTVl6MWxvUlY1bndrVFZfc1dXeDdRSElyQzdkQWdvR3dfUmVySzFMWlEzcUdQRVBWeVdnMlc2RQ?oc=5",
-      "source": "Sportbladet",
-      "title": "Bosnisk mittfältare klar för AIK",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNX1hrdzNWMEVzSm1heEhOTHlYMDl5Y0dTdHlBMXNvdlJDY0phY0lkU2tNX1lYb2dGMkxtZzFSX052M2M4ci0yVmRMc0tFZFFJVlN4QnFzaGhnVjY2eHZ0M2R5YkNyTVl6MWxvUlY1bndrVFZfc1dXeDdRSElyQzdkQWdvR3dfUmVySzFMWlEzcUdQRVBWeVdnMlc2RQ?oc=5",
-      "status": "DONE",
-      "teams": [
-        "AIK"
-      ],
-      "published": "2023-06-19 07:00",
-      "timestamp": 1687158000.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSDBTTFFxMThpRC1XV1Z2VmxqUTA0eEpxTmJVenI3XzZHZ04wNlMteE4yMlBsS2xDOFlhUU1sRmRCbG8zZU95ZDNvQXRIaUE2WjBVeUszbTFPNi1xZVhEYnBCZlhCSTFMTVBTYUtkeW9lQjZMUXJpdEVJeko0ODh4OVZCdkhnVzF0MmNZN210VGdqZkkyRUE0NU9NTTVwN0RXZlhKU0F3STQ?oc=5",
-      "source": "Sportbladet",
-      "title": "Avslöjar: Ny digital kanal ska sända SHL och allsvenskan",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSDBTTFFxMThpRC1XV1Z2VmxqUTA0eEpxTmJVenI3XzZHZ04wNlMteE4yMlBsS2xDOFlhUU1sRmRCbG8zZU95ZDNvQXRIaUE2WjBVeUszbTFPNi1xZVhEYnBCZlhCSTFMTVBTYUtkeW9lQjZMUXJpdEVJeko0ODh4OVZCdkhnVzF0MmNZN210VGdqZkkyRUE0NU9NTTVwN0RXZlhKU0F3STQ?oc=5",
-      "status": "RUMOR",
-      "teams": [
-        "Allsvenskan"
-      ],
-      "published": "2023-06-07 07:00",
-      "timestamp": 1686121200.0
     }
   ]
 }
