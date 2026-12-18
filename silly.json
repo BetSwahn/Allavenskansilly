@@ -1,7 +1,19 @@
 {
-  "last_updated": "2026-12-18 20:24",
+  "last_updated": "2026-12-18 23:50",
   "count": 100,
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLVZRamo3OEpWZlJ1eC15SmVKMFl3ME9MdnVhZUhJd0JtR2w5VVYzZzFzNFI4RGE3bTM3X21EMU5wUWRHeUVJa2sxUGdYVEVWMlhiRnFQRDk3MENVUGRjWVVLa1Q3di1WSjhaVlR3all4TTlDQWEwbmtOMENpbVRGM2w3VFJ6VmFabkl1a1JWRktpTUtOWGdWZmp2Yy10bmw0YWln?oc=5",
+      "source": "Expressen",
+      "title": "Avslöjar kampen: ”Det gör jätteont”",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLVZRamo3OEpWZlJ1eC15SmVKMFl3ME9MdnVhZUhJd0JtR2w5VVYzZzFzNFI4RGE3bTM3X21EMU5wUWRHeUVJa2sxUGdYVEVWMlhiRnFQRDk3MENVUGRjWVVLa1Q3di1WSjhaVlR3all4TTlDQWEwbmtOMENpbVRGM2w3VFJ6VmFabkl1a1JWRktpTUtOWGdWZmp2Yy10bmw0YWln?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-18 23:00",
+      "timestamp": 1797634800.0
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ3p4VGhkSDhYLVZEZENtOG83cFhqWHJZY09hOVBjX1F2MVY5VDhKblUwZnVKZmo1akZUTnNremRBdG9vN25oZDlhT08zdWhsc2N2ZmpQUjdBb0ZSZnJJVTZ1WmFNcnBXWnkxaXR0anhZQWN6RWxDWTJnNVg2Z0VXR2FSQjUxckpjYk5TVDFIZVJIenZ3dW1RN2dGNWwzN3MxLWNXZmFzcEZXRzg?oc=5",
       "source": "Expressen",
@@ -1194,18 +1206,6 @@
       ],
       "published": "2024-10-03 07:00",
       "timestamp": 1727938800.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OYVhUOFFLVXVJSjM2ZnluZmZ3bVNkbHgyU3g5cDNhaUpiT0hWZGFaR0VIQ0toQ1FaQVpUS3BGVlhxdEtpS01mOUNFZ2JFSzBQSC1aT1JQWm01THpNRll3Q1gtcWZEYWtEdUE?oc=5",
-      "source": "Sportbladet",
-      "title": "Silly Season",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OYVhUOFFLVXVJSjM2ZnluZmZ3bVNkbHgyU3g5cDNhaUpiT0hWZGFaR0VIQ0toQ1FaQVpUS3BGVlhxdEtpS01mOUNFZ2JFSzBQSC1aT1JQWm01THpNRll3Q1gtcWZEYWtEdUE?oc=5",
-      "status": "RUMOR",
-      "teams": [
-        "Allsvenskan"
-      ],
-      "published": "2024-10-02 12:32",
-      "timestamp": 1727872356.0
     }
   ]
 }
