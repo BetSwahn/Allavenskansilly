@@ -1,7 +1,19 @@
 {
-  "last_updated": "2026-12-18 15:40",
+  "last_updated": "2026-12-18 20:24",
   "count": 100,
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ3p4VGhkSDhYLVZEZENtOG83cFhqWHJZY09hOVBjX1F2MVY5VDhKblUwZnVKZmo1akZUTnNremRBdG9vN25oZDlhT08zdWhsc2N2ZmpQUjdBb0ZSZnJJVTZ1WmFNcnBXWnkxaXR0anhZQWN6RWxDWTJnNVg2Z0VXR2FSQjUxckpjYk5TVDFIZVJIenZ3dW1RN2dGNWwzN3MxLWNXZmFzcEZXRzg?oc=5",
+      "source": "Expressen",
+      "title": "AVSLÖJAR: Svensk fotbollsagentur skickade jättesumma till dömd rapstjärna",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ3p4VGhkSDhYLVZEZENtOG83cFhqWHJZY09hOVBjX1F2MVY5VDhKblUwZnVKZmo1akZUTnNremRBdG9vN25oZDlhT08zdWhsc2N2ZmpQUjdBb0ZSZnJJVTZ1WmFNcnBXWnkxaXR0anhZQWN6RWxDWTJnNVg2Z0VXR2FSQjUxckpjYk5TVDFIZVJIenZ3dW1RN2dGNWwzN3MxLWNXZmFzcEZXRzg?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-18 19:13",
+      "timestamp": 1797621182.0
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNMXcyLVFrWHpudlhiNzlYdVlZME5SbkNjdHFNdUJ3d1p0VlRDR0RCeFg5NHAtSTU2TnJyV3F4d2htSjY5ZmVyOHA4TS1OYUhxbE9zY2RHdnY4aFRfV2lvM2dVVVNUUklKc05fQzJnNnlEcmhMSHpmZ1Y3bHA5Y1RGWGJucGhUVnJ0aUl4OEpGemdtV0pFR1JkM0ZYd0hCTFNiazMtMWVQRDhadmluMXRDcHhocnpCUVBFZVYxcE5STlNlZHJhLUw4Y3B4V05mVlZLd0J4VHNvaktSeVJKSjFpei16QXBVUVB6NjdB?oc=5",
       "source": "Expressen",
@@ -1194,18 +1206,6 @@
       ],
       "published": "2024-10-02 12:32",
       "timestamp": 1727872356.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVXJvRmF5YXpidXlCQlRSendDWGJ3Q3loU1FWaFE0VGY5MGJvQmtIZ1M1Ti0xZWlqd2UxanhJbGlvQVhjYlc0V3BLM0lkNTAtVmpzOTRlUTUySTlCd25NUGtFOHlwWGYzbXY4UXNKZDhzeXpsM09VcGlHSmFCdHhXazk3SzlRTGFRN3JVRlBBazNZSGJnZU0wUmxUQThvQQ?oc=5",
-      "source": "Sportbladet",
-      "title": "Uppgifter: Jacob Rinne klar för Djurgården • Allsvenskan",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVXJvRmF5YXpidXlCQlRSendDWGJ3Q3loU1FWaFE0VGY5MGJvQmtIZ1M1Ti0xZWlqd2UxanhJbGlvQVhjYlc0V3BLM0lkNTAtVmpzOTRlUTUySTlCd25NUGtFOHlwWGYzbXY4UXNKZDhzeXpsM09VcGlHSmFCdHhXazk3SzlRTGFRN3JVRlBBazNZSGJnZU0wUmxUQThvQQ?oc=5",
-      "status": "DONE",
-      "teams": [
-        "Djurgården"
-      ],
-      "published": "2024-08-05 07:00",
-      "timestamp": 1722841200.0
     }
   ]
 }
