@@ -1,7 +1,56 @@
 {
-  "last_updated": "2026-12-18 08:40",
+  "last_updated": "2026-12-18 15:40",
   "count": 100,
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNMXcyLVFrWHpudlhiNzlYdVlZME5SbkNjdHFNdUJ3d1p0VlRDR0RCeFg5NHAtSTU2TnJyV3F4d2htSjY5ZmVyOHA4TS1OYUhxbE9zY2RHdnY4aFRfV2lvM2dVVVNUUklKc05fQzJnNnlEcmhMSHpmZ1Y3bHA5Y1RGWGJucGhUVnJ0aUl4OEpGemdtV0pFR1JkM0ZYd0hCTFNiazMtMWVQRDhadmluMXRDcHhocnpCUVBFZVYxcE5STlNlZHJhLUw4Y3B4V05mVlZLd0J4VHNvaktSeVJKSjFpei16QXBVUVB6NjdB?oc=5",
+      "source": "Expressen",
+      "title": "Sillyrummet: Luleå har scoutat back på plats • HV:s drömvärvning närmar sig • Backen AIK drar i • Blir kvar i Schweiz",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNMXcyLVFrWHpudlhiNzlYdVlZME5SbkNjdHFNdUJ3d1p0VlRDR0RCeFg5NHAtSTU2TnJyV3F4d2htSjY5ZmVyOHA4TS1OYUhxbE9zY2RHdnY4aFRfV2lvM2dVVVNUUklKc05fQzJnNnlEcmhMSHpmZ1Y3bHA5Y1RGWGJucGhUVnJ0aUl4OEpGemdtV0pFR1JkM0ZYd0hCTFNiazMtMWVQRDhadmluMXRDcHhocnpCUVBFZVYxcE5STlNlZHJhLUw4Y3B4V05mVlZLd0J4VHNvaktSeVJKSjFpei16QXBVUVB6NjdB?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "AIK"
+      ],
+      "published": "2026-12-18 15:22",
+      "timestamp": 1797607347.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbFo1WTdMcUpUckdUb2NiYzlHOU1pREw4eERNWFJYSXNxenpvbFYtYXI0TmVMa1RTX0w1dGdmM25mSjJMM2NBelFHWUFFQS1OQXpDUVNuNGFnbzhFaHUyOUpHNEF2LW1FNkRwcU94NUJOeFlKMkxDZ3ZVSEdMS0lUc2FyUjRZNzhjcVRwNVRMZ1lieDY0ZmJQZjBB?oc=5",
+      "source": "Expressen",
+      "title": "Hon förlöste kvinnor i hemmet – trots förbud",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbFo1WTdMcUpUckdUb2NiYzlHOU1pREw4eERNWFJYSXNxenpvbFYtYXI0TmVMa1RTX0w1dGdmM25mSjJMM2NBelFHWUFFQS1OQXpDUVNuNGFnbzhFaHUyOUpHNEF2LW1FNkRwcU94NUJOeFlKMkxDZ3ZVSEdMS0lUc2FyUjRZNzhjcVRwNVRMZ1lieDY0ZmJQZjBB?oc=5",
+      "status": "BID",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-18 13:36",
+      "timestamp": 1797600987.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVEU5RDMteGZwWUVqT1JmUzczUGtmQnhjZTdYd28xeG1sVDI5MXE2MjJmdFBqYS1QeUU4eEJMdVpGNFVMS0JMNEdVU18yWmVtcFJ6SzBTY0JBUUhqdVU5NHVGVWR3MER6cmpNSFQ1SV8zYzEtQ3hiejB1LUJBd0hyTW44X0lRQmpFQ1p2bC1sbEFvSDE0dGoySDJucEF6R0NESXlxYU1JZEgzaWpC?oc=5",
+      "source": "Expressen",
+      "title": "Erbjudits kontrakt av utländsk klubb",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVEU5RDMteGZwWUVqT1JmUzczUGtmQnhjZTdYd28xeG1sVDI5MXE2MjJmdFBqYS1QeUU4eEJMdVpGNFVMS0JMNEdVU18yWmVtcFJ6SzBTY0JBUUhqdVU5NHVGVWR3MER6cmpNSFQ1SV8zYzEtQ3hiejB1LUJBd0hyTW44X0lRQmpFQ1p2bC1sbEFvSDE0dGoySDJucEF6R0NESXlxYU1JZEgzaWpC?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-18 13:10",
+      "timestamp": 1797599442.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOM0pDR0hlc1FyRzVialJlOW5ETFE0X0lxdDFEdl9xYWdIVUx1Z2h1V01jWWxyaWpFbFNqeGliQWVNQkFSb25Ka0JjTGJrNkdnNUpkSzFZSWU3R3k0Mk9KbkdyWk5yOEg1bUpoS2VhR3RBdjF0NlQ1MEljbzRmRUdZMjNsdnR5eEtzMWUyelFuVnhNUkU?oc=5",
+      "source": "Sportbladet",
+      "title": "AVSLÖJAR: Tidigare AIK-profilen Patric Jildefalk till BP",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOM0pDR0hlc1FyRzVialJlOW5ETFE0X0lxdDFEdl9xYWdIVUx1Z2h1V01jWWxyaWpFbFNqeGliQWVNQkFSb25Ka0JjTGJrNkdnNUpkSzFZSWU3R3k0Mk9KbkdyWk5yOEg1bUpoS2VhR3RBdjF0NlQ1MEljbzRmRUdZMjNsdnR5eEtzMWUyelFuVnhNUkU?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "AIK",
+        "IF Brommapojkarna"
+      ],
+      "published": "2026-12-18 09:29",
+      "timestamp": 1797586177.0
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVkdjRVJEcmtWQ1BEWkt5Tk9JV0FOMVBCcmg3d0I0RDdITUNvdF96cWdqeVFPTF96bk1MdzBLREo5MWE0S3lTcGNHREo4LXlFMmo0OVEwVWIzdUZvbi14QkJxZjlaMkRicWpfUjg2eWg3enptc2VUTl9RVXA4Z08xcEN5d01OOVlrRHJ3TnNxRFVLRXpINFJiMno1V2hBanRtUURzeVFiUEo2V05pOFVTajNFdDIxQkFkOHUzSGl3?oc=5",
       "source": "Expressen",
@@ -241,6 +290,18 @@
       ],
       "published": "2026-12-14 11:27",
       "timestamp": 1797247633.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMTN3YVR1VlJvdm1wMURVT2pWeUdrZEx5V3ZJTUJsRVJkWlJiLWxVckwyRW5FWjVUMV83R2FLN2dHbTFfSFlZeXRtVDBSWk5vRjNsLU5fU21JYUdGSGN4VHFVeFp1SkpCQi1kR2lVeE5xRWZRNjM0TVMwT1gtWHd4SlpkQWIwd3o2UlhEeQ?oc=5",
+      "source": "Expressen",
+      "title": "Putins ord om skräckroboten – efter fiaskot: Klar för strid",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMTN3YVR1VlJvdm1wMURVT2pWeUdrZEx5V3ZJTUJsRVJkWlJiLWxVckwyRW5FWjVUMV83R2FLN2dHbTFfSFlZeXRtVDBSWk5vRjNsLU5fU21JYUdGSGN4VHFVeFp1SkpCQi1kR2lVeE5xRWZRNjM0TVMwT1gtWHd4SlpkQWIwd3o2UlhEeQ?oc=5",
+      "status": "DONE",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-14 10:26",
+      "timestamp": 1797243974.0
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTGQ5djM0a3BRU1RoaUtaTlBXUEE1bXlEb0FpZjZNSnRCZVVCM09GQTRFemFpTFRnMlZiTmtyUmxnaWx0NU12SVF5VjcxQ05PQmpQMHFiY2tNNFNSNEZkV1FLYl9oT3c5N3NkMUdLZ3dDR0czSFlZenIyOTJxSDZrUDFxVDhOeWc0X3RSZGVCYjZwM3hMU3BfQ0ZDY25VMkFGQXp3RVg4cGQ5dVppMzJIMmcyT2NfcktiZ0E?oc=5",
@@ -1145,67 +1206,6 @@
       ],
       "published": "2024-08-05 07:00",
       "timestamp": 1722841200.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQb1VBdHNZVHVNWmRieUxjX1NOZHRNbGVId0laR0lMZGZHaC1mMjlNTE8tMmExMzhTU29JQ1hXUFZGbktwM2lSdXFSN1BWT0llQTFBTk9HcFFPbzdjbFB2UDdab19YaGtYd1dMRmJscWpUNmdjUE8tSFRQVE1lcDBZRm9CWUpCWFpabUdSMGhhbmxXalkzdnhncEh2b2RzQ0syMkotUlFYNFZWdlNOQk1rRHFNYw?oc=5",
-      "source": "Sportbladet",
-      "title": "Avslöjar: PL-klubben jagar Samuel Dahl – scoutats en lång tid",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQb1VBdHNZVHVNWmRieUxjX1NOZHRNbGVId0laR0lMZGZHaC1mMjlNTE8tMmExMzhTU29JQ1hXUFZGbktwM2lSdXFSN1BWT0llQTFBTk9HcFFPbzdjbFB2UDdab19YaGtYd1dMRmJscWpUNmdjUE8tSFRQVE1lcDBZRm9CWUpCWFpabUdSMGhhbmxXalkzdnhncEh2b2RzQ0syMkotUlFYNFZWdlNOQk1rRHFNYw?oc=5",
-      "status": "RUMOR",
-      "teams": [
-        "Allsvenskan"
-      ],
-      "published": "2024-06-28 07:00",
-      "timestamp": 1719558000.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVGtOdWlsUFNFNmI1Vnc2bE1zX0RCTWdYRG5NNDBtdzBIRFFwZ3ZIYmlRRHBXX0xoNThWYTJxc2hpb1c1Sm8xWUt2cFAtTDNBV25LX1lNdHJKeTlRaFYwVUt4M0NMZExPbTRSbGRQRWdDVHBCT3V6SjI2MWpKQ3hYUTZWWG1fcXJ6QjRnVFZjOU4tZFpGbEVLUG4xcExHWDZSaHlGSlNvbjEzMDVwMExNZ1J4dGc3eDRVNUE?oc=5",
-      "source": "Sportbladet",
-      "title": "Officiellt: Han lämnar AIK",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVGtOdWlsUFNFNmI1Vnc2bE1zX0RCTWdYRG5NNDBtdzBIRFFwZ3ZIYmlRRHBXX0xoNThWYTJxc2hpb1c1Sm8xWUt2cFAtTDNBV25LX1lNdHJKeTlRaFYwVUt4M0NMZExPbTRSbGRQRWdDVHBCT3V6SjI2MWpKQ3hYUTZWWG1fcXJ6QjRnVFZjOU4tZFpGbEVLUG4xcExHWDZSaHlGSlNvbjEzMDVwMExNZ1J4dGc3eDRVNUE?oc=5",
-      "status": "DONE",
-      "teams": [
-        "AIK"
-      ],
-      "published": "2024-01-11 08:00",
-      "timestamp": 1704960000.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWUtldnBwTUNCZ3QycGYxaGRES0xyV0ViQ0hYMnhOMUxydUhLQWIwZm4wY1lOVW01UU9mLTZwZEdSTUFSRG4xMEhPU0dBT3dzOGp6RjRIeUM5dVBUTlJsLTF2NHRoUlBjNHh1Q0ZYbTVfeE5IYnFZM3ZoUXFqTW5kTWVvUVk5TFJWTHNFNUNZSkdfY1duMFY4REdsRERHVHZ2WjdjZ2dHaDNTbFRibE9scg?oc=5",
-      "source": "Sportbladet",
-      "title": "Allsvenskan: Ismael Diawara lämnar Malmö FF klar för AIK",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWUtldnBwTUNCZ3QycGYxaGRES0xyV0ViQ0hYMnhOMUxydUhLQWIwZm4wY1lOVW01UU9mLTZwZEdSTUFSRG4xMEhPU0dBT3dzOGp6RjRIeUM5dVBUTlJsLTF2NHRoUlBjNHh1Q0ZYbTVfeE5IYnFZM3ZoUXFqTW5kTWVvUVk5TFJWTHNFNUNZSkdfY1duMFY4REdsRERHVHZ2WjdjZ2dHaDNTbFRibE9scg?oc=5",
-      "status": "DONE",
-      "teams": [
-        "AIK",
-        "Malmö FF"
-      ],
-      "published": "2023-12-28 08:00",
-      "timestamp": 1703750400.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQmtqT1ZLSFJMa09YYzFiOF9XUUJOb29GYTFhWUZ5WmVneXlrM0ExN3h6NWt6eW1zMzgzejFQeVlfNjBOQmdYYll3aDR6T0l2UjZlYmlKelc4TmVadG5JWklkcTFrUExqaTNiM2FsOEFQLUFqaURjdVlFcXZKS2Z2dDJnczJHYzRRd2h5Y01KZVpaYXNKNWRoTW0yRkRWMVdnNXhR?oc=5",
-      "source": "Sportbladet",
-      "title": "Dansk försvarare klar för AIK",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQmtqT1ZLSFJMa09YYzFiOF9XUUJOb29GYTFhWUZ5WmVneXlrM0ExN3h6NWt6eW1zMzgzejFQeVlfNjBOQmdYYll3aDR6T0l2UjZlYmlKelc4TmVadG5JWklkcTFrUExqaTNiM2FsOEFQLUFqaURjdVlFcXZKS2Z2dDJnczJHYzRRd2h5Y01KZVpaYXNKNWRoTW0yRkRWMVdnNXhR?oc=5",
-      "status": "DONE",
-      "teams": [
-        "AIK"
-      ],
-      "published": "2023-06-30 07:00",
-      "timestamp": 1688108400.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUlBGT0FWNUpRdUU2SUJVRm90Z3FuV0tDQ0UwdFlmQzYtVjBhM0xOQmo5bkljZWxhWWxmdGxaS0JjeGlBVlQ0cjVhaGswQ2RnRUVZbjNtVHNiWThDQVZmQ1VyQ3RNZkNPb0V6SzFLR1dYbXBnMG03d2E3NEN1bF9GZkFiRDl3bWNPM2hoeEE1b0Jjc3Zy?oc=5",
-      "source": "Sportbladet",
-      "title": "Avslöjar: Castegren klar för Sirius",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUlBGT0FWNUpRdUU2SUJVRm90Z3FuV0tDQ0UwdFlmQzYtVjBhM0xOQmo5bkljZWxhWWxmdGxaS0JjeGlBVlQ0cjVhaGswQ2RnRUVZbjNtVHNiWThDQVZmQ1VyQ3RNZkNPb0V6SzFLR1dYbXBnMG03d2E3NEN1bF9GZkFiRDl3bWNPM2hoeEE1b0Jjc3Zy?oc=5",
-      "status": "DONE",
-      "teams": [
-        "IK Sirius"
-      ],
-      "published": "2023-06-21 07:00",
-      "timestamp": 1687330800.0
     }
   ]
 }
