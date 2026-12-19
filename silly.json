@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18 23:50",
+  "last_updated": "2026-12-19 04:33",
   "count": 100,
   "items": [
     {
@@ -979,6 +979,18 @@
       "timestamp": 1796318610.0
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWXdMVW0tX3gtZ1pLMFJ6R1VnLUJtVWJWSndUZ1Zod3dlVFhpTkdxYVhSaGtLenhLNXNaT0VxSzRzZVVrWXFjVFpRbzVUU0JIOS1SQjZHV2tXcFVLcDRudUhXUWNnVzlEOFpfdTl4ekcxcXh1YTlsVk5HQklySk9aQ2JKalpqLXd0VnU1UVVmTXBZNk5rSDJqMjJsRWZWay1ON1hsUmZIeDhoeXVEUU1IUkg2d2ZzaVdLNXVOeTJRZm9MRGtKX1ZCN1RITFBydw?oc=5",
+      "source": "Sportbladet",
+      "title": "Klar för Djurgården",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWXdMVW0tX3gtZ1pLMFJ6R1VnLUJtVWJWSndUZ1Zod3dlVFhpTkdxYVhSaGtLenhLNXNaT0VxSzRzZVVrWXFjVFpRbzVUU0JIOS1SQjZHV2tXcFVLcDRudUhXUWNnVzlEOFpfdTl4ekcxcXh1YTlsVk5HQklySk9aQ2JKalpqLXd0VnU1UVVmTXBZNk5rSDJqMjJsRWZWay1ON1hsUmZIeDhoeXVEUU1IUkg2d2ZzaVdLNXVOeTJRZm9MRGtKX1ZCN1RITFBydw?oc=5",
+      "status": "DONE",
+      "teams": [
+        "Djurgården"
+      ],
+      "published": "2026-12-03 08:00",
+      "timestamp": 1796284800.0
+    },
+    {
       "id": "https://fotbolldirekt.se/internationellt/officiellt-bellingham-missar-real-sociedad/",
       "source": "FotbollDirekt",
       "title": "Officiellt: Bellingham missar Real Sociedad",
@@ -1193,19 +1205,6 @@
       ],
       "published": "2025-01-10 08:00",
       "timestamp": 1736496000.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdmg2SlhKNlZJa2RMZ1dmcjRYMFV6V1pGZ3dWWTRzMXRGNUEyM3dlbzBIcXYtSFRfcktlNkxZZkRlNVlMcWhjRm13c1lWZ3NWZUI5cUlZRlppNVNvLVVzMTBhTGRZQU9TUlNBMGk0akJkQnJpMmlmM0JMRktGWXM1Q05DMERRN2FXQTdOQ3JQZ2d3bDZxY0ItUDhZREViTTNTam1vUHZ4MGlla0NQaEFWLUpR?oc=5",
-      "source": "Sportbladet",
-      "title": "(+) Allsvenskan inifrån – avslöjar: AIK jagar Gais succéspelare",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdmg2SlhKNlZJa2RMZ1dmcjRYMFV6V1pGZ3dWWTRzMXRGNUEyM3dlbzBIcXYtSFRfcktlNkxZZkRlNVlMcWhjRm13c1lWZ3NWZUI5cUlZRlppNVNvLVVzMTBhTGRZQU9TUlNBMGk0akJkQnJpMmlmM0JMRktGWXM1Q05DMERRN2FXQTdOQ3JQZ2d3bDZxY0ItUDhZREViTTNTam1vUHZ4MGlla0NQaEFWLUpR?oc=5",
-      "status": "RUMOR",
-      "teams": [
-        "AIK",
-        "GAIS"
-      ],
-      "published": "2024-10-03 07:00",
-      "timestamp": 1727938800.0
     }
   ]
 }
