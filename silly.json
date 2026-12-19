@@ -1,7 +1,55 @@
 {
-  "last_updated": "2026-12-19 10:31",
+  "last_updated": "2026-12-19 15:44",
   "count": 100,
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdUx5djFIMzN5aTZIREh1dU9SRWY3VnowaUNzX0toLUNNV1RiZTYwYlpYa3VCYkRlY2dVNU5zd3J0QkRjVTdieWd5bUUzcUx2dFVZbU1nWU5RWndwWUdqYlE5RElFaXkzSWdsRXk0OEp6b3UyN2M0Yk94dXNZVGdoMlB4djBndERKRlE?oc=5",
+      "source": "Expressen",
+      "title": "Klart: Lämnar AIK efter en säsong",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdUx5djFIMzN5aTZIREh1dU9SRWY3VnowaUNzX0toLUNNV1RiZTYwYlpYa3VCYkRlY2dVNU5zd3J0QkRjVTdieWd5bUUzcUx2dFVZbU1nWU5RWndwWUdqYlE5RElFaXkzSWdsRXk0OEp6b3UyN2M0Yk94dXNZVGdoMlB4djBndERKRlE?oc=5",
+      "status": "DONE",
+      "teams": [
+        "AIK"
+      ],
+      "published": "2026-12-19 14:47",
+      "timestamp": 1797691676.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMzNXYmN0dzNHZ1EzQVc5aENMcF96OUFPOFE4cVBGRkhnN1dfYUwyTUVZMXpVUE1WZEk3TWxXZHFvTlFMY29UR1RaOWptXzFlSkVYYzZDYVduNnZwejd4aFdXWHFlLXV2S204cFFWcXlkMEFTQmJuS05rTFVzU05MSFFGVnRDV0lyTnJHTA?oc=5",
+      "source": "Sportbladet",
+      "title": "AIK:s svar – därför lämnar José Riveiro",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMzNXYmN0dzNHZ1EzQVc5aENMcF96OUFPOFE4cVBGRkhnN1dfYUwyTUVZMXpVUE1WZEk3TWxXZHFvTlFMY29UR1RaOWptXzFlSkVYYzZDYVduNnZwejd4aFdXWHFlLXV2S204cFFWcXlkMEFTQmJuS05rTFVzU05MSFFGVnRDV0lyTnJHTA?oc=5",
+      "status": "DONE",
+      "teams": [
+        "AIK"
+      ],
+      "published": "2026-12-19 12:05",
+      "timestamp": 1797681906.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcGRfSHk2YXc5MUs0WjVySkV5OUN1ZXpsNnhtczJfS2M2ck5UVlUweTh4ZXdxa2pPOHE3djVmVjFvaXJQWGVoZmhiQmpuRGlIWGxycjkyU1o3aERaN25wWW5kamVBSi1RbnlDT1dJbVJuVEFqcGF0N1U0SjJxWGcxM1lGdGFkdExBUUdnM1oxQzdZdGJFbjJnSHFGN2poUW03am9pcHplRElDNUw0?oc=5",
+      "source": "Sportbladet",
+      "title": "Vukojevic klar för Örgryte",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcGRfSHk2YXc5MUs0WjVySkV5OUN1ZXpsNnhtczJfS2M2ck5UVlUweTh4ZXdxa2pPOHE3djVmVjFvaXJQWGVoZmhiQmpuRGlIWGxycjkyU1o3aERaN25wWW5kamVBSi1RbnlDT1dJbVJuVEFqcGF0N1U0SjJxWGcxM1lGdGFkdExBUUdnM1oxQzdZdGJFbjJnSHFGN2poUW03am9pcHplRElDNUw0?oc=5",
+      "status": "DONE",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-19 11:58",
+      "timestamp": 1797681505.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRnJBaDUzYTRQV20zb1hGLUJkcDRsaDNFN3Z0MXRMc09wd1Q5UElieXdDLWp0alJmd3I2ZU9kZGt0a2tId1QwUHZzVmlsSjZOckZkZ1g2bFJJMkJFcFRxQ21sM2FDdDB6WkpZUVdwTHVGdjZBOF9vVHpVNVR3UWE2aTFjNW81RXo0MjZjUXFQWHM2aE9jV3p2azdaOGVkaGR3?oc=5",
+      "source": "Expressen",
+      "title": "Avslöjar oväntade orden i Tre Kronor",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRnJBaDUzYTRQV20zb1hGLUJkcDRsaDNFN3Z0MXRMc09wd1Q5UElieXdDLWp0alJmd3I2ZU9kZGt0a2tId1QwUHZzVmlsSjZOckZkZ1g2bFJJMkJFcFRxQ21sM2FDdDB6WkpZUVdwTHVGdjZBOF9vVHpVNVR3UWE2aTFjNW81RXo0MjZjUXFQWHM2aE9jV3p2azdaOGVkaGR3?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-19 11:35",
+      "timestamp": 1797680151.0
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLVZRamo3OEpWZlJ1eC15SmVKMFl3ME9MdnVhZUhJd0JtR2w5VVYzZzFzNFI4RGE3bTM3X21EMU5wUWRHeUVJa2sxUGdYVEVWMlhiRnFQRDk3MENVUGRjWVVLa1Q3di1WSjhaVlR3all4TTlDQWEwbmtOMENpbVRGM2w3VFJ6VmFabkl1a1JWRktpTUtOWGdWZmp2Yy10bmw0YWln?oc=5",
       "source": "Expressen",
@@ -1157,54 +1205,6 @@
       ],
       "published": "2025-07-10 07:00",
       "timestamp": 1752130800.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSE1Delkyd0UzeEVUQnF3RTdIT04zdGZyZGgwbEVtQ2xheXBQY3lnZHUwYVZRN095UXRzUkNUWmUyX015UWFxbVMzd1NxTC1xN3VaYzZJclZzTktuMW9PZGlBV25oQmk3cEVzNXpxMDE5cEl2SFRaM3J1VnpCajZ5UHNnUzN0Q0U5R29zVDl1anRMS0lSdGZ1QjFHM28weF9qTF9tUHhMaWc1UU9iY3ZjWmlDVQ?oc=5",
-      "source": "Sportbladet",
-      "title": "Robin Olsen klar för Malmö FF – återvänder till allsvenskan",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSE1Delkyd0UzeEVUQnF3RTdIT04zdGZyZGgwbEVtQ2xheXBQY3lnZHUwYVZRN095UXRzUkNUWmUyX015UWFxbVMzd1NxTC1xN3VaYzZJclZzTktuMW9PZGlBV25oQmk3cEVzNXpxMDE5cEl2SFRaM3J1VnpCajZ5UHNnUzN0Q0U5R29zVDl1anRMS0lSdGZ1QjFHM28weF9qTF9tUHhMaWc1UU9iY3ZjWmlDVQ?oc=5",
-      "status": "DONE",
-      "teams": [
-        "Malmö FF"
-      ],
-      "published": "2025-04-24 07:00",
-      "timestamp": 1745478000.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeHR1VGdIekE5ckRxeEZMNTdxejVkUlVseWNyU0xJVlpwOExKaG1BYkVsZG5KaFkxczJYcFpJbDBGNVU0UXNpcDJNRy1nd2xjWF9LcWF5MWNoUW1aQlB4U1lka3BxYlhMVzZiUUl1NXo1UzFFVTRSc20wUG5kR1paa2k0RnNFUjJwY3lNWkFTZENGMTY3ZllPbjgzbzZ4Zw?oc=5",
-      "source": "Sportbladet",
-      "title": "Officiellt: AIK värvar Áron Csongvai",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeHR1VGdIekE5ckRxeEZMNTdxejVkUlVseWNyU0xJVlpwOExKaG1BYkVsZG5KaFkxczJYcFpJbDBGNVU0UXNpcDJNRy1nd2xjWF9LcWF5MWNoUW1aQlB4U1lka3BxYlhMVzZiUUl1NXo1UzFFVTRSc20wUG5kR1paa2k0RnNFUjJwY3lNWkFTZENGMTY3ZllPbjgzbzZ4Zw?oc=5",
-      "status": "DONE",
-      "teams": [
-        "AIK"
-      ],
-      "published": "2025-02-13 08:00",
-      "timestamp": 1739433600.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOclNtT0VwNWlsWTRWVVdCZTNSWnJfMWp0RzhISEh0LWZWV0xseHVzR2NJTERoWTU4bEVvbWwyYkRIc0FGTldlbGtNSHZ3VXVCa2lhcDZ1aHNwSFhCemUzUGFWa2VwQ0ppcjFJb3c2ZElwYjNGMW5BS2FxZGVJOUNlRjNtNnVabmJnWjRPUUdZSmkzc2NTRFozby02ZWt1ZkJVRll6ZQ?oc=5",
-      "source": "Sportbladet",
-      "title": "Allsvenskan: Daniel Sundgren klar för Degerfors",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOclNtT0VwNWlsWTRWVVdCZTNSWnJfMWp0RzhISEh0LWZWV0xseHVzR2NJTERoWTU4bEVvbWwyYkRIc0FGTldlbGtNSHZ3VXVCa2lhcDZ1aHNwSFhCemUzUGFWa2VwQ0ppcjFJb3c2ZElwYjNGMW5BS2FxZGVJOUNlRjNtNnVabmJnWjRPUUdZSmkzc2NTRFozby02ZWt1ZkJVRll6ZQ?oc=5",
-      "status": "DONE",
-      "teams": [
-        "Allsvenskan"
-      ],
-      "published": "2025-02-10 08:00",
-      "timestamp": 1739174400.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTjRZU1YzOGZlVS13NkVMVEZPb183amxscXZpLTNEVTdNQXVTNDN4dEpXUkNxbV84dlFyWWVzeEM0anVpYTRSd3JxLVNkSmhjOVp0WXJIR0dEYnh0RWF0bHUzSTVBd01iRmgzRXFjNGd1REs3RS1fWFcwRDJwMDFrQTNKWU1jVm9id0VheFFNUTNqWGt2aTBkTUdJVVlSVkF1UEkxWHdB?oc=5",
-      "source": "Sportbladet",
-      "title": "AVSLÖJAR: Lens med nytt försök på Taha Ali och klubben som vill värva Ioannis Pittas",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTjRZU1YzOGZlVS13NkVMVEZPb183amxscXZpLTNEVTdNQXVTNDN4dEpXUkNxbV84dlFyWWVzeEM0anVpYTRSd3JxLVNkSmhjOVp0WXJIR0dEYnh0RWF0bHUzSTVBd01iRmgzRXFjNGd1REs3RS1fWFcwRDJwMDFrQTNKWU1jVm9id0VheFFNUTNqWGt2aTBkTUdJVVlSVkF1UEkxWHdB?oc=5",
-      "status": "RUMOR",
-      "teams": [
-        "Allsvenskan"
-      ],
-      "published": "2025-01-10 08:00",
-      "timestamp": 1736496000.0
     }
   ]
 }
