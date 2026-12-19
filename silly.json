@@ -1,7 +1,19 @@
 {
-  "last_updated": "2026-12-19 15:44",
+  "last_updated": "2026-12-19 19:38",
   "count": 100,
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ2RYLTJuel9TbjFPYndCeWRqbGxDVmVOTkR5VVg1bnNpQnJENXV4UU9EX1FrNEpBQVBfTDJFUzZ2Z0lqNlJFVXdFeWdWYjRjZlpGZkVYSmI4NzlZRHZlOVlZTWtFR3R1UzZWOEtEWWVGZlJmVi1waXpqMk1Qb0o4U0NyeFlpYjF6S0pEcGRESGJSRzBJa1REYXkzYzYzMDlwSm12Tw?oc=5",
+      "source": "Sportbladet",
+      "title": "AVSLÖJAR: Andreas Engelmark högaktuell för Pisa",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ2RYLTJuel9TbjFPYndCeWRqbGxDVmVOTkR5VVg1bnNpQnJENXV4UU9EX1FrNEpBQVBfTDJFUzZ2Z0lqNlJFVXdFeWdWYjRjZlpGZkVYSmI4NzlZRHZlOVlZTWtFR3R1UzZWOEtEWWVGZlJmVi1waXpqMk1Qb0o4U0NyeFlpYjF6S0pEcGRESGJSRzBJa1REYXkzYzYzMDlwSm12Tw?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-19 18:48",
+      "timestamp": 1797706119.0
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdUx5djFIMzN5aTZIREh1dU9SRWY3VnowaUNzX0toLUNNV1RiZTYwYlpYa3VCYkRlY2dVNU5zd3J0QkRjVTdieWd5bUUzcUx2dFVZbU1nWU5RWndwWUdqYlE5RElFaXkzSWdsRXk0OEp6b3UyN2M0Yk94dXNZVGdoMlB4djBndERKRlE?oc=5",
       "source": "Expressen",
@@ -1193,18 +1205,6 @@
       ],
       "published": "2025-08-07 07:00",
       "timestamp": 1754550000.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRmVXci1Sei1LTlo1Tmh6bVpOWThEd1FMVXpoYUN4TGNFZ0VjNGVoeEdlUVZCZGR5cnNSbFhmWDVCUm0xalo1M3RkMTJyeEZMOVpKUHVPM0hadmtFMzIzc2tYY25VY0Q3Sm14Y0lmaXJ4ZkpUR2hqMWdLeGg1dU83WnU2c1RtQTJXa0I2c19MNUFkVWNjTW16YUJFcG5lbFhCR1E?oc=5",
-      "source": "Sportbladet",
-      "title": "AVSLÖJAR: AIK jagar norsk forward",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRmVXci1Sei1LTlo1Tmh6bVpOWThEd1FMVXpoYUN4TGNFZ0VjNGVoeEdlUVZCZGR5cnNSbFhmWDVCUm0xalo1M3RkMTJyeEZMOVpKUHVPM0hadmtFMzIzc2tYY25VY0Q3Sm14Y0lmaXJ4ZkpUR2hqMWdLeGg1dU83WnU2c1RtQTJXa0I2c19MNUFkVWNjTW16YUJFcG5lbFhCR1E?oc=5",
-      "status": "RUMOR",
-      "teams": [
-        "AIK"
-      ],
-      "published": "2025-07-10 07:00",
-      "timestamp": 1752130800.0
     }
   ]
 }
