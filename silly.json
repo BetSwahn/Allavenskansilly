@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19 22:51",
+  "last_updated": "2026-12-20 01:44",
   "count": 100,
   "items": [
     {
@@ -13,6 +13,18 @@
       ],
       "published": "2026-12-19 18:48",
       "timestamp": 1797706119.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaUZpUTlETm9tZ3dCUDdsZzhMRjVrWXFnMEw1b1k1Qk5nZ1pGZXFEb3VkXy02VzQ2M0p1SjQzRVRQRmJmVENvdlFWZFZDUUFqTFNSNjVQdFItRW9lejJ1ck9GV2ZfV0E5S2U4aWJnZ29tcW1nYTVsY0RXdVRvVjNqa3JDZ21zRDNMVUd0eUdDbUFtOXg5Ykx6YzJnVGluZ25XYUJVVHMtUWo?oc=5",
+      "source": "Sportbladet",
+      "title": "Uppgifter: Milan är överens med Endrick",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaUZpUTlETm9tZ3dCUDdsZzhMRjVrWXFnMEw1b1k1Qk5nZ1pGZXFEb3VkXy02VzQ2M0p1SjQzRVRQRmJmVENvdlFWZFZDUUFqTFNSNjVQdFItRW9lejJ1ck9GV2ZfV0E5S2U4aWJnZ29tcW1nYTVsY0RXdVRvVjNqa3JDZ21zRDNMVUd0eUdDbUFtOXg5Ykx6YzJnVGluZ25XYUJVVHMtUWo?oc=5",
+      "status": "BID",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-19 18:13",
+      "timestamp": 1797704029.0
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdUx5djFIMzN5aTZIREh1dU9SRWY3VnowaUNzX0toLUNNV1RiZTYwYlpYa3VCYkRlY2dVNU5zd3J0QkRjVTdieWd5bUUzcUx2dFVZbU1nWU5RWndwWUdqYlE5RElFaXkzSWdsRXk0OEp6b3UyN2M0Yk94dXNZVGdoMlB4djBndERKRlE?oc=5",
@@ -1193,18 +1205,6 @@
       ],
       "published": "2025-11-14 08:00",
       "timestamp": 1763107200.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdFM1OVpQWVNDcjhUQnNCdkplbHFPZE9mNWdZY0l2Y2VBajdnbUxDU0F4bV9WR3VIa0UtaVRwbDlSUEtTbDhxaUU3SVBGdzZWdDN0bkZ6cWhnNnpTYWpQeDVLT25CTVJuOVlUb0VZRXd3RzNKcHUwa2lGdWhiUlliVjJUY3ZaNzVTOGt5anNuWVhOOFhNVGx1STNxaU1vcEJmM1Q4VG9yTVVrbVRBSTByVC00MXk3Yjc4N0ozSmVxQ0U?oc=5",
-      "source": "Sportbladet",
-      "title": "AVSLÖJAR: Simon Skrabb klar för Polonia Warszawa – nobbade allsvenskan",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdFM1OVpQWVNDcjhUQnNCdkplbHFPZE9mNWdZY0l2Y2VBajdnbUxDU0F4bV9WR3VIa0UtaVRwbDlSUEtTbDhxaUU3SVBGdzZWdDN0bkZ6cWhnNnpTYWpQeDVLT25CTVJuOVlUb0VZRXd3RzNKcHUwa2lGdWhiUlliVjJUY3ZaNzVTOGt5anNuWVhOOFhNVGx1STNxaU1vcEJmM1Q4VG9yTVVrbVRBSTByVC00MXk3Yjc4N0ozSmVxQ0U?oc=5",
-      "status": "DONE",
-      "teams": [
-        "Allsvenskan"
-      ],
-      "published": "2025-08-07 07:00",
-      "timestamp": 1754550000.0
     }
   ]
 }
