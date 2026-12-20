@@ -1,7 +1,19 @@
 {
-  "last_updated": "2026-12-20 18:44",
+  "last_updated": "2026-12-20 22:12",
   "count": 100,
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQXJkZ0FXUmRFRUhqYzhHb0F3eTIwZmtrRWRVQjk0dV9la1FqLWF5U1JJVXl6TXlDMkZ5VWVoaTd0aHRFemlVeWZjbHZNUjU1cXFlT3BOX1ZYa212ZS1wOEpfdjJuellGOFBmS1hObUd5dzB5WGJqWHAydU9lQUp3UWMtYy0yNHF4Mm16Q0J0eS0?oc=5",
+      "source": "Sportbladet",
+      "title": "Svenska Cupen 2021 Fotboll: Hudiksvalls FF 1 - 3 Hammarby IF",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQXJkZ0FXUmRFRUhqYzhHb0F3eTIwZmtrRWRVQjk0dV9la1FqLWF5U1JJVXl6TXlDMkZ5VWVoaTd0aHRFemlVeWZjbHZNUjU1cXFlT3BOX1ZYa212ZS1wOEpfdjJuellGOFBmS1hObUd5dzB5WGJqWHAydU9lQUp3UWMtYy0yNHF4Mm16Q0J0eS0?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Hammarby"
+      ],
+      "published": "2026-12-20 09:53",
+      "timestamp": 1797760382.0
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ2RYLTJuel9TbjFPYndCeWRqbGxDVmVOTkR5VVg1bnNpQnJENXV4UU9EX1FrNEpBQVBfTDJFUzZ2Z0lqNlJFVXdFeWdWYjRjZlpGZkVYSmI4NzlZRHZlOVlZTWtFR3R1UzZWOEtEWWVGZlJmVi1waXpqMk1Qb0o4U0NyeFlpYjF6S0pEcGRESGJSRzBJa1REYXkzYzYzMDlwSm12Tw?oc=5",
       "source": "Sportbladet",
@@ -1193,18 +1205,6 @@
       ],
       "published": "2026-01-26 08:00",
       "timestamp": 1769414400.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNmNkbGZfcGljeWdYamRJeUxxeFNSWE1XUDlhX2JWN0t2V0U2Wk41OGRmNW1fYzRTbV9MYlN1XzN4c2FrNnVKYXpxV0pMTFJBdDAwRjNyWnJFUFQxRUt4OXF1bjE3NDdjOEpzaGhqZlpqb3c0bzRBNFBkZFBVMGJCZ1otdThOYTVrZm15bjZja0JxUzhBS2N3YklGa2IwQk93cTNQZEdZbDc2aVNlMExlSnNTMA?oc=5",
-      "source": "Sportbladet",
-      "title": "Officiellt: Wallinder klar för Mjällby",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNmNkbGZfcGljeWdYamRJeUxxeFNSWE1XUDlhX2JWN0t2V0U2Wk41OGRmNW1fYzRTbV9MYlN1XzN4c2FrNnVKYXpxV0pMTFJBdDAwRjNyWnJFUFQxRUt4OXF1bjE3NDdjOEpzaGhqZlpqb3c0bzRBNFBkZFBVMGJCZ1otdThOYTVrZm15bjZja0JxUzhBS2N3YklGa2IwQk93cTNQZEdZbDc2aVNlMExlSnNTMA?oc=5",
-      "status": "DONE",
-      "teams": [
-        "Mjällby AIF"
-      ],
-      "published": "2025-11-14 08:00",
-      "timestamp": 1763107200.0
     }
   ]
 }
