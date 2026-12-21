@@ -1,7 +1,80 @@
 {
-  "last_updated": "2026-12-21 07:48",
+  "last_updated": "2026-12-21 17:43",
   "count": 100,
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTnkyU2VQQk04bWo4Q1RGWjNoVVlGZFI3VEo4RWZNLWdKT0R4NHppSnpPMFdsYnRBUDFtMGJkNjFYSzFBd0FJRlNBdUFRZzF0dUp6TmhEOEx6R0pOczVjS29PQ3R4OUJFcXFVbzR3V1dvYmVWd29SQzN1MFJOM3NOTnZKR21lNmduWDlJQ2pMNFFLX1Zw?oc=5",
+      "source": "Expressen",
+      "title": "Christopher Garplinds nya kärlek: ”Han är väldigt, väldigt rik”",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTnkyU2VQQk04bWo4Q1RGWjNoVVlGZFI3VEo4RWZNLWdKT0R4NHppSnpPMFdsYnRBUDFtMGJkNjFYSzFBd0FJRlNBdUFRZzF0dUp6TmhEOEx6R0pOczVjS29PQ3R4OUJFcXFVbzR3V1dvYmVWd29SQzN1MFJOM3NOTnZKR21lNmduWDlJQ2pMNFFLX1Zw?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-21 16:18",
+      "timestamp": 1797869905.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxON05JMjcxWmNyUndITUxDZmx3aDBUY1VHNWRuTU5RLXluZnNrMGJURWlrd1lacHBYYS12R0E5YWpMNDVNeXZpR3RoWkpEZDY0VDZUT19nX1pkeGUyT2NqVGVZN2gxTWpiczQ4U3d2dVh1TlpLZUt0NmFPV1NvMVl6dzhjeFAxbmV5WklUa1JlQ25VWUFS?oc=5",
+      "source": "Expressen",
+      "title": "Avslöjar: Svensson har bestämt sig – klar för SHL-spel",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxON05JMjcxWmNyUndITUxDZmx3aDBUY1VHNWRuTU5RLXluZnNrMGJURWlrd1lacHBYYS12R0E5YWpMNDVNeXZpR3RoWkpEZDY0VDZUT19nX1pkeGUyT2NqVGVZN2gxTWpiczQ4U3d2dVh1TlpLZUt0NmFPV1NvMVl6dzhjeFAxbmV5WklUa1JlQ25VWUFS?oc=5",
+      "status": "DONE",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-21 13:40",
+      "timestamp": 1797860432.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVTJLUDZpbzl2RGR4MjEzRUpfU1lORm1mRE9fV2NGRlJHOWt5el82UnZ6cF90Z3RPZG1zUm1zclduX1dKS2ZxUmN4aTBtZ0NQeDAta0lNbVUyM2ppeVJQOHVqQzI2Mk05aGdBWUtDc0RURGZOcDFoREF1V2lldy1CcDEzN0ZVZG4wdTV4YVk5bkhDd2EtZ2VWMDJsUldSSVo3SGFjSHpDYkJmZW1xNXc?oc=5",
+      "source": "Sportbladet",
+      "title": "AVSLÖJAR: Hammarby och Mjällby överens om Kebbeh",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVTJLUDZpbzl2RGR4MjEzRUpfU1lORm1mRE9fV2NGRlJHOWt5el82UnZ6cF90Z3RPZG1zUm1zclduX1dKS2ZxUmN4aTBtZ0NQeDAta0lNbVUyM2ppeVJQOHVqQzI2Mk05aGdBWUtDc0RURGZOcDFoREF1V2lldy1CcDEzN0ZVZG4wdTV4YVk5bkhDd2EtZ2VWMDJsUldSSVo3SGFjSHpDYkJmZW1xNXc?oc=5",
+      "status": "BID",
+      "teams": [
+        "Hammarby",
+        "Mjällby AIF"
+      ],
+      "published": "2026-12-21 12:08",
+      "timestamp": 1797854897.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTFRVSGl5UEpIaEMwSC1xNE5xYnVmODF3Zl9ueHVFX0Z0QUZDeHl3SVNnekFCNzAyTGVaRFhNWGFsNEpIYU42S1F2RFhtM190ODlMYVg2UjZHejVFZzhEWE41eFRPT1FHUE1vdlY5WTdoX2FnejZ1d1poVDhuaXJqS1UxSldaRnlyNWZB?oc=5",
+      "source": "Expressen",
+      "title": "Avslöjar: Allbäck har gjort sitt val – klar för Helsingborg",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTFRVSGl5UEpIaEMwSC1xNE5xYnVmODF3Zl9ueHVFX0Z0QUZDeHl3SVNnekFCNzAyTGVaRFhNWGFsNEpIYU42S1F2RFhtM190ODlMYVg2UjZHejVFZzhEWE41eFRPT1FHUE1vdlY5WTdoX2FnejZ1d1poVDhuaXJqS1UxSldaRnlyNWZB?oc=5",
+      "status": "DONE",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-21 10:09",
+      "timestamp": 1797847777.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS1IzcEtyQmhHOXVTZGRqRG96WFhKUnd1THA4SzFNaXNEUncxaVNxYlA1NE5VLXVhQ2lNbmc4NDNKckZvQk5HblhmUHVPM2RZa0NIMTNpb0xhYVlaUmMyWWowX1BHemNEMlNJRnEwQU5SSlNCSTNIdzJMbUtud1FjNlAxSzY3UUhLNElxN3o5RDVnanN3UTBudjlrakRZNVJCWF9uNktSb0lVdWFxdzNz?oc=5",
+      "source": "Sportbladet",
+      "title": "Kritiken: ”Tog en annan vändning”",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS1IzcEtyQmhHOXVTZGRqRG96WFhKUnd1THA4SzFNaXNEUncxaVNxYlA1NE5VLXVhQ2lNbmc4NDNKckZvQk5HblhmUHVPM2RZa0NIMTNpb0xhYVlaUmMyWWowX1BHemNEMlNJRnEwQU5SSlNCSTNIdzJMbUtud1FjNlAxSzY3UUhLNElxN3o5RDVnanN3UTBudjlrakRZNVJCWF9uNktSb0lVdWFxdzNz?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-21 09:20",
+      "timestamp": 1797844832.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOXzFvVXNua0xkaTZkcllscVFLZVlGMV9jM0luNm95M3J3Nk0xanFfeVlGczF3YThsVUxZTnhtMDBBX1lMVDdHSlZzZmFuZXJ2Z1lEYkNid1ZkWkFvZWx3aU5WcFRDVzlwNDVBWFRkcmVUc25DUHR2NHJjVGs2UXpTdW5uSWx4ekhGRlFJ?oc=5",
+      "source": "Expressen",
+      "title": "Bomben: Skellefteå värvar 41-årig NHL-profil",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOXzFvVXNua0xkaTZkcllscVFLZVlGMV9jM0luNm95M3J3Nk0xanFfeVlGczF3YThsVUxZTnhtMDBBX1lMVDdHSlZzZmFuZXJ2Z1lEYkNid1ZkWkFvZWx3aU5WcFRDVzlwNDVBWFRkcmVUc25DUHR2NHJjVGs2UXpTdW5uSWx4ekhGRlFJ?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-21 08:25",
+      "timestamp": 1797841522.0
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQXJkZ0FXUmRFRUhqYzhHb0F3eTIwZmtrRWRVQjk0dV9la1FqLWF5U1JJVXl6TXlDMkZ5VWVoaTd0aHRFemlVeWZjbHZNUjU1cXFlT3BOX1ZYa212ZS1wOEpfdjJuellGOFBmS1hObUd5dzB5WGJqWHAydU9lQUp3UWMtYy0yNHF4Mm16Q0J0eS0?oc=5",
       "source": "Sportbladet",
@@ -1133,78 +1206,6 @@
       ],
       "published": "2026-11-24 08:00",
       "timestamp": 1795507200.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBRMm44eDNYMzJDeXRZbTBaTlpnejJTN1pGZWZQeUZzelN3djhXZno4dmRYeC1acUFFQUkzLXBvWjZKbDJRNjNwZUQ3TzhPMVJNWXdXdTZpMTlPaWdROHZ3SUdkMVhGWjQ5?oc=5",
-      "source": "Sportbladet",
-      "title": "20/11 Sillyklubben",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBRMm44eDNYMzJDeXRZbTBaTlpnejJTN1pGZWZQeUZzelN3djhXZno4dmRYeC1acUFFQUkzLXBvWjZKbDJRNjNwZUQ3TzhPMVJNWXdXdTZpMTlPaWdROHZ3SUdkMVhGWjQ5?oc=5",
-      "status": "RUMOR",
-      "teams": [
-        "Allsvenskan"
-      ],
-      "published": "2026-11-20 08:00",
-      "timestamp": 1795161600.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQ29sYjZab21wcG04V25qSTRES2FvdEJoSVpqSlBzM0xmMEhvenN3blUzOGQtWjB6aHNjcm1rMjQ1TDBmWWloMUl4a1BtdWRINkc2eW1WSmtzTTV3d2FOVGlqM0VtbFpNWU5UQTkwYWtxUUQyQzNndEZWSlhFZFdPWGZXQWI0dXVGbENJaEZsbWNzeGp3Q3F6YV9ZMnBxcG0xNWtaMzVEWTFGZklaR0ZsVlFmc2ZWQ002azloZGpoNFpMZjA5ZTlYZ0NuM3BoaE0?oc=5",
-      "source": "Sportbladet",
-      "title": "(+) AVSLÖJAR: Storklubbarna som Häckens succéspelare kan gå till – jakten trappas upp",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQ29sYjZab21wcG04V25qSTRES2FvdEJoSVpqSlBzM0xmMEhvenN3blUzOGQtWjB6aHNjcm1rMjQ1TDBmWWloMUl4a1BtdWRINkc2eW1WSmtzTTV3d2FOVGlqM0VtbFpNWU5UQTkwYWtxUUQyQzNndEZWSlhFZFdPWGZXQWI0dXVGbENJaEZsbWNzeGp3Q3F6YV9ZMnBxcG0xNWtaMzVEWTFGZklaR0ZsVlFmc2ZWQ002azloZGpoNFpMZjA5ZTlYZ0NuM3BoaE0?oc=5",
-      "status": "RUMOR",
-      "teams": [
-        "Allsvenskan"
-      ],
-      "published": "2026-11-17 08:00",
-      "timestamp": 1794902400.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc0RqZFc1aUhURGRrX2pBSUlfdnpUVVVMNWVzZFQ3VmU4SFVuTmNXcURrRUx5QU1vWlQ5WkZHVzhrQUo4YWdoTndyS2dmSjl0ZWtjaVdwUlgzenRpY2NVbEdjblF0ZU4zVWxSRWs5ZlZaVFE2Yk5NVV9mT1F6OVlQd21Gd1hQTEVQTVdKMlZkTU9RdnV4ZUJnWFk1NG9fRWx0VFY3bWFEaWtFajdrX0E?oc=5",
-      "source": "Sportbladet",
-      "title": "Allsvenskan inifrån: Avslöjar – AIK beredd med rekordbud",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc0RqZFc1aUhURGRrX2pBSUlfdnpUVVVMNWVzZFQ3VmU4SFVuTmNXcURrRUx5QU1vWlQ5WkZHVzhrQUo4YWdoTndyS2dmSjl0ZWtjaVdwUlgzenRpY2NVbEdjblF0ZU4zVWxSRWs5ZlZaVFE2Yk5NVV9mT1F6OVlQd21Gd1hQTEVQTVdKMlZkTU9RdnV4ZUJnWFk1NG9fRWx0VFY3bWFEaWtFajdrX0E?oc=5",
-      "status": "BID",
-      "teams": [
-        "AIK"
-      ],
-      "published": "2026-10-22 07:00",
-      "timestamp": 1792652400.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSEx5bzJISDNQbWZPd1J6V2lkZUNKQzdYZTlOSmk5XzV4RFJDNWp0UllCZ3lUeS15d1dNa29LcnNfTVFqbTZIOTlWTFlPMW5ER19HeUZ0Y1ZqY3ppdWdiX1FoajQ1bzRpVDRfUjVGeF82YXVPdk14QmNwVFhuNV9nLUlncUs0YjNTU1NFeEJNdEx5ZVdWQzJWZkdibmExWml0azlUUXdn?oc=5",
-      "source": "Sportbladet",
-      "title": "Lahdo tillbaka i allsvenskan – klar för MFF",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSEx5bzJISDNQbWZPd1J6V2lkZUNKQzdYZTlOSmk5XzV4RFJDNWp0UllCZ3lUeS15d1dNa29LcnNfTVFqbTZIOTlWTFlPMW5ER19HeUZ0Y1ZqY3ppdWdiX1FoajQ1bzRpVDRfUjVGeF82YXVPdk14QmNwVFhuNV9nLUlncUs0YjNTU1NFeEJNdEx5ZVdWQzJWZkdibmExWml0azlUUXdn?oc=5",
-      "status": "DONE",
-      "teams": [
-        "Malmö FF"
-      ],
-      "published": "2026-08-31 07:00",
-      "timestamp": 1788159600.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTVo2WTFMUnRSSU5waU5OSzlXUl9OMjVXSlhBTkZZXzQzUzRLbnIwZDFHQ1o2MVN2Sm5BNl9LelZWaHlidEo0Mm56TGFEY2oxd2ZtVm5nakI5S2dodmdSbmpITzdDeHNpSGx1SUZzWDJZRFZRM2lNdVRieEpVWF94M19wdFVyTnR2TzV0MWZSN05pRWZrUzlxeWNmRS1PeUQwR0pJcFRqaw?oc=5",
-      "source": "Sportbladet",
-      "title": "Nobbade kontrakt från konkurrenten",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTVo2WTFMUnRSSU5waU5OSzlXUl9OMjVXSlhBTkZZXzQzUzRLbnIwZDFHQ1o2MVN2Sm5BNl9LelZWaHlidEo0Mm56TGFEY2oxd2ZtVm5nakI5S2dodmdSbmpITzdDeHNpSGx1SUZzWDJZRFZRM2lNdVRieEpVWF94M19wdFVyTnR2TzV0MWZSN05pRWZrUzlxeWNmRS1PeUQwR0pJcFRqaw?oc=5",
-      "status": "RUMOR",
-      "teams": [
-        "Allsvenskan"
-      ],
-      "published": "2026-06-12 07:00",
-      "timestamp": 1781247600.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUWtCV21HVXlWNG1MRDZhNV8zSWVfQ29LQXRnQ1RWZjZIaHRfX2hKbTlSdGViclZSYnpONTVQSTAwTVJwUlJoZTNqeXRXOGNvUlhyUHJUbXdoZ2xuN2FGc193Mkh2Qjl3MnA5VWo0U1FmV2ZmV293S3J2T0FCVkw2X1A5UFhranZwTE1CUUFSVXROd0lwVDhlbHUzS3RxYi1xc0cwRm5TMTdHamJKOWNjcUM5R2QweHJOMWZvOXdUcXpPdw?oc=5",
-      "source": "Sportbladet",
-      "title": "AVSLÖJAR: Allsvensk konkurrent jagar Fesshaie",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUWtCV21HVXlWNG1MRDZhNV8zSWVfQ29LQXRnQ1RWZjZIaHRfX2hKbTlSdGViclZSYnpONTVQSTAwTVJwUlJoZTNqeXRXOGNvUlhyUHJUbXdoZ2xuN2FGc193Mkh2Qjl3MnA5VWo0U1FmV2ZmV293S3J2T0FCVkw2X1A5UFhranZwTE1CUUFSVXROd0lwVDhlbHUzS3RxYi1xc0cwRm5TMTdHamJKOWNjcUM5R2QweHJOMWZvOXdUcXpPdw?oc=5",
-      "status": "RUMOR",
-      "teams": [
-        "Allsvenskan"
-      ],
-      "published": "2026-01-26 08:00",
-      "timestamp": 1769414400.0
     }
   ]
 }
