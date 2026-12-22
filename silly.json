@@ -1,7 +1,31 @@
 {
-  "last_updated": "2026-12-22 14:54",
+  "last_updated": "2026-12-22 20:44",
   "count": 100,
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONGx6bDAzdzBhN2RyR3FRNkcyajZHYWF2VVByWWVjSktIZEdLYkhNanlvZkFQMWNYSnJUa1FKU3R2ZlVNVWFvQnJVWC0zU25sbkVEQ0Q3RVhqM2tzQVdYcVlxbzVOVUhjVUtxRVoyT1kyUW55c29JWUNVcm9Dd1ZNS0VOZHBXWTJpUTR4WmNNYw?oc=5",
+      "source": "Expressen",
+      "title": "Bryter kontraktet – avslutar karriären: ”Offrat allt”",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONGx6bDAzdzBhN2RyR3FRNkcyajZHYWF2VVByWWVjSktIZEdLYkhNanlvZkFQMWNYSnJUa1FKU3R2ZlVNVWFvQnJVWC0zU25sbkVEQ0Q3RVhqM2tzQVdYcVlxbzVOVUhjVUtxRVoyT1kyUW55c29JWUNVcm9Dd1ZNS0VOZHBXWTJpUTR4WmNNYw?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-22 18:12",
+      "timestamp": 1797963128.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRExDbUdFbVRRUS1NSjRER2FKVlZoeHNoTGFLWFJjMzdSUWpnWTVHUk9rQTZLbERWSnM5aWtkb3ZoSWpTMFQ5MHphRjVoRTVYdnRYVFBybS1vUEJKNGJONm5nMnlqN2paUlFldXRRYXllYW1SQ21ocThuUlpucVdyNGN6WUMycXlGbWlEeGo5VU1QcHZvOVZaX0ppSWdfMmxCUUVDMDNOYTZWVDRVQTJMYg?oc=5",
+      "source": "Expressen",
+      "title": "TV4-succén ”Bytt är bytt” är tillbaka – premiärdatum och kändisarna",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRExDbUdFbVRRUS1NSjRER2FKVlZoeHNoTGFLWFJjMzdSUWpnWTVHUk9rQTZLbERWSnM5aWtkb3ZoSWpTMFQ5MHphRjVoRTVYdnRYVFBybS1vUEJKNGJONm5nMnlqN2paUlFldXRRYXllYW1SQ21ocThuUlpucVdyNGN6WUMycXlGbWlEeGo5VU1QcHZvOVZaX0ppSWdfMmxCUUVDMDNOYTZWVDRVQTJMYg?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-22 12:48",
+      "timestamp": 1797943688.0
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbHg1bDZHbTVtTFRVcHdwc1RJckVCMEpwZW1WamFBd1loeWFuWW1SeXFYUDFOMmdBSEFaWVpiNjBKQjBQMXE5MmJ5QjI3VmpPaGdnU1Jwajdfc2Roc3dUM2R1dUhOdjUwUWJ3RUxBNEVsSFcxbG1rRDVXc0Zsbk9BNWl1bGswMW8zU2xPag?oc=5",
       "source": "Expressen",
@@ -244,6 +268,18 @@
       "timestamp": 1797680151.0
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMWpKZFNFVG54cnhkTGFhMTZ5eUYwS3ZGSUdva3MwWExSRF82dm9jbVZFOTM0X0dKeWtZU3dMVU1kYU8xUUlwN0d6LUJCTGJsTTNPSDZqNzc2TlpkUGZzQmdKVF9QU3lMcXB0VEtHZ0ExYmJ4Um05RU9Ra2d0V0pqbTFoeFN5NHh6UjAxQXlaRFRjVEZsNWtKX1paNGJLdVFhU0Z6WGF1LU1BcmFZR2hxbGxjWElRSHlkM3JPZy12d1hDVEl4eU0xR0FfdWlvZw?oc=5",
+      "source": "Sportbladet",
+      "title": "Klart: Floppen lämnar AIK",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMWpKZFNFVG54cnhkTGFhMTZ5eUYwS3ZGSUdva3MwWExSRF82dm9jbVZFOTM0X0dKeWtZU3dMVU1kYU8xUUlwN0d6LUJCTGJsTTNPSDZqNzc2TlpkUGZzQmdKVF9QU3lMcXB0VEtHZ0ExYmJ4Um05RU9Ra2d0V0pqbTFoeFN5NHh6UjAxQXlaRFRjVEZsNWtKX1paNGJLdVFhU0Z6WGF1LU1BcmFZR2hxbGxjWElRSHlkM3JPZy12d1hDVEl4eU0xR0FfdWlvZw?oc=5",
+      "status": "DONE",
+      "teams": [
+        "AIK"
+      ],
+      "published": "2026-12-19 08:00",
+      "timestamp": 1797667200.0
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLVZRamo3OEpWZlJ1eC15SmVKMFl3ME9MdnVhZUhJd0JtR2w5VVYzZzFzNFI4RGE3bTM3X21EMU5wUWRHeUVJa2sxUGdYVEVWMlhiRnFQRDk3MENVUGRjWVVLa1Q3di1WSjhaVlR3all4TTlDQWEwbmtOMENpbVRGM2w3VFJ6VmFabkl1a1JWRktpTUtOWGdWZmp2Yy10bmw0YWln?oc=5",
       "source": "Expressen",
       "title": "Avslöjar kampen: ”Det gör jätteont”",
@@ -423,6 +459,18 @@
       ],
       "published": "2026-12-16 11:09",
       "timestamp": 1797419374.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSTRYUHB6RnNiWGhsaEZKc1puY1pxYUQxdm5oNEczQWo0Y3ZkR2dBNXhNR1RzREwtMFdNZ0dXTDk4ZG11Qi1UR3RjcXAwa2VSN05QMlJ0ajJEM3Q4SlJtaFdVNURaMi1CN1dKbzBFU0RHNUN4akVWMXlvVEYwMXh5Skd1Q2RYSnBudFZjTklqb1o?oc=5",
+      "source": "Sportbladet",
+      "title": "Sverige inte längre på högsta demokratinivån",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSTRYUHB6RnNiWGhsaEZKc1puY1pxYUQxdm5oNEczQWo0Y3ZkR2dBNXhNR1RzREwtMFdNZ0dXTDk4ZG11Qi1UR3RjcXAwa2VSN05QMlJ0ajJEM3Q4SlJtaFdVNURaMi1CN1dKbzBFU0RHNUN4akVWMXlvVEYwMXh5Skd1Q2RYSnBudFZjTklqb1o?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-16 05:38",
+      "timestamp": 1797399502.0
     },
     {
       "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcmJvbFJ4VWdmT0dmU2NDVWNKallLc3lnU0JpVnNzeEZ6ZjV5Y0hDM1RBejZ6ZndiS3IyMzhTOVlHNVc2RUI0RXh0SEZXMS1hUDNtdHNTR202ejg4VFNNbUpHVTVXNkVsaFFfSDI3TmtNeWZwU1dLZHh3THlhTjhYbzNoQVk4d0tMRjlyam1YbUdrZzhNUVFnZFdB?oc=5",
@@ -1158,54 +1206,6 @@
       ],
       "published": "2026-12-05 16:49",
       "timestamp": 1796489349.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUWFyS3k0V2tOVFdwRFdDRnF3ZFQ5MDJtYmpvellBenU0V1pqLXdzcXRqVTZtaXlJdGJCN1VSSDV6dEJYMlVhUE54QzhQNHBLZFZPanI1LWpycHExbHNCVml0ZVRYcjBnczB6MTVvS3o2ZE5HRWFqTGtldnpjdDY5Wnc1dmFVaWF5S0VZZWd0dklZYV90a1duTDNST1VNWHRuZEdNcW5pTVRHM29faFQyRFVGWWpTa2tpZXk3ZC1VSWxNLWtTZElIcndoMzM5Zw?oc=5",
-      "source": "Sportbladet",
-      "title": "Bekräftat: Ederström lämnar Sirius",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUWFyS3k0V2tOVFdwRFdDRnF3ZFQ5MDJtYmpvellBenU0V1pqLXdzcXRqVTZtaXlJdGJCN1VSSDV6dEJYMlVhUE54QzhQNHBLZFZPanI1LWpycHExbHNCVml0ZVRYcjBnczB6MTVvS3o2ZE5HRWFqTGtldnpjdDY5Wnc1dmFVaWF5S0VZZWd0dklZYV90a1duTDNST1VNWHRuZEdNcW5pTVRHM29faFQyRFVGWWpTa2tpZXk3ZC1VSWxNLWtTZElIcndoMzM5Zw?oc=5",
-      "status": "DONE",
-      "teams": [
-        "IK Sirius"
-      ],
-      "published": "2026-12-05 12:26",
-      "timestamp": 1796473594.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOc2tKVkI0TXVWTkVjU3Z2NVJteVctNU9qYmdkM0ZIZURFOVlPZ3RnZlFreGdqOFJtOXMzaGFnREJyamdqSXMtenNjWU5sUVQyR0s4OGhYWC1MYXhVMUdKZm9tNmlCOWJKUWRPbTdmZlRxUzhHYlhVRzl6MTRrQURyZXpFRFduMGlvM2JUaXVFVUVMUzNWSWhJeVdlRWh1eFpldDhsY1MzR05CTlNvb0wwcy0zLVBjVkdfY0JReUpB?oc=5",
-      "source": "Sportbladet",
-      "title": "AVSLÖJAR: Hammarbys Fredrik Samuelsson med på Mjällbys tränarlista",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOc2tKVkI0TXVWTkVjU3Z2NVJteVctNU9qYmdkM0ZIZURFOVlPZ3RnZlFreGdqOFJtOXMzaGFnREJyamdqSXMtenNjWU5sUVQyR0s4OGhYWC1MYXhVMUdKZm9tNmlCOWJKUWRPbTdmZlRxUzhHYlhVRzl6MTRrQURyZXpFRFduMGlvM2JUaXVFVUVMUzNWSWhJeVdlRWh1eFpldDhsY1MzR05CTlNvb0wwcy0zLVBjVkdfY0JReUpB?oc=5",
-      "status": "RUMOR",
-      "teams": [
-        "Allsvenskan"
-      ],
-      "published": "2026-12-04 14:17",
-      "timestamp": 1796393841.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZGZ3X0R3MVV5V3FDMW5KaHFKQng5U2lYNG51bkZDY3FzSFdOUC1haGlLS2x0LVA1c3lzOFM2SFpuZzZNeTJibGp4ZUtGWUU5blFuby1SWWFHd0dkdllLSEl4YTJMRTBmeE13MWZkS3oxZ0NXQTI4VVRBa19ZWmxqeWgzRVhubDFzYVUtT2Y4SlhiWFJ4YjNRQ21CN2VHQkVXWUhnR3ln?oc=5",
-      "source": "Sportbladet",
-      "title": "AVSLÖJAR: Dijan Vukojevic lämnar Degerfors - anfallsstjärnan bryter avtalet",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZGZ3X0R3MVV5V3FDMW5KaHFKQng5U2lYNG51bkZDY3FzSFdOUC1haGlLS2x0LVA1c3lzOFM2SFpuZzZNeTJibGp4ZUtGWUU5blFuby1SWWFHd0dkdllLSEl4YTJMRTBmeE13MWZkS3oxZ0NXQTI4VVRBa19ZWmxqeWgzRVhubDFzYVUtT2Y4SlhiWFJ4YjNRQ21CN2VHQkVXWUhnR3ln?oc=5",
-      "status": "DONE",
-      "teams": [
-        "Allsvenskan"
-      ],
-      "published": "2026-12-04 08:57",
-      "timestamp": 1796374639.0
-    },
-    {
-      "id": "https://fotbolldirekt.se/allsvenskan/klart-netabay-lamnar-degerfors/",
-      "source": "FotbollDirekt",
-      "title": "Klart: Netabay lämnar Degerfors",
-      "link": "https://fotbolldirekt.se/allsvenskan/klart-netabay-lamnar-degerfors/",
-      "status": "DONE",
-      "teams": [
-        "Allsvenskan"
-      ],
-      "published": "2026-12-03 17:25",
-      "timestamp": 1796318736.0
     }
   ]
 }
