@@ -1,7 +1,19 @@
 {
-  "last_updated": "2026-12-21 17:43",
+  "last_updated": "2026-12-22 00:14",
   "count": 100,
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdDRDdHJiWGpjVXJ6eVVwTHdPWjBvdnNVQ0JIVlZaMEFvUGIzd1JsdnBFWGc5WndJV25vMlV4b3NxdlhkeTh0cURZWnpWd0lqUHhVVF93Vjd1Ql96d0JnYnJLLUhzbDBLLWNlazM5a1R3LU9FUEF6NW1iczREV1daazlCSjhtWmZUQXIxY0Q2QU1HbFEtTnhjbUxn?oc=5",
+      "source": "Expressen",
+      "title": "Zelenskyj avslöjar taktiken bakom jättetillslaget",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdDRDdHJiWGpjVXJ6eVVwTHdPWjBvdnNVQ0JIVlZaMEFvUGIzd1JsdnBFWGc5WndJV25vMlV4b3NxdlhkeTh0cURZWnpWd0lqUHhVVF93Vjd1Ql96d0JnYnJLLUhzbDBLLWNlazM5a1R3LU9FUEF6NW1iczREV1daazlCSjhtWmZUQXIxY0Q2QU1HbFEtTnhjbUxn?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-21 17:44",
+      "timestamp": 1797875094.0
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTnkyU2VQQk04bWo4Q1RGWjNoVVlGZFI3VEo4RWZNLWdKT0R4NHppSnpPMFdsYnRBUDFtMGJkNjFYSzFBd0FJRlNBdUFRZzF0dUp6TmhEOEx6R0pOczVjS29PQ3R4OUJFcXFVbzR3V1dvYmVWd29SQzN1MFJOM3NOTnZKR21lNmduWDlJQ2pMNFFLX1Zw?oc=5",
       "source": "Expressen",
@@ -1194,18 +1206,6 @@
       ],
       "published": "2026-12-02 14:42",
       "timestamp": 1796222562.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQamRPWUw4WXhrcFdBOTBLSUZLakw0TjVhOEFrTWtoeWo2eDZpbVRseWlhcFNLTl92R3FNNlJpdG1LLXNCbnJncVdrZDhiSVlQN2ppTm94YXVhNG1WTmpCdnNubDZzdGQxd2FySW9qX011Ml9vOXVyM2xGeW85UlVneGgzV09DNi1qeER3Y2JfRDE3RkNIOFhNZmlES04?oc=5",
-      "source": "Sportbladet",
-      "title": "Avslöjar: Han nobbar Sirius – stannar i konkurrenten",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQamRPWUw4WXhrcFdBOTBLSUZLakw0TjVhOEFrTWtoeWo2eDZpbVRseWlhcFNLTl92R3FNNlJpdG1LLXNCbnJncVdrZDhiSVlQN2ppTm94YXVhNG1WTmpCdnNubDZzdGQxd2FySW9qX011Ml9vOXVyM2xGeW85UlVneGgzV09DNi1qeER3Y2JfRDE3RkNIOFhNZmlES04?oc=5",
-      "status": "RUMOR",
-      "teams": [
-        "IK Sirius"
-      ],
-      "published": "2026-11-24 08:00",
-      "timestamp": 1795507200.0
     }
   ]
 }
