@@ -1,7 +1,19 @@
 {
-  "last_updated": "2026-12-23 01:09",
+  "last_updated": "2026-12-23 07:42",
   "count": 100,
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbmNiWTctZDVSWmw3OEcxZVJSTTJUZE00ek1VLUZyYkpScDU3bWdaU3JTaEh3RG82X0xiTklmdjJqaTFpcmc1U0Rob3BKZ2trZ1U1WTAzc1lBekF2ZFBIaWhoRXdSZWk4RFFXN0Q5ZVl1UUxTckxJTk5NZVk0MzRqNVBmZ1M?oc=5",
+      "source": "Expressen",
+      "title": "Rocky Langvardt avslöjar sanningen bakom namnet",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbmNiWTctZDVSWmw3OEcxZVJSTTJUZE00ek1VLUZyYkpScDU3bWdaU3JTaEh3RG82X0xiTklmdjJqaTFpcmc1U0Rob3BKZ2trZ1U1WTAzc1lBekF2ZFBIaWhoRXdSZWk4RFFXN0Q5ZVl1UUxTckxJTk5NZVk0MzRqNVBmZ1M?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-23 04:00",
+      "timestamp": 1797998407.0
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONGx6bDAzdzBhN2RyR3FRNkcyajZHYWF2VVByWWVjSktIZEdLYkhNanlvZkFQMWNYSnJUa1FKU3R2ZlVNVWFvQnJVWC0zU25sbkVEQ0Q3RVhqM2tzQVdYcVlxbzVOVUhjVUtxRVoyT1kyUW55c29JWUNVcm9Dd1ZNS0VOZHBXWTJpUTR4WmNNYw?oc=5",
       "source": "Expressen",
@@ -1194,18 +1206,6 @@
       ],
       "published": "2026-12-06 06:28",
       "timestamp": 1796538495.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZU1ZNmFQSDVyc1JjQkhHZnB4bUtyTURJN1BFR0s5bW0wQ2U1eWw3WFB2d2lTR2V3R1Rfak1fQk5Ra202UkstQ1hubHRQTmhWUWJrek9lbTBudTROcFp5ZUFWaXVMSEduYWxDWHJCeURHZmlsYm5la2d3akhhbC1EU2lJa0t3MWxPT2E0?oc=5",
-      "source": "Sportbladet",
-      "title": "Falk räddade Sverige – klart för VM trots förlust",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZU1ZNmFQSDVyc1JjQkhHZnB4bUtyTURJN1BFR0s5bW0wQ2U1eWw3WFB2d2lTR2V3R1Rfak1fQk5Ra202UkstQ1hubHRQTmhWUWJrek9lbTBudTROcFp5ZUFWaXVMSEduYWxDWHJCeURHZmlsYm5la2d3akhhbC1EU2lJa0t3MWxPT2E0?oc=5",
-      "status": "RUMOR",
-      "teams": [
-        "Allsvenskan"
-      ],
-      "published": "2026-12-05 16:49",
-      "timestamp": 1796489349.0
     }
   ]
 }
