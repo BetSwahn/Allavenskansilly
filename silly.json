@@ -1,7 +1,55 @@
 {
-  "last_updated": "2026-12-23 07:42",
+  "last_updated": "2026-12-23 15:38",
   "count": 100,
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ1NTTDE5T1JDNEJzdXBkUUNIQjNhUS1DaTVQYXNlc1lPWEtKeGY1aUVIVUR4eHlsM3cyaDlzSmwzRVQtby1KbUljNGh1cE11V1RjZjZfWklKak9nNGxUaXUxQld4WXVSZVdIYjBHLTRESkp6WmljZ1Y1RkM0VXh3R2dFUEJnM1BiMzNuTDJiS0ZQSElmbGRJa0RtNnlvTm1NdV9LMQ?oc=5",
+      "source": "Sportbladet",
+      "title": "Lämnar Elfsborg – för allsvensk konkurrent",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ1NTTDE5T1JDNEJzdXBkUUNIQjNhUS1DaTVQYXNlc1lPWEtKeGY1aUVIVUR4eHlsM3cyaDlzSmwzRVQtby1KbUljNGh1cE11V1RjZjZfWklKak9nNGxUaXUxQld4WXVSZVdIYjBHLTRESkp6WmljZ1Y1RkM0VXh3R2dFUEJnM1BiMzNuTDJiS0ZQSElmbGRJa0RtNnlvTm1NdV9LMQ?oc=5",
+      "status": "DONE",
+      "teams": [
+        "IF Elfsborg"
+      ],
+      "published": "2026-12-23 13:24",
+      "timestamp": 1798032295.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOT3RxclJESWdicEFMd1hhY0t1M19zM2NDVWZWVGw2NXZoZ2ZwWGpBbllNc05LRUFjVGxyUExBMTJNQjF0LWN5eWxudGl1a0NiTnFmWVVQWGFJOHp5Y0ZsaDhjc1pFUFlUY2VNUVFsYkJxUkZjNnpNUlRKVXVZeHJqS25IQVFIN0JqWnlVNmYwOXJYZmNPeGgybVI3WjBIR2w0Y2c4MnF2dHQ2cnVmWWRGUW5ETDFuQV91M25jMGdDd21FeXBkTE9DSWlfTm1pU0E?oc=5",
+      "source": "Expressen",
+      "title": "Halvtidsanalys Växjö ✓ Succéspelare klar ✓ Lämnar för rivalen ✓ Blivit lagets dyraste",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOT3RxclJESWdicEFMd1hhY0t1M19zM2NDVWZWVGw2NXZoZ2ZwWGpBbllNc05LRUFjVGxyUExBMTJNQjF0LWN5eWxudGl1a0NiTnFmWVVQWGFJOHp5Y0ZsaDhjc1pFUFlUY2VNUVFsYkJxUkZjNnpNUlRKVXVZeHJqS25IQVFIN0JqWnlVNmYwOXJYZmNPeGgybVI3WjBIR2w0Y2c4MnF2dHQ2cnVmWWRGUW5ETDFuQV91M25jMGdDd21FeXBkTE9DSWlfTm1pU0E?oc=5",
+      "status": "DONE",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-23 13:05",
+      "timestamp": 1798031132.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOanFBWkY1NnN2d3hmMXB6VEZ4YnJyV3FGSU5fem9GaU0zQ3hQakk4NUtXT2M4LTEwYlhNMFpqMG9tT2h1emRFRmtBMEpoZkdxYmgyU1BQZ0ctRlNqQzNSMUs0dEg2T0dwaWpXRmFUZlJZbUxCOFpnaEdEd09LSG9YWkRLV1U0Y0tsbzhVSngwLWZfSnBlTGpiaGxMQlROYWNUS0d5ajY3RC1vZVhTTTk3UWJhV0ZmU2pU?oc=5",
+      "source": "Sportbladet",
+      "title": "AVSLÖJAR: IFK Norrköping värvar från norsk klubb",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOanFBWkY1NnN2d3hmMXB6VEZ4YnJyV3FGSU5fem9GaU0zQ3hQakk4NUtXT2M4LTEwYlhNMFpqMG9tT2h1emRFRmtBMEpoZkdxYmgyU1BQZ0ctRlNqQzNSMUs0dEg2T0dwaWpXRmFUZlJZbUxCOFpnaEdEd09LSG9YWkRLV1U0Y0tsbzhVSngwLWZfSnBlTGpiaGxMQlROYWNUS0d5ajY3RC1vZVhTTTk3UWJhV0ZmU2pU?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "IFK Norrköping"
+      ],
+      "published": "2026-12-23 10:55",
+      "timestamp": 1798023337.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QNjhaaldpOEtKdllUT3FEdDZGcVY4MHpweDdVY2g0VXF6X2l3aFBoUlZ2VUdVWjR4SmpUYVdISTVSUHJYN01SNWRJN1ZzdTZ0V1ZLbUVuajdIbDZqOWJwTE0xMm9OcE56UHJETGxhdkFGQWQteE9XczA4dEhqZVU?oc=5",
+      "source": "Expressen",
+      "title": "Camilla Kvartoft lämnar SVT-satsningen: ”Tack”",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QNjhaaldpOEtKdllUT3FEdDZGcVY4MHpweDdVY2g0VXF6X2l3aFBoUlZ2VUdVWjR4SmpUYVdISTVSUHJYN01SNWRJN1ZzdTZ0V1ZLbUVuajdIbDZqOWJwTE0xMm9OcE56UHJETGxhdkFGQWQteE9XczA4dEhqZVU?oc=5",
+      "status": "DONE",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-23 09:12",
+      "timestamp": 1798017166.0
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbmNiWTctZDVSWmw3OEcxZVJSTTJUZE00ek1VLUZyYkpScDU3bWdaU3JTaEh3RG82X0xiTklmdjJqaTFpcmc1U0Rob3BKZ2trZ1U1WTAzc1lBekF2ZFBIaWhoRXdSZWk4RFFXN0Q5ZVl1UUxTckxJTk5NZVk0MzRqNVBmZ1M?oc=5",
       "source": "Expressen",
@@ -1158,54 +1206,6 @@
       ],
       "published": "2026-12-07 09:51",
       "timestamp": 1796637097.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcll2R1RZbXRMYUl4VllVVU9DcUp4RGRQSjd6RTFZbDNQVzg1b1hfZ3gwSXNEbW0wVWI0T3F6Q2dETTlxMVNkaFlPZ0twbmRTa1VuSVdGeGxLWFV2QnhpN19qWWRIcEg2LWRHeVJWdFJwT1kzSV9hRmpUUGM4Wjd3elFiQXIyNkVTMVRrUlFCdHJoU2h5WGhtSA?oc=5",
-      "source": "Sportbladet",
-      "title": "Tillbaka i Sverige – klar för Hammarby",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcll2R1RZbXRMYUl4VllVVU9DcUp4RGRQSjd6RTFZbDNQVzg1b1hfZ3gwSXNEbW0wVWI0T3F6Q2dETTlxMVNkaFlPZ0twbmRTa1VuSVdGeGxLWFV2QnhpN19qWWRIcEg2LWRHeVJWdFJwT1kzSV9hRmpUUGM4Wjd3elFiQXIyNkVTMVRrUlFCdHJoU2h5WGhtSA?oc=5",
-      "status": "DONE",
-      "teams": [
-        "Hammarby"
-      ],
-      "published": "2026-12-07 08:06",
-      "timestamp": 1796630771.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSHBFSWhydkNpWmRjS3lnMFVvMk1vVDU0WWRGbVI4VHRad3ZJQWhmMS05eE44Ql9vZGh1X3AwaC11eW5KcWlaQWxuVkdjTmZXZTAzYnZabkJXTUhxczI3cUFpekdKTHdmeXJfaG05c0VlTWtjTU9semRQSTRyeTlKYUNUNDh0YWNSTHJraFZtQmk3dXRNVHRwWWROTGE5V290b3FST2JqcWtBNkk?oc=5",
-      "source": "Expressen",
-      "title": "”Ge honom ett livstidskontrakt” • Analysen efter Öis kvalrysare",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSHBFSWhydkNpWmRjS3lnMFVvMk1vVDU0WWRGbVI4VHRad3ZJQWhmMS05eE44Ql9vZGh1X3AwaC11eW5KcWlaQWxuVkdjTmZXZTAzYnZabkJXTUhxczI3cUFpekdKTHdmeXJfaG05c0VlTWtjTU9semRQSTRyeTlKYUNUNDh0YWNSTHJraFZtQmk3dXRNVHRwWWROTGE5V290b3FST2JqcWtBNkk?oc=5",
-      "status": "RUMOR",
-      "teams": [
-        "Allsvenskan"
-      ],
-      "published": "2026-12-07 07:21",
-      "timestamp": 1796628095.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1FR09wOXVrejdqbUdWejFnRHE5VjNIbFlQQVFOTlkwNC0xWGJhYlFaanE3UGdlZzFWOXJEQXphaVJ5NTRoMjYyeVpCU2FDUHhPM0hTUDI2MWN4QkNDUUU4MDVQWE1pMzBPQTByQ0Z1d1U1S3c?oc=5",
-      "source": "Sportbladet",
-      "title": "Sverige på pallen – efter ”perfekt sträcka”",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1FR09wOXVrejdqbUdWejFnRHE5VjNIbFlQQVFOTlkwNC0xWGJhYlFaanE3UGdlZzFWOXJEQXphaVJ5NTRoMjYyeVpCU2FDUHhPM0hTUDI2MWN4QkNDUUU4MDVQWE1pMzBPQTByQ0Z1d1U1S3c?oc=5",
-      "status": "RUMOR",
-      "teams": [
-        "Allsvenskan"
-      ],
-      "published": "2026-12-06 14:32",
-      "timestamp": 1796567550.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTWRsYXl1d3lwbGZRNndmSnFNd1dMQVhrOEFveXhyd1RvZDJRWVVUV3Zjd19pWVF0SWZyS2EzZE82Mks1OWxYR0ZkMWlSb0NkRzgtOFpHd3ZsLVBIOUMxWHdLdlhXbDdyVGExbUFPQ1AzbUdsVGhsZUQxQTBheDFtZXVpdEhHQ21HVkJCWnZrczNXYzVzMUd4c1E4MkhQQQ?oc=5",
-      "source": "Sportbladet",
-      "title": "(+) MARCUS LEIFBY: Ingen har toppat Johnny Holms bragd",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTWRsYXl1d3lwbGZRNndmSnFNd1dMQVhrOEFveXhyd1RvZDJRWVVUV3Zjd19pWVF0SWZyS2EzZE82Mks1OWxYR0ZkMWlSb0NkRzgtOFpHd3ZsLVBIOUMxWHdLdlhXbDdyVGExbUFPQ1AzbUdsVGhsZUQxQTBheDFtZXVpdEhHQ21HVkJCWnZrczNXYzVzMUd4c1E4MkhQQQ?oc=5",
-      "status": "RUMOR",
-      "teams": [
-        "Allsvenskan"
-      ],
-      "published": "2026-12-06 06:28",
-      "timestamp": 1796538495.0
     }
   ]
 }
