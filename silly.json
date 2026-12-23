@@ -1,7 +1,19 @@
 {
-  "last_updated": "2026-12-23 15:38",
+  "last_updated": "2026-12-23 21:09",
   "count": 100,
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52QU9xdERyWGNjTVZLTElHdUhHYXZ3WjBySHFKc0VWUlcxZ3Y1RDJzQlNySGk0by1vQzBDMWh1MTM4SVVmZzY3VzAtNFJsWWdFcTluUGV1cDFhQXJCdHNZS3FVUmZJS2pLUE5WdW1nVFJ1VTNIZEwwSHhSblpubXM?oc=5",
+      "source": "Expressen",
+      "title": "Lotta Engberg avslöjar: Jag heter inte Lotta",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52QU9xdERyWGNjTVZLTElHdUhHYXZ3WjBySHFKc0VWUlcxZ3Y1RDJzQlNySGk0by1vQzBDMWh1MTM4SVVmZzY3VzAtNFJsWWdFcTluUGV1cDFhQXJCdHNZS3FVUmZJS2pLUE5WdW1nVFJ1VTNIZEwwSHhSblpubXM?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-23 18:11",
+      "timestamp": 1798049471.0
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ1NTTDE5T1JDNEJzdXBkUUNIQjNhUS1DaTVQYXNlc1lPWEtKeGY1aUVIVUR4eHlsM3cyaDlzSmwzRVQtby1KbUljNGh1cE11V1RjZjZfWklKak9nNGxUaXUxQld4WXVSZVdIYjBHLTRESkp6WmljZ1Y1RkM0VXh3R2dFUEJnM1BiMzNuTDJiS0ZQSElmbGRJa0RtNnlvTm1NdV9LMQ?oc=5",
       "source": "Sportbladet",
@@ -1193,19 +1205,6 @@
       ],
       "published": "2026-12-07 10:03",
       "timestamp": 1796637783.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMXItMmZLRkdVZ2JiSUVhcWVmcnRZVWJvMk5jRkNUSFBTRi1mNG9obVAwdl81VnM1dS1IUFFGd3g5dW14U1h3MnBVck13TjN0VEIxRUg2eTYtVnFnNkpMb0Vobi0tRFVJVDlHcjFDLXBzTXk5cVg1WGRyYlNUNjA5Ujd4cl92a0xjQndzVGY1T2h3bU51VUxGeG80VkhXYTZaR0E?oc=5",
-      "source": "Sportbladet",
-      "title": "Klar för Dif – lämnar Sirius",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMXItMmZLRkdVZ2JiSUVhcWVmcnRZVWJvMk5jRkNUSFBTRi1mNG9obVAwdl81VnM1dS1IUFFGd3g5dW14U1h3MnBVck13TjN0VEIxRUg2eTYtVnFnNkpMb0Vobi0tRFVJVDlHcjFDLXBzTXk5cVg1WGRyYlNUNjA5Ujd4cl92a0xjQndzVGY1T2h3bU51VUxGeG80VkhXYTZaR0E?oc=5",
-      "status": "DONE",
-      "teams": [
-        "Djurgården",
-        "IK Sirius"
-      ],
-      "published": "2026-12-07 09:51",
-      "timestamp": 1796637097.0
     }
   ]
 }
