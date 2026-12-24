@@ -1,7 +1,19 @@
 {
-  "last_updated": "2026-12-24 16:14",
+  "last_updated": "2026-12-24 21:24",
   "count": 100,
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUlVEYnBiRnZ1anVMUUZMeDNmMEdWYkxiWWNhWVF1NVJzQ01ITWwtQXdNaHE0QXlkNzlzUlVCVlZNNkpaYnZGTWN3N0J5WEE2a0gxRnNKOHdiSkh5VUNfOXptMVpXTXVQeGN2MDFjdEZ3WjlzdTdiSHRISmxqVXZUbnp1cHFiV1hiNFBUbw?oc=5",
+      "source": "Expressen",
+      "title": "Avslöjar chattarna: \"Skitsexiga bilder\"",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUlVEYnBiRnZ1anVMUUZMeDNmMEdWYkxiWWNhWVF1NVJzQ01ITWwtQXdNaHE0QXlkNzlzUlVCVlZNNkpaYnZGTWN3N0J5WEE2a0gxRnNKOHdiSkh5VUNfOXptMVpXTXVQeGN2MDFjdEZ3WjlzdTdiSHRISmxqVXZUbnp1cHFiV1hiNFBUbw?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-24 20:26",
+      "timestamp": 1798143996.0
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52QU9xdERyWGNjTVZLTElHdUhHYXZ3WjBySHFKc0VWUlcxZ3Y1RDJzQlNySGk0by1vQzBDMWh1MTM4SVVmZzY3VzAtNFJsWWdFcTluUGV1cDFhQXJCdHNZS3FVUmZJS2pLUE5WdW1nVFJ1VTNIZEwwSHhSblpubXM?oc=5",
       "source": "Expressen",
@@ -1192,19 +1204,6 @@
       ],
       "published": "2026-12-07 10:48",
       "timestamp": 1796640499.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZVpwQWVEc1NjM0RxUlF3QVFURXlscEdZUnNnajNiWi0xbTctSW9aa2hjejd3bEx3TVBVUXFWZDIwcmFja3lJem9BYmtvbHc3d080RlFGWWgxUDRXX25OMDVSc1piOTM0dTdTOGJQTVRyTVItWlNVaFUyLS03eVVLanJYT19pZkgtaHg3cElzcmJtUFVkekUzS3BqU0FYdw?oc=5",
-      "source": "Expressen",
-      "title": "Lämnar Sirius – ansluter till Dif",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZVpwQWVEc1NjM0RxUlF3QVFURXlscEdZUnNnajNiWi0xbTctSW9aa2hjejd3bEx3TVBVUXFWZDIwcmFja3lJem9BYmtvbHc3d080RlFGWWgxUDRXX25OMDVSc1piOTM0dTdTOGJQTVRyTVItWlNVaFUyLS03eVVLanJYT19pZkgtaHg3cElzcmJtUFVkekUzS3BqU0FYdw?oc=5",
-      "status": "DONE",
-      "teams": [
-        "Djurgården",
-        "IK Sirius"
-      ],
-      "published": "2026-12-07 10:03",
-      "timestamp": 1796637783.0
     }
   ]
 }
