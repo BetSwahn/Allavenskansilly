@@ -1,7 +1,31 @@
 {
-  "last_updated": "2026-12-25 08:46",
+  "last_updated": "2026-12-25 16:22",
   "count": 100,
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPd2dlOWRGTWxkUXBCczZMQ2U5QThzSWN6WElPMnZ6X2haN2hWRzFmTlZPZmpCZHNGdzFQM2gxNF9SUkhESFpWTFJsYlNwaUpKaVV5b3JsbFpCbEItUVRpeDROZXphN1VIVERWOWt2aU5Xc1JDMld1blBVc0ZzU3F5a3VrMG03c19PcW1mdlFpaHh6czg4dW5kZmdlVUxYVkpkWll0Mg?oc=5",
+      "source": "Sportbladet",
+      "title": "JUST NU: Lämnar HIF",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPd2dlOWRGTWxkUXBCczZMQ2U5QThzSWN6WElPMnZ6X2haN2hWRzFmTlZPZmpCZHNGdzFQM2gxNF9SUkhESFpWTFJsYlNwaUpKaVV5b3JsbFpCbEItUVRpeDROZXphN1VIVERWOWt2aU5Xc1JDMld1blBVc0ZzU3F5a3VrMG03c19PcW1mdlFpaHh6czg4dW5kZmdlVUxYVkpkWll0Mg?oc=5",
+      "status": "DONE",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-25 10:08",
+      "timestamp": 1798193318.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWmp1dlR5UVp6ZXlfWmJRUUl4aHI5aEgyNXlJbFllVnRSX1JLWmdaOVl4NENOMjVrOUV4dE9oZVA1eWxhVE44OVlYX3RjLV9od0s1RWFLMlhvdEJqOVgzTXk5Y3pMNkNuZVZ1aUcwQ2oxWFB1MlJMU0hvTDVsbkFQYzgzLWVzVXptYnVEb29lQWtuT1FsR0FNU3pnNEM?oc=5",
+      "source": "Sportbladet",
+      "title": "Rolfö avslöjar svåra vägen till graviditeten",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWmp1dlR5UVp6ZXlfWmJRUUl4aHI5aEgyNXlJbFllVnRSX1JLWmdaOVl4NENOMjVrOUV4dE9oZVA1eWxhVE44OVlYX3RjLV9od0s1RWFLMlhvdEJqOVgzTXk5Y3pMNkNuZVZ1aUcwQ2oxWFB1MlJMU0hvTDVsbkFQYzgzLWVzVXptYnVEb29lQWtuT1FsR0FNU3pnNEM?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-25 07:30",
+      "timestamp": 1798183846.0
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUlVEYnBiRnZ1anVMUUZMeDNmMEdWYkxiWWNhWVF1NVJzQ01ITWwtQXdNaHE0QXlkNzlzUlVCVlZNNkpaYnZGTWN3N0J5WEE2a0gxRnNKOHdiSkh5VUNfOXptMVpXTXVQeGN2MDFjdEZ3WjlzdTdiSHRISmxqVXZUbnp1cHFiV1hiNFBUbw?oc=5",
       "source": "Expressen",
@@ -1180,30 +1204,6 @@
       ],
       "published": "2026-12-07 18:46",
       "timestamp": 1796669166.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVnktUHM5elBpbVl1ZGF5TjEzWm9nSkhzUDBTb3A4c3NkdkRQSENiUWs3elJqa2Zja1dJeG8wdklXVDJ4TXRXZVQ2Wll4SGdHMVFLTkt0Mm5HVWRiUjd0akMtVTBpcEVwVHRhOHNHTWVuY1JPS211cERvYmU2Qy1weGJ0NnZfby10eUtuNzJyX1c3S0MtVTk1WGRkQTFlbXF4cVYw?oc=5",
-      "source": "Expressen",
-      "title": "Klart: Lämnar Bajen för svenska mästarna",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVnktUHM5elBpbVl1ZGF5TjEzWm9nSkhzUDBTb3A4c3NkdkRQSENiUWs3elJqa2Zja1dJeG8wdklXVDJ4TXRXZVQ2Wll4SGdHMVFLTkt0Mm5HVWRiUjd0akMtVTBpcEVwVHRhOHNHTWVuY1JPS211cERvYmU2Qy1weGJ0NnZfby10eUtuNzJyX1c3S0MtVTk1WGRkQTFlbXF4cVYw?oc=5",
-      "status": "DONE",
-      "teams": [
-        "Hammarby"
-      ],
-      "published": "2026-12-07 18:12",
-      "timestamp": 1796667170.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRVZBNEhxR1Zkcm1ndDVDa0lHLVZacTFILUJuUWd3MFJDZXRJZVlCQ0U3Zkc1eEJ5Q3dtOU1GSVBEZ0tpeWp3OWlJeWxSbENFaHc3Vi1oMEs2dmZzMXhxQ1B4TXlfRWphYjZCMjJJSUstV1NHZkp1MzJKb0VzQnA0QVE3Q2ZTTEdQMjFKSzZDeHRsaU4tekpsRURUUG9halNIbFloRQ?oc=5",
-      "source": "Sportbladet",
-      "title": "AVSLÖJAR: Filip Ottosson överens med Lillestrøm",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRVZBNEhxR1Zkcm1ndDVDa0lHLVZacTFILUJuUWd3MFJDZXRJZVlCQ0U3Zkc1eEJ5Q3dtOU1GSVBEZ0tpeWp3OWlJeWxSbENFaHc3Vi1oMEs2dmZzMXhxQ1B4TXlfRWphYjZCMjJJSUstV1NHZkp1MzJKb0VzQnA0QVE3Q2ZTTEdQMjFKSzZDeHRsaU4tekpsRURUUG9halNIbFloRQ?oc=5",
-      "status": "BID",
-      "teams": [
-        "Allsvenskan"
-      ],
-      "published": "2026-12-07 15:10",
-      "timestamp": 1796656218.0
     }
   ]
 }
