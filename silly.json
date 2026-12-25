@@ -1,7 +1,19 @@
 {
-  "last_updated": "2026-12-24 21:24",
+  "last_updated": "2026-12-25 01:38",
   "count": 100,
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUlVEYnBiRnZ1anVMUUZMeDNmMEdWYkxiWWNhWVF1NVJzQ01ITWwtQXdNaHE0QXlkNzlzUlVCVlZNNkpaYnZGTWN3N0J5WEE2a0gxRnNKOHdiSkh5VUNfOXptMVpXTXVQeGN2MDFjdEZ3WjlzdTdiSHRISmxqVXZUbnp1cHFiV1hiNFBUbw?oc=5",
+      "source": "Expressen",
+      "title": "Avslöjar chattarna: ”Skitsexiga bilder”",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUlVEYnBiRnZ1anVMUUZMeDNmMEdWYkxiWWNhWVF1NVJzQ01ITWwtQXdNaHE0QXlkNzlzUlVCVlZNNkpaYnZGTWN3N0J5WEE2a0gxRnNKOHdiSkh5VUNfOXptMVpXTXVQeGN2MDFjdEZ3WjlzdTdiSHRISmxqVXZUbnp1cHFiV1hiNFBUbw?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-24 23:56",
+      "timestamp": 1798156560.0
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUlVEYnBiRnZ1anVMUUZMeDNmMEdWYkxiWWNhWVF1NVJzQ01ITWwtQXdNaHE0QXlkNzlzUlVCVlZNNkpaYnZGTWN3N0J5WEE2a0gxRnNKOHdiSkh5VUNfOXptMVpXTXVQeGN2MDFjdEZ3WjlzdTdiSHRISmxqVXZUbnp1cHFiV1hiNFBUbw?oc=5",
       "source": "Expressen",
@@ -13,6 +25,18 @@
       ],
       "published": "2026-12-24 20:26",
       "timestamp": 1798143996.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8wTkhEUFJqSFhjam5RN250aHpiaDYxRjdfRUFpTFdnWngyVjdRZF80OTU5blVSSTQtNnNjZnc4S29OWHNjSEw2WXZXUlJlWmhMbFVRVXA3eVRfVlJOM0NYeHRPTDdaQ0I0OWgxSTgwV2l6UnowVGZKbUdvNWI4Zw?oc=5",
+      "source": "Expressen",
+      "title": "Clint Eastwood död – dödsorsaken fastställd",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8wTkhEUFJqSFhjam5RN250aHpiaDYxRjdfRUFpTFdnWngyVjdRZF80OTU5blVSSTQtNnNjZnc4S29OWHNjSEw2WXZXUlJlWmhMbFVRVXA3eVRfVlJOM0NYeHRPTDdaQ0I0OWgxSTgwV2l6UnowVGZKbUdvNWI4Zw?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-24 14:18",
+      "timestamp": 1798121917.0
     },
     {
       "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52QU9xdERyWGNjTVZLTElHdUhHYXZ3WjBySHFKc0VWUlcxZ3Y1RDJzQlNySGk0by1vQzBDMWh1MTM4SVVmZzY3VzAtNFJsWWdFcTluUGV1cDFhQXJCdHNZS3FVUmZJS2pLUE5WdW1nVFJ1VTNIZEwwSHhSblpubXM?oc=5",
@@ -1180,30 +1204,6 @@
       ],
       "published": "2026-12-07 15:10",
       "timestamp": 1796656218.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQX2lXSHRwWjZ6aWFKdGl0Zmxmd3c0NW5FaU9haUh4SXp5OFZaWk80OFR3ZzJJNFRBaENuVXI2TEgxUk11a3ZVbFJsM2FMQ0huVGtPenNFaEV2aGJSMkdHeFVRYlVNZ3NiVUl2QURnUlBRSDdvclBaSENUTFNRWkhPYUZfZG9kdG04UDRKbmt6dkdFY3RCU0VUak9Kd0dBWERTMnYyS2s0cExTcTdNdlNpbQ?oc=5",
-      "source": "Sportbladet",
-      "title": "AVSLÖJAR: Daniel Erlandsson förhandlar med BP",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQX2lXSHRwWjZ6aWFKdGl0Zmxmd3c0NW5FaU9haUh4SXp5OFZaWk80OFR3ZzJJNFRBaENuVXI2TEgxUk11a3ZVbFJsM2FMQ0huVGtPenNFaEV2aGJSMkdHeFVRYlVNZ3NiVUl2QURnUlBRSDdvclBaSENUTFNRWkhPYUZfZG9kdG04UDRKbmt6dkdFY3RCU0VUak9Kd0dBWERTMnYyS2s0cExTcTdNdlNpbQ?oc=5",
-      "status": "BID",
-      "teams": [
-        "IF Brommapojkarna"
-      ],
-      "published": "2026-12-07 15:01",
-      "timestamp": 1796655697.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTDFxOTFHQ1dGa2ROY0lEMkp2cTNCV2djV1BPcl9uV3Z0LVM0SDdfcldweHlSTkxSRVF6ck9YZG5OWUFSRHJPcW45TmtJMVNzeTlZUk1TX2kyV3Q2ZzcxYzh2bll6bF9ydzZ3ZGpJZXBaNEFGbzctNXFxU1VodU5OX2hnVzZCSTJzU0N0VkZ4NTJtZEFfcnp5TWdaZDdjU2d4V3JEamNiOU9GcHZW?oc=5",
-      "source": "Expressen",
-      "title": "Avslöjar: Klar för Hammarby – presenteras inom kort",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTDFxOTFHQ1dGa2ROY0lEMkp2cTNCV2djV1BPcl9uV3Z0LVM0SDdfcldweHlSTkxSRVF6ck9YZG5OWUFSRHJPcW45TmtJMVNzeTlZUk1TX2kyV3Q2ZzcxYzh2bll6bF9ydzZ3ZGpJZXBaNEFGbzctNXFxU1VodU5OX2hnVzZCSTJzU0N0VkZ4NTJtZEFfcnp5TWdaZDdjU2d4V3JEamNiOU9GcHZW?oc=5",
-      "status": "DONE",
-      "teams": [
-        "Hammarby"
-      ],
-      "published": "2026-12-07 10:48",
-      "timestamp": 1796640499.0
     }
   ]
 }
