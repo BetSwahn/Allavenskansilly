@@ -1,7 +1,79 @@
 {
-  "last_updated": "2026-12-26 08:23",
+  "last_updated": "2026-12-26 15:09",
   "count": 100,
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdTl3UHJ1Rjk1VmM0WW5rRnFMeTBpMGFteVJRMWFEYUNVaU54ajlsaHhiR18yVFhIWEFIaVhaalBqNEw5TXdoelByWTBUcWlXb1VJc1RDbVZWd0podHY4b0FWMzBPemltVDE4LUF5eFRrMkZWOXdta29QVnAzYWE5TllRNFlFVWhTRlpOMHQzSTJIM1Yt?oc=5",
+      "source": "Sportbladet",
+      "title": "Hammarby värvar tidigare Man United-talang",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdTl3UHJ1Rjk1VmM0WW5rRnFMeTBpMGFteVJRMWFEYUNVaU54ajlsaHhiR18yVFhIWEFIaVhaalBqNEw5TXdoelByWTBUcWlXb1VJc1RDbVZWd0podHY4b0FWMzBPemltVDE4LUF5eFRrMkZWOXdta29QVnAzYWE5TllRNFlFVWhTRlpOMHQzSTJIM1Yt?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Hammarby"
+      ],
+      "published": "2026-12-26 14:28",
+      "timestamp": 1798295300.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMWJtN2EzY3ItNDdvSkc0NjdFRDlQY01tUkt2c2VRRUxVaWxUTDExNk5kTnRvUG1rVnZpdnpvMmFDRTZMd1hHb0hIQWdiV0hudEY3aElWT09ISUFsMHJTdER3VE5fdDd6UGhJRmJhVnBSTjhrcGtCWGNfRDZhamlFcWlJUHlGSUFFVEpKZ0dB?oc=5",
+      "source": "Expressen",
+      "title": "Förre United-talangen är klar för Hammarby",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMWJtN2EzY3ItNDdvSkc0NjdFRDlQY01tUkt2c2VRRUxVaWxUTDExNk5kTnRvUG1rVnZpdnpvMmFDRTZMd1hHb0hIQWdiV0hudEY3aElWT09ISUFsMHJTdER3VE5fdDd6UGhJRmJhVnBSTjhrcGtCWGNfRDZhamlFcWlJUHlGSUFFVEpKZ0dB?oc=5",
+      "status": "DONE",
+      "teams": [
+        "Hammarby"
+      ],
+      "published": "2026-12-26 14:13",
+      "timestamp": 1798294439.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNV2N3anhWN1FqSXUxTTcwS0dsUHV5UU5CV3VadE16cXNiZXpxMlhpRnBWR3dLN2pCUU9laGxmMWtfUVZWMWhYbjJUQkZxZUQweU1aaGpxWk5lcXpaRF9QZzNUYVJjZDBNTm50YTZRYUN0a25TTmJOZjNJSEt2RkEzQ2xvV1g2bUQ4UEtOWC0wZnZWMllZQ0E?oc=5",
+      "source": "Sportbladet",
+      "title": "Hammarby värvar norsk mittfältare",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNV2N3anhWN1FqSXUxTTcwS0dsUHV5UU5CV3VadE16cXNiZXpxMlhpRnBWR3dLN2pCUU9laGxmMWtfUVZWMWhYbjJUQkZxZUQweU1aaGpxWk5lcXpaRF9QZzNUYVJjZDBNTm50YTZRYUN0a25TTmJOZjNJSEt2RkEzQ2xvV1g2bUQ4UEtOWC0wZnZWMllZQ0E?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Hammarby"
+      ],
+      "published": "2026-12-26 14:07",
+      "timestamp": 1798294043.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQV3otVEdxOXhaTVFwUjNWVTVNRzVEWjZsSGgxOWh1MkdMS1J5NENLRk1FU0Y5MXlMbmRieEpZTWR5a3BlV0tqck9mSk9rd1dGZDBoWC12TFY0TGlFeU1BUzBVb2JqSFpTc0JsSllkdzlUNS1DczBDQ0RkQjlFelJWc0Q0U05mWUxzT0lvUG1NSXlWZw?oc=5",
+      "source": "Expressen",
+      "title": "Klart: Marcus Lantz lämnar Göteborg",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQV3otVEdxOXhaTVFwUjNWVTVNRzVEWjZsSGgxOWh1MkdMS1J5NENLRk1FU0Y5MXlMbmRieEpZTWR5a3BlV0tqck9mSk9rd1dGZDBoWC12TFY0TGlFeU1BUzBVb2JqSFpTc0JsSllkdzlUNS1DczBDQ0RkQjlFelJWc0Q0U05mWUxzT0lvUG1NSXlWZw?oc=5",
+      "status": "DONE",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-26 13:58",
+      "timestamp": 1798293489.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBVR3gza3dKTDV5X2R4TkxPXzhDaUNLeG5sVUppSkJMbDJVaVBkVWhtc3lneFVRS2R1NWxPQTBkUzkzdktkaG1KU2U5bDFpZUpmRGZldWJldVEyWEZTZWNjb3ZIaUd5VlpmRm55N2E3cDh1aHpqTjdWWEdzdjg?oc=5",
+      "source": "Expressen",
+      "title": "Lämnar SHL för spel utomlands",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBVR3gza3dKTDV5X2R4TkxPXzhDaUNLeG5sVUppSkJMbDJVaVBkVWhtc3lneFVRS2R1NWxPQTBkUzkzdktkaG1KU2U5bDFpZUpmRGZldWJldVEyWEZTZWNjb3ZIaUd5VlpmRm55N2E3cDh1aHpqTjdWWEdzdjg?oc=5",
+      "status": "DONE",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-26 13:09",
+      "timestamp": 1798290565.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMm1WV21QY1JYa1MtYVl1ZWNXY3ZpUlFFTW5Fc1N4cmlsYS1qckxtSTJ3NDNKdnpVXzdvRkJVa3JXdE9LcU5vOWV6b0R3MEtIeldPMHNKRjdQR1Nhb3NXZWdVZ1ZRc1ZydmF6V2podHBSdTJKQ1RRc0pVV1dRaV9kTmJ6bmt6Rnl0aDFodDVNc2ZhSi1DSnc?oc=5",
+      "source": "Expressen",
+      "title": "Lämnar sitt uppdrag – han är på väg att ta över",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMm1WV21QY1JYa1MtYVl1ZWNXY3ZpUlFFTW5Fc1N4cmlsYS1qckxtSTJ3NDNKdnpVXzdvRkJVa3JXdE9LcU5vOWV6b0R3MEtIeldPMHNKRjdQR1Nhb3NXZWdVZ1ZRc1ZydmF6V2podHBSdTJKQ1RRc0pVV1dRaV9kTmJ6bmt6Rnl0aDFodDVNc2ZhSi1DSnc?oc=5",
+      "status": "DONE",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-26 11:47",
+      "timestamp": 1798285657.0
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPd2dlOWRGTWxkUXBCczZMQ2U5QThzSWN6WElPMnZ6X2haN2hWRzFmTlZPZmpCZHNGdzFQM2gxNF9SUkhESFpWTFJsYlNwaUpKaVV5b3JsbFpCbEItUVRpeDROZXphN1VIVERWOWt2aU5Xc1JDMld1blBVc0ZzU3F5a3VrMG03c19PcW1mdlFpaHh6czg4dW5kZmdlVUxYVkpkWll0Mg?oc=5",
       "source": "Sportbladet",
@@ -1132,78 +1204,6 @@
       ],
       "published": "2026-12-09 14:04",
       "timestamp": 1796825079.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOa3lGdWJmTWRWRVRUbTl1emJDcDNmVFVfbTU4NGlIb0hKdE1yWUVkWVpVcWE3TGtCYlNHeTM0U0tfZE9VUllmY3lsdGc3ZjBfY3F2bloxWDJuOTkxb3NDR29RMEM5WEpPQTNUN3pmRWljeUJ3ZkM5R1NySzJ5T0V5U3pEMEs4aEk0QklJZFlnVnZmZXJ5T2RwN0ZXS19UQnY0SXBjbmFldEY?oc=5",
-      "source": "Expressen",
-      "title": "Billborn tar över Kalmar – här är kontraktet",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOa3lGdWJmTWRWRVRUbTl1emJDcDNmVFVfbTU4NGlIb0hKdE1yWUVkWVpVcWE3TGtCYlNHeTM0U0tfZE9VUllmY3lsdGc3ZjBfY3F2bloxWDJuOTkxb3NDR29RMEM5WEpPQTNUN3pmRWljeUJ3ZkM5R1NySzJ5T0V5U3pEMEs4aEk0QklJZFlnVnZmZXJ5T2RwN0ZXS19UQnY0SXBjbmFldEY?oc=5",
-      "status": "RUMOR",
-      "teams": [
-        "Allsvenskan"
-      ],
-      "published": "2026-12-09 12:31",
-      "timestamp": 1796819495.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWEY1N1FYZW01aXpaS05mVlNkX1pKTmtadk5fYng0TGhDRTF6WEtkeC1XeTNmUDVkVXdGLUd4UVpRU2xSdmVMdmNFMmRhYzB6NHNmNHpmcnQtbXZvTzZjdkNzZVhpMUhJZHpvNFZzU25KS05HakgxUk5aXzB5TjZYLW5wdDN4QU1CM1ZtbQ?oc=5",
-      "source": "Expressen",
-      "title": "Klar för mästarna: ”Är inspirerande”",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWEY1N1FYZW01aXpaS05mVlNkX1pKTmtadk5fYng0TGhDRTF6WEtkeC1XeTNmUDVkVXdGLUd4UVpRU2xSdmVMdmNFMmRhYzB6NHNmNHpmcnQtbXZvTzZjdkNzZVhpMUhJZHpvNFZzU25KS05HakgxUk5aXzB5TjZYLW5wdDN4QU1CM1ZtbQ?oc=5",
-      "status": "DONE",
-      "teams": [
-        "Allsvenskan"
-      ],
-      "published": "2026-12-09 09:22",
-      "timestamp": 1796808147.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZmxWVmtjMDJHbGJ2UlFLdWhNMEZJTWZMUTIxMXQ3T01rejg4NDM1OF8xcktablFUVVktZGJvU3l2OUNSeFBrOXNiTTJKRUdQcG5yZFo2X21DVWplcGNpbjBFbW1YeFpPQkQ2Zkd4S0FZUnJTeDlPVlYtc3RYQVYtVGhOMlVvSE9u?oc=5",
-      "source": "Expressen",
-      "title": "Toni Koskela lämnar Kalmar FF",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZmxWVmtjMDJHbGJ2UlFLdWhNMEZJTWZMUTIxMXQ3T01rejg4NDM1OF8xcktablFUVVktZGJvU3l2OUNSeFBrOXNiTTJKRUdQcG5yZFo2X21DVWplcGNpbjBFbW1YeFpPQkQ2Zkd4S0FZUnJTeDlPVlYtc3RYQVYtVGhOMlVvSE9u?oc=5",
-      "status": "DONE",
-      "teams": [
-        "Kalmar FF"
-      ],
-      "published": "2026-12-09 08:57",
-      "timestamp": 1796806673.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZm9ZZzk1YURwM0xZbWg2Yl80TnlnazF1SDg3SEF6SUNUbEx0cmQ0QVppdUlMRldQLWE0aVlETkhMb3BfMTcyRVlwbnA3Q29WLTRKakJMUmJqY0QzNTdtNk9XWVNDYjZJa2ltdnlHaHg1cUk5ekpDazFnVFVWSXFiOExKN2pxYWk3UjQ5YTVsU01RM05SUUdRTXk5djZOLXlXTzdQbQ?oc=5",
-      "source": "Sportbladet",
-      "title": "Guldtränaren lämnar Mjällby – ”med sorg i hjärtat”",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZm9ZZzk1YURwM0xZbWg2Yl80TnlnazF1SDg3SEF6SUNUbEx0cmQ0QVppdUlMRldQLWE0aVlETkhMb3BfMTcyRVlwbnA3Q29WLTRKakJMUmJqY0QzNTdtNk9XWVNDYjZJa2ltdnlHaHg1cUk5ekpDazFnVFVWSXFiOExKN2pxYWk3UjQ5YTVsU01RM05SUUdRTXk5djZOLXlXTzdQbQ?oc=5",
-      "status": "DONE",
-      "teams": [
-        "Mjällby AIF"
-      ],
-      "published": "2026-12-08 20:55",
-      "timestamp": 1796763308.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcFVPaF83UmFlZnIwekNNZ084X3FnLTdqbVYtOHhoUVlEOU13d3dhSi00eUI4cnU3SnIwc2hXWjhCbGZBbURWSkJyWTRjYWFTZVg0aHBzVFFzcTg2RUk2d29JYlVnWUZGOWgtRHpYWlZNX3c2Y0pzNWlwM1QzTGZyaXgzcWZWSHlEc3hoa1RLVzlfQXh6bDUw?oc=5",
-      "source": "Sportbladet",
-      "title": "Björklund skriver på nytt kontrakt med IFK Göteborg",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcFVPaF83UmFlZnIwekNNZ084X3FnLTdqbVYtOHhoUVlEOU13d3dhSi00eUI4cnU3SnIwc2hXWjhCbGZBbURWSkJyWTRjYWFTZVg0aHBzVFFzcTg2RUk2d29JYlVnWUZGOWgtRHpYWlZNX3c2Y0pzNWlwM1QzTGZyaXgzcWZWSHlEc3hoa1RLVzlfQXh6bDUw?oc=5",
-      "status": "DONE",
-      "teams": [
-        "IFK Göteborg"
-      ],
-      "published": "2026-12-08 15:28",
-      "timestamp": 1796743719.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPXzk3QzB3VTc3RUZyb2RURnJUaEJUbGFnMGFMZGJGV0d2SWVnM3Jka2c2aHFuTmdEVTNuMUpZbGdzTVktQTZjR2lpbGJRZXJud2pyR0R6OXZsd05XVEpFWGVCamVOZ2lsSTduVmtzSVhSUGhuQUtHa2xKSTBFdS1TeVA4bVY3a3ZLdC00N3RkZkFUZmFGelk3M3ZyQ1I?oc=5",
-      "source": "Expressen",
-      "title": "AVSLÖJAR: Han är ÖSK:s huvudspår",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPXzk3QzB3VTc3RUZyb2RURnJUaEJUbGFnMGFMZGJGV0d2SWVnM3Jka2c2aHFuTmdEVTNuMUpZbGdzTVktQTZjR2lpbGJRZXJud2pyR0R6OXZsd05XVEpFWGVCamVOZ2lsSTduVmtzSVhSUGhuQUtHa2xKSTBFdS1TeVA4bVY3a3ZLdC00N3RkZkFUZmFGelk3M3ZyQ1I?oc=5",
-      "status": "RUMOR",
-      "teams": [
-        "Allsvenskan"
-      ],
-      "published": "2026-12-07 18:46",
-      "timestamp": 1796669166.0
     }
   ]
 }
