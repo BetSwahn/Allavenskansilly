@@ -1,7 +1,19 @@
 {
-  "last_updated": "2026-12-26 15:09",
+  "last_updated": "2026-12-26 19:36",
   "count": 100,
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVXB6cDVsWTZyQjV6MEE4dDV1SkRIWEtHQmk3ekR1RHdLNi1sQkw4X05HLW5rRVlrT1VBRlZOeE5GWEM0RmJPRmw4bHNiYm9BbWhNN3FCOFU5SURQOU1TY0RZWXhpQ1pzMTc2M0xncFNGRldqdnpkazM5d2RKWFF1X2UtRWhBLWs5aVBFN1ZON0k?oc=5",
+      "source": "Expressen",
+      "title": "Avslöjar: Linköping överens med svensk målvaktsdoldis",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVXB6cDVsWTZyQjV6MEE4dDV1SkRIWEtHQmk3ekR1RHdLNi1sQkw4X05HLW5rRVlrT1VBRlZOeE5GWEM0RmJPRmw4bHNiYm9BbWhNN3FCOFU5SURQOU1TY0RZWXhpQ1pzMTc2M0xncFNGRldqdnpkazM5d2RKWFF1X2UtRWhBLWs5aVBFN1ZON0k?oc=5",
+      "status": "BID",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-26 17:46",
+      "timestamp": 1798307183.0
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdTl3UHJ1Rjk1VmM0WW5rRnFMeTBpMGFteVJRMWFEYUNVaU54ajlsaHhiR18yVFhIWEFIaVhaalBqNEw5TXdoelByWTBUcWlXb1VJc1RDbVZWd0podHY4b0FWMzBPemltVDE4LUF5eFRrMkZWOXdta29QVnAzYWE5TllRNFlFVWhTRlpOMHQzSTJIM1Yt?oc=5",
       "source": "Sportbladet",
@@ -1192,18 +1204,6 @@
       ],
       "published": "2026-12-09 15:27",
       "timestamp": 1796830053.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOHJPRFg2ZDA5OWQzMS1mblRYNXZiMS1CZEpmYmRuYTl6ckwwaVVxdW9IS0RBUkVTNE0wSmFvZW1BTURQbnpaQzN5cUFPNzludFBJLXdiTkIxU1h2d2gtZ0VJaHhiSkhzN3hNc3FUVzF4Vy1YUnVMRnQ2eWozVC12WkdfN3lSNE12bUxaQnlyVm1MY25qV3ZLRkg3bFc3Um5fcElWWWJYYUJnQ1U?oc=5",
-      "source": "Expressen",
-      "title": "Avslöjar nu: ”Inte pratat med AIK på 15 år”",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOHJPRFg2ZDA5OWQzMS1mblRYNXZiMS1CZEpmYmRuYTl6ckwwaVVxdW9IS0RBUkVTNE0wSmFvZW1BTURQbnpaQzN5cUFPNzludFBJLXdiTkIxU1h2d2gtZ0VJaHhiSkhzN3hNc3FUVzF4Vy1YUnVMRnQ2eWozVC12WkdfN3lSNE12bUxaQnlyVm1MY25qV3ZLRkg3bFc3Um5fcElWWWJYYUJnQ1U?oc=5",
-      "status": "RUMOR",
-      "teams": [
-        "AIK"
-      ],
-      "published": "2026-12-09 14:04",
-      "timestamp": 1796825079.0
     }
   ]
 }
