@@ -1,7 +1,31 @@
 {
-  "last_updated": "2026-12-27 09:57",
+  "last_updated": "2026-12-27 16:53",
   "count": 100,
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeW91Vm5SWVkwMlc2Y1lTX0t2ejlrS1I2bG1yWmY1dzkyVDZPSE9GdE5FWkd1eUFHbXV2eVdYdlVKR0Z6Q3RJYmh6SVJlT0hIYlhDczBqNWpTN2N0eDFqVkE2TU1iaGNYaWdkeFUtdXhFMXoxVWNtNWtjbmJsWUc1MTFNdFJ5dkFaTGJV?oc=5",
+      "source": "Expressen",
+      "title": "SHL • Avslöjar: Djurgården plockar in norsk back",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeW91Vm5SWVkwMlc2Y1lTX0t2ejlrS1I2bG1yWmY1dzkyVDZPSE9GdE5FWkd1eUFHbXV2eVdYdlVKR0Z6Q3RJYmh6SVJlT0hIYlhDczBqNWpTN2N0eDFqVkE2TU1iaGNYaWdkeFUtdXhFMXoxVWNtNWtjbmJsWUc1MTFNdFJ5dkFaTGJV?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Djurgården"
+      ],
+      "published": "2026-12-27 15:59",
+      "timestamp": 1798387158.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbm9HaDFTNEFUNUUtM3d6T2JNRXRDbG05bGo5T0xtZW95MzVyNzMwUUdVT09vaF8yOFhmbFRvM2tvdl9KcUZ6cjVuRWNxOU1zV3ZSWkhpTDNnSWg2STczd2RhcWNzNWtoTllVcjZKSzQ1QmQwYmMyVF9vRFRJZERoQ0JpOU1UUU9HaWdpOUVsUFB2MjJEV3FmcUZQUmNlaWhfR3AtQWc2RXFLc1F3by1ncg?oc=5",
+      "source": "Sportbladet",
+      "title": "AVSLÖJAR: Är på väg till Hammarby",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbm9HaDFTNEFUNUUtM3d6T2JNRXRDbG05bGo5T0xtZW95MzVyNzMwUUdVT09vaF8yOFhmbFRvM2tvdl9KcUZ6cjVuRWNxOU1zV3ZSWkhpTDNnSWg2STczd2RhcWNzNWtoTllVcjZKSzQ1QmQwYmMyVF9vRFRJZERoQ0JpOU1UUU9HaWdpOUVsUFB2MjJEV3FmcUZQUmNlaWhfR3AtQWc2RXFLc1F3by1ncg?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Hammarby"
+      ],
+      "published": "2026-12-27 14:26",
+      "timestamp": 1798381571.0
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVXB6cDVsWTZyQjV6MEE4dDV1SkRIWEtHQmk3ekR1RHdLNi1sQkw4X05HLW5rRVlrT1VBRlZOeE5GWEM0RmJPRmw4bHNiYm9BbWhNN3FCOFU5SURQOU1TY0RZWXhpQ1pzMTc2M0xncFNGRldqdnpkazM5d2RKWFF1X2UtRWhBLWs5aVBFN1ZON0k?oc=5",
       "source": "Expressen",
@@ -1179,31 +1203,6 @@
       ],
       "published": "2026-12-09 16:53",
       "timestamp": 1796835230.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUWpXOVIzelRqX0l0ejlmWVRxV1pqTVg5c1FlSERYYnZjbkN4a2Y0Ni11cU9mQWV2bHdKNFdMaWpvclBTcjFUUDFYc3AwSkt4NFRjYmVRN2VsRHA5R1VCTkRuVHNraG9sRWJoME9xQ1J6R1ZxVWZ6MXk1YWFnZ2RCQTJ1R3g5UjRyZXc?oc=5",
-      "source": "Expressen",
-      "title": "AVSLÖJAR: AIK i förhandlingar med tidigare Dif-talang",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUWpXOVIzelRqX0l0ejlmWVRxV1pqTVg5c1FlSERYYnZjbkN4a2Y0Ni11cU9mQWV2bHdKNFdMaWpvclBTcjFUUDFYc3AwSkt4NFRjYmVRN2VsRHA5R1VCTkRuVHNraG9sRWJoME9xQ1J6R1ZxVWZ6MXk1YWFnZ2RCQTJ1R3g5UjRyZXc?oc=5",
-      "status": "RUMOR",
-      "teams": [
-        "AIK",
-        "Djurgården"
-      ],
-      "published": "2026-12-09 16:32",
-      "timestamp": 1796833935.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc2FaU25UNjd6RDJXSEJTT29oY1MxQl9TWWRiZjBpVjZ3RnpiMTZLemJ1d2V4Z2JUeC1OUERNblZMS3ZIWHZPR0oxYVBOTFRIQS1YamFVRFNyWG5aamVlNE14bzVTam1UNWhUZGYyV2VwRkJfVEQzclVGd0c1aGlaTnNRdTVyZ3p5eThXXzZWOUpfcHRMcmI4bkE0VDcyUVE1STRGMnhBOExFdjRaOGc?oc=5",
-      "source": "Sportbladet",
-      "title": "Officiellt: Forsberg förlänger och lämnar",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc2FaU25UNjd6RDJXSEJTT29oY1MxQl9TWWRiZjBpVjZ3RnpiMTZLemJ1d2V4Z2JUeC1OUERNblZMS3ZIWHZPR0oxYVBOTFRIQS1YamFVRFNyWG5aamVlNE14bzVTam1UNWhUZGYyV2VwRkJfVEQzclVGd0c1aGlaTnNRdTVyZ3p5eThXXzZWOUpfcHRMcmI4bkE0VDcyUVE1STRGMnhBOExFdjRaOGc?oc=5",
-      "status": "DONE",
-      "teams": [
-        "Allsvenskan"
-      ],
-      "published": "2026-12-09 15:27",
-      "timestamp": 1796830053.0
     }
   ]
 }
