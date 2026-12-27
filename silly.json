@@ -1,7 +1,19 @@
 {
-  "last_updated": "2026-12-27 16:53",
+  "last_updated": "2026-12-27 21:18",
   "count": 100,
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSW9sSFRNVUc0VVZMUHRCRjgzcmdEcWtzWHlyUnROMEJvdEw2TW1YTDgwVGc1TEo1N0p4STgwS29rNU9fUWpWUmlTa1lBdXlndFJHQTRRYllnWS13ZzBEc054aVZsWmVBZXlMTjdydVBDUWVpX29DeWNHQWFBUE40NlNER3RnejItZHBDVTdJeDlmRk9nQ2s1QVBtbUdOdDNOTlZkeTdqc3QxWGI2Mmdkdi15WEcyZmtU?oc=5",
+      "source": "Expressen",
+      "title": "Intersport tvingas betala 1,5 miljoner – för farlig produkt: ”Svåra konsekvenser”",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSW9sSFRNVUc0VVZMUHRCRjgzcmdEcWtzWHlyUnROMEJvdEw2TW1YTDgwVGc1TEo1N0p4STgwS29rNU9fUWpWUmlTa1lBdXlndFJHQTRRYllnWS13ZzBEc054aVZsWmVBZXlMTjdydVBDUWVpX29DeWNHQWFBUE40NlNER3RnejItZHBDVTdJeDlmRk9nQ2s1QVBtbUdOdDNOTlZkeTdqc3QxWGI2Mmdkdi15WEcyZmtU?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-27 18:06",
+      "timestamp": 1798394811.0
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeW91Vm5SWVkwMlc2Y1lTX0t2ejlrS1I2bG1yWmY1dzkyVDZPSE9GdE5FWkd1eUFHbXV2eVdYdlVKR0Z6Q3RJYmh6SVJlT0hIYlhDczBqNWpTN2N0eDFqVkE2TU1iaGNYaWdkeFUtdXhFMXoxVWNtNWtjbmJsWUc1MTFNdFJ5dkFaTGJV?oc=5",
       "source": "Expressen",
@@ -1191,18 +1203,6 @@
       ],
       "published": "2026-12-09 17:10",
       "timestamp": 1796836217.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcDZ2UG10NzVLUGFKSklpZFVHbGJ3TjQ0WmwwQTdyN2JITUR3TlpZSXRCWEJ3Sl94ZWwtUXViWms3NHNLNEVRSjNkdXFHMl9jRHpYY0Y2YmdFODkzUHctd1FnYUZzUTI4UkJoUnpWWnI1ZzFaUU8yTHRmaUsyOFJoM3pfdkZfbmtsMlZtVHoyNU5FdnlEbk1wU1lUc0d5WHM?oc=5",
-      "source": "Expressen",
-      "title": "Allsvenskan • Toni Koskela fick sparken – ryktas till AIK: ”Vill jobba i januari”",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcDZ2UG10NzVLUGFKSklpZFVHbGJ3TjQ0WmwwQTdyN2JITUR3TlpZSXRCWEJ3Sl94ZWwtUXViWms3NHNLNEVRSjNkdXFHMl9jRHpYY0Y2YmdFODkzUHctd1FnYUZzUTI4UkJoUnpWWnI1ZzFaUU8yTHRmaUsyOFJoM3pfdkZfbmtsMlZtVHoyNU5FdnlEbk1wU1lUc0d5WHM?oc=5",
-      "status": "RUMOR",
-      "teams": [
-        "AIK"
-      ],
-      "published": "2026-12-09 16:53",
-      "timestamp": 1796835230.0
     }
   ]
 }
