@@ -1,7 +1,43 @@
 {
-  "last_updated": "2026-12-28 09:32",
+  "last_updated": "2026-12-28 20:41",
   "count": 100,
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRWFOd2NUTHkzQTJjNkl5Zk9YcFhCXzlJZEQxOWt2dEdJUjVTZjZ4SjRNOVE1Z3N4UzV6UzhqdXhmSTNBR3FoX2dIdTRwOXJwdWRsOG16T1NaS1NrV3hmcWp4c0U4dkg2LU5OcW0wTUxZVFA1dVY1OFdOeDlSUUFNblFWc2htY1VaTVFZQ0hIWFlfMFdyd3BjZnczUFg?oc=5",
+      "source": "Expressen",
+      "title": "Succé: Två mål efter kontraktsbeskedet",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRWFOd2NUTHkzQTJjNkl5Zk9YcFhCXzlJZEQxOWt2dEdJUjVTZjZ4SjRNOVE1Z3N4UzV6UzhqdXhmSTNBR3FoX2dIdTRwOXJwdWRsOG16T1NaS1NrV3hmcWp4c0U4dkg2LU5OcW0wTUxZVFA1dVY1OFdOeDlSUUFNblFWc2htY1VaTVFZQ0hIWFlfMFdyd3BjZnczUFg?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-28 19:14",
+      "timestamp": 1798485285.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVjFSTWRTX0h1TWVhWWVlSVo1Sk1kd2dPUktoUi0yNVRvNGJJTHRVcGZZR0FjcS0xdnRiMzVtU202ZGtIN0plaElpcXlsZ3A3Ym5hcmtnbVNBaFhNZnVtanlXT1o0SVNmYmtOLU9heGViSVA5Y2ptcmNILS03VFl3WktMWWYzMEFicmV3TmhoTXcwQTkzQmo3QzJBMUU2YTBUZXUwQ1J2LXRDZmY4cVE?oc=5",
+      "source": "Expressen",
+      "title": "Erbjuder rivalens guldhjälte kontrakt",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVjFSTWRTX0h1TWVhWWVlSVo1Sk1kd2dPUktoUi0yNVRvNGJJTHRVcGZZR0FjcS0xdnRiMzVtU202ZGtIN0plaElpcXlsZ3A3Ym5hcmtnbVNBaFhNZnVtanlXT1o0SVNmYmtOLU9heGViSVA5Y2ptcmNILS03VFl3WktMWWYzMEFicmV3TmhoTXcwQTkzQmo3QzJBMUU2YTBUZXUwQ1J2LXRDZmY4cVE?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-28 11:06",
+      "timestamp": 1798455981.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUno2b2RHRmZDWXdfMnRacjRMekJacUZjQldVMHM5Y3V6enZueVVRVkNsbnBLazFHNnMxRmVOTFdUS3JieVFwNnVkY1FaYnRkcUZCQUZCM055d1VnWk9PX1VCQ0N3UUhDWlU1NzJCS0F4Y0xOSERldU5RdE5HYlpNWERidnBaM2dR?oc=5",
+      "source": "Expressen",
+      "title": "Lämnar AIK: ”Det kommer bli skönt”",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUno2b2RHRmZDWXdfMnRacjRMekJacUZjQldVMHM5Y3V6enZueVVRVkNsbnBLazFHNnMxRmVOTFdUS3JieVFwNnVkY1FaYnRkcUZCQUZCM055d1VnWk9PX1VCQ0N3UUhDWlU1NzJCS0F4Y0xOSERldU5RdE5HYlpNWERidnBaM2dR?oc=5",
+      "status": "DONE",
+      "teams": [
+        "AIK"
+      ],
+      "published": "2026-12-28 10:48",
+      "timestamp": 1798454922.0
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUno2b2RHRmZDWXdfMnRacjRMekJacUZjQldVMHM5Y3V6enZueVVRVkNsbnBLazFHNnMxRmVOTFdUS3JieVFwNnVkY1FaYnRkcUZCQUZCM055d1VnWk9PX1VCQ0N3UUhDWlU1NzJCS0F4Y0xOSERldU5RdE5HYlpNWERidnBaM2dR?oc=5",
       "source": "Expressen",
@@ -1167,42 +1203,6 @@
       ],
       "published": "2026-12-10 12:24",
       "timestamp": 1796905488.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5xY1VfYS0xc3BIVmpvMDlVRVNoSlZnX3dLXzVIMGMtclRqNjdsaWVNMGIyUGlaZ1NUVDdKWU15emM3SjhCUGl4S2wyRzdHWGI0Q1NlczVOUHJJRUxjQmEyczhGWTFMQW92emZTWDM5ZlpSY0RER3hmWnpUNFQ?oc=5",
-      "source": "Expressen",
-      "title": "Bryter kontraktet – lämnar nu HV71",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5xY1VfYS0xc3BIVmpvMDlVRVNoSlZnX3dLXzVIMGMtclRqNjdsaWVNMGIyUGlaZ1NUVDdKWU15emM3SjhCUGl4S2wyRzdHWGI0Q1NlczVOUHJJRUxjQmEyczhGWTFMQW92emZTWDM5ZlpSY0RER3hmWnpUNFQ?oc=5",
-      "status": "DONE",
-      "teams": [
-        "Allsvenskan"
-      ],
-      "published": "2026-12-10 09:41",
-      "timestamp": 1796895691.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQS19kSWl0S1NkV3ZNcXBwYWw1aGJpS0NJNzF0MUgxc0twYjMxendRVE9HQWxtR1RaQUJKNkY3eUhNbUdYUmRGblRDZWdhQ0NlUVk3VUx3WWcta3VLMnJybFB0S0l6N2pEOGFCaUgxQzVPM0pINXlLMUVKZFZMY2w1N3JRcEF2c2VjQ19HVg?oc=5",
-      "source": "Expressen",
-      "title": "Räkna inte bort mitt jackpotdrag",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQS19kSWl0S1NkV3ZNcXBwYWw1aGJpS0NJNzF0MUgxc0twYjMxendRVE9HQWxtR1RaQUJKNkY3eUhNbUdYUmRGblRDZWdhQ0NlUVk3VUx3WWcta3VLMnJybFB0S0l6N2pEOGFCaUgxQzVPM0pINXlLMUVKZFZMY2w1N3JRcEF2c2VjQ19HVg?oc=5",
-      "status": "RUMOR",
-      "teams": [
-        "Allsvenskan"
-      ],
-      "published": "2026-12-10 06:00",
-      "timestamp": 1796882402.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaE5sTkxYTmhzYVlGNklHVWk2OHdMc2l6MFNjc2wyNGo3Y0JhUnNsR2hJUm9BT3VKTEEwekRKY2t1YWZLVW1xTWU4LVo1dVRjdHhCUUlweXlrUkdmTk8xUFBLQ09lcVJZUFpfMDNVYWx5TmFiNlNvcDNmZmR1MEZXcVNvSHlVRlRmTVJPZkRKZXFOSS1uUlZpZlhWQy1ZOEE0UkE?oc=5",
-      "source": "Expressen",
-      "title": "AIK förhandlar om dansk mittfältare",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaE5sTkxYTmhzYVlGNklHVWk2OHdMc2l6MFNjc2wyNGo3Y0JhUnNsR2hJUm9BT3VKTEEwekRKY2t1YWZLVW1xTWU4LVo1dVRjdHhCUUlweXlrUkdmTk8xUFBLQ09lcVJZUFpfMDNVYWx5TmFiNlNvcDNmZmR1MEZXcVNvSHlVRlRmTVJPZkRKZXFOSS1uUlZpZlhWQy1ZOEE0UkE?oc=5",
-      "status": "BID",
-      "teams": [
-        "AIK"
-      ],
-      "published": "2026-12-09 19:42",
-      "timestamp": 1796845370.0
     }
   ]
 }
