@@ -1,7 +1,31 @@
 {
-  "last_updated": "2026-12-29 12:08",
+  "last_updated": "2026-12-29 20:19",
   "count": 100,
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPY29lMVBPaE80YlltTGRhWDBWX2ZQTlhfSkF6aFAxQnBLdXVGaVpZLTVNSVJuRmh1WktvM2dSb3dKMzlhd3NhWlhSUXJTdm9XU1h0emx4V1RGRlhXaG1YMUtoVmVTbE5yMzJSTmlOZ0RpYWN0cVJkblpPTUU1VlhwRTdiNTlVZ2swM1E?oc=5",
+      "source": "Expressen",
+      "title": "Lämnar Hammarby: ”Njutit varje sekund”",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPY29lMVBPaE80YlltTGRhWDBWX2ZQTlhfSkF6aFAxQnBLdXVGaVpZLTVNSVJuRmh1WktvM2dSb3dKMzlhd3NhWlhSUXJTdm9XU1h0emx4V1RGRlhXaG1YMUtoVmVTbE5yMzJSTmlOZ0RpYWN0cVJkblpPTUU1VlhwRTdiNTlVZ2swM1E?oc=5",
+      "status": "DONE",
+      "teams": [
+        "Hammarby"
+      ],
+      "published": "2026-12-29 18:27",
+      "timestamp": 1798568828.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZmY5S2JvSERZWmRyZVdCUjZrd3VVenlwUlUwR0t4Vm5ISXFxZmc3NWZobWRFd2xUeDduRVRBSDF1UG5FV2Y5RzRFLWNSTVJGM0pwdElnbzRoNFR0clVqM1ZyLUFLTEU4eFNNckdEaG9BMG9oRnJpdGgwOTkxdTlZeGtBWnNNNzk2YnZ6ZmczVFo5al9QRXdSNUpPY2J1Zw?oc=5",
+      "source": "Sportbladet",
+      "title": "Officiellt: Paulos Abraham lämnar Bajen",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZmY5S2JvSERZWmRyZVdCUjZrd3VVenlwUlUwR0t4Vm5ISXFxZmc3NWZobWRFd2xUeDduRVRBSDF1UG5FV2Y5RzRFLWNSTVJGM0pwdElnbzRoNFR0clVqM1ZyLUFLTEU4eFNNckdEaG9BMG9oRnJpdGgwOTkxdTlZeGtBWnNNNzk2YnZ6ZmczVFo5al9QRXdSNUpPY2J1Zw?oc=5",
+      "status": "DONE",
+      "teams": [
+        "Hammarby"
+      ],
+      "published": "2026-12-29 17:09",
+      "timestamp": 1798564183.0
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRWFOd2NUTHkzQTJjNkl5Zk9YcFhCXzlJZEQxOWt2dEdJUjVTZjZ4SjRNOVE1Z3N4UzV6UzhqdXhmSTNBR3FoX2dIdTRwOXJwdWRsOG16T1NaS1NrV3hmcWp4c0U4dkg2LU5OcW0wTUxZVFA1dVY1OFdOeDlSUUFNblFWc2htY1VaTVFZQ0hIWFlfMFdyd3BjZnczUFg?oc=5",
       "source": "Expressen",
@@ -1179,30 +1203,6 @@
       ],
       "published": "2026-12-10 13:31",
       "timestamp": 1796909505.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcnNkNnoxTHl0RTBEOWRHOWxEaGR2R2djaHBxZ3Qyb1pKV2ZVUGV0Y2ZZOGgybXd1dllXbWI4Z0p4cERVYS05UTB2dFBEaDU5aElzWEthNUpkanZWSGVjRGNTenJIT2tRTmozeXJPdm1ON1BMZVF5QzdEbE9GQXNyUHNYOFBrOXA3VFRBQw?oc=5",
-      "source": "Expressen",
-      "title": "Avslöjar: Ludvig Markman lånas in till HV71",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcnNkNnoxTHl0RTBEOWRHOWxEaGR2R2djaHBxZ3Qyb1pKV2ZVUGV0Y2ZZOGgybXd1dllXbWI4Z0p4cERVYS05UTB2dFBEaDU5aElzWEthNUpkanZWSGVjRGNTenJIT2tRTmozeXJPdm1ON1BMZVF5QzdEbE9GQXNyUHNYOFBrOXA3VFRBQw?oc=5",
-      "status": "RUMOR",
-      "teams": [
-        "Allsvenskan"
-      ],
-      "published": "2026-12-10 12:39",
-      "timestamp": 1796906343.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMmlLWk1helFvbUJlMmFOUnBMMWVMUUYzLU5TOWQtR212eDVVUkotU0NPa2dSQ0JOZVNUMmhRNkF3UDlnQzdPYlBXeFVWYW10YXZTcW1BVU85cGw3MlJvNGtNZlZWNjF2Y3RVMkF1eTlMaFZwcmhEN1g3V0NyWGpsOA?oc=5",
-      "source": "Expressen",
-      "title": "Avslöjar: De kunde ha programlett ”Förrädarna”",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMmlLWk1helFvbUJlMmFOUnBMMWVMUUYzLU5TOWQtR212eDVVUkotU0NPa2dSQ0JOZVNUMmhRNkF3UDlnQzdPYlBXeFVWYW10YXZTcW1BVU85cGw3MlJvNGtNZlZWNjF2Y3RVMkF1eTlMaFZwcmhEN1g3V0NyWGpsOA?oc=5",
-      "status": "RUMOR",
-      "teams": [
-        "Allsvenskan"
-      ],
-      "published": "2026-12-10 12:24",
-      "timestamp": 1796905488.0
     }
   ]
 }
