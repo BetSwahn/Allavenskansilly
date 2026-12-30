@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29 20:19",
+  "last_updated": "2026-12-30 01:28",
   "count": 100,
   "items": [
     {
@@ -205,6 +205,18 @@
       ],
       "published": "2026-12-26 13:09",
       "timestamp": 1798290565.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GcFRDZVdTZVA2NjMyTENWZHRGY2xKQUdMeWtLano5XzZqdjlUTHVEdGczbkstcnBRVkkwZFdTYWdwXzdESnd6ZUdmb1kxVlJ5NlZOZTlCd1k5NUlJTm9PMzh5aVNQT3VCdFUxVQ?oc=5",
+      "source": "Sportbladet",
+      "title": "Silly Season Fotboll – Sida 61",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GcFRDZVdTZVA2NjMyTENWZHRGY2xKQUdMeWtLano5XzZqdjlUTHVEdGczbkstcnBRVkkwZFdTYWdwXzdESnd6ZUdmb1kxVlJ5NlZOZTlCd1k5NUlJTm9PMzh5aVNQT3VCdFUxVQ?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-26 11:48",
+      "timestamp": 1798285684.0
     },
     {
       "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMm1WV21QY1JYa1MtYVl1ZWNXY3ZpUlFFTW5Fc1N4cmlsYS1qckxtSTJ3NDNKdnpVXzdvRkJVa3JXdE9LcU5vOWV6b0R3MEtIeldPMHNKRjdQR1Nhb3NXZWdVZ1ZRc1ZydmF6V2podHBSdTJKQ1RRc0pVV1dRaV9kTmJ6bmt6Rnl0aDFodDVNc2ZhSi1DSnc?oc=5",
@@ -1191,18 +1203,6 @@
       ],
       "published": "2026-12-10 17:07",
       "timestamp": 1796922429.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPenNUTTRsWE13cDVQaG50bFNaT1EySi1VeHNJOHI3SVpnUklsQUx1NWRMNlFfOXlobWxyay01Rk04U1J4WS1weXJ2b0dSODlDTTAxWG1EcmpKTzZHQkdGU0lxeW0wdE5WSnM5LUtrWkpxWjNmdHFjMkdTVVBWSHNLa1BUYzI1RjRUYnNEWF9zdnVnaWpIRHhRc1Z2X2xHeXBJTTBiTjBLeGhXaEZh?oc=5",
-      "source": "Sportbladet",
-      "title": "AVSLÖJAR: På väg att värva från Bajen",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPenNUTTRsWE13cDVQaG50bFNaT1EySi1VeHNJOHI3SVpnUklsQUx1NWRMNlFfOXlobWxyay01Rk04U1J4WS1weXJ2b0dSODlDTTAxWG1EcmpKTzZHQkdGU0lxeW0wdE5WSnM5LUtrWkpxWjNmdHFjMkdTVVBWSHNLa1BUYzI1RjRUYnNEWF9zdnVnaWpIRHhRc1Z2X2xHeXBJTTBiTjBLeGhXaEZh?oc=5",
-      "status": "RUMOR",
-      "teams": [
-        "Hammarby"
-      ],
-      "published": "2026-12-10 13:31",
-      "timestamp": 1796909505.0
     }
   ]
 }
