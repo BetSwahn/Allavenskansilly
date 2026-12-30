@@ -1,7 +1,55 @@
 {
-  "last_updated": "2026-12-30 08:30",
+  "last_updated": "2026-12-30 16:53",
   "count": 100,
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbnRjRlZsbE5QTG9KQl8ySk5BSzFRb0kyaU10MlNla3RiOGRKaW1TdERyZHpiRXhjZGE4b1NWdXB0TWFONWlUTWFmVEF6SUlDU0Q2d1NNTWVaejlqaGxDVUtzcWN1d2s4U2drMndBc292SExqUTIxVFJqeEVMczJIb0s1YUdnbDg?oc=5",
+      "source": "Sportbladet",
+      "title": "KLART: Han lämnar AIK",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbnRjRlZsbE5QTG9KQl8ySk5BSzFRb0kyaU10MlNla3RiOGRKaW1TdERyZHpiRXhjZGE4b1NWdXB0TWFONWlUTWFmVEF6SUlDU0Q2d1NNTWVaejlqaGxDVUtzcWN1d2s4U2drMndBc292SExqUTIxVFJqeEVMczJIb0s1YUdnbDg?oc=5",
+      "status": "DONE",
+      "teams": [
+        "AIK"
+      ],
+      "published": "2026-12-30 15:10",
+      "timestamp": 1798643413.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTkpUME9CLWRtb3RsYlQ4OWJ6SUdOYUVVdU5zbWxvelRCaGZIQWRVNWJwaGhHbWJBUnNFa1l4MFhGZkpHZlV3NzF2aGhPM1FmRDlQMkVuWmFhay16RFpRM0cxd3dsMzViTzU5R1hRRHlaNHpTa1VkaXg3OVZQbGNkd0tZQll6bXlaSG5WQ01wbFVuYWJGVDlkN1liSVVZdw?oc=5",
+      "source": "Expressen",
+      "title": "Chelseas förbud – ska stoppa läckor",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTkpUME9CLWRtb3RsYlQ4OWJ6SUdOYUVVdU5zbWxvelRCaGZIQWRVNWJwaGhHbWJBUnNFa1l4MFhGZkpHZlV3NzF2aGhPM1FmRDlQMkVuWmFhay16RFpRM0cxd3dsMzViTzU5R1hRRHlaNHpTa1VkaXg3OVZQbGNkd0tZQll6bXlaSG5WQ01wbFVuYWJGVDlkN1liSVVZdw?oc=5",
+      "status": "BID",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-30 14:42",
+      "timestamp": 1798641761.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQM1ZlbWkxTk5MdVhMU1FMRW54VlA0cEpuUzQwYVpJWkNHM3NQWWhWY0UwSjVIX2ozNmpacVlpMktwaXNxUEJxSzR0VmNuRl9IaWxhTjBhU3pPazZaYmVkTG8zeWR0Z1JNOUx2dFJzZm5VUi01dkNzZjdsTmkyRzA1NTBlUURtc0t3TTEtYU5vUE9XZ2c3eThpMVJ4cUdITVlFU0o1ZDF0TWdfc2ZDa0RPRg?oc=5",
+      "source": "Expressen",
+      "title": "Skyttekungen är klar för polskt lag",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQM1ZlbWkxTk5MdVhMU1FMRW54VlA0cEpuUzQwYVpJWkNHM3NQWWhWY0UwSjVIX2ozNmpacVlpMktwaXNxUEJxSzR0VmNuRl9IaWxhTjBhU3pPazZaYmVkTG8zeWR0Z1JNOUx2dFJzZm5VUi01dkNzZjdsTmkyRzA1NTBlUURtc0t3TTEtYU5vUE9XZ2c3eThpMVJ4cUdITVlFU0o1ZDF0TWdfc2ZDa0RPRg?oc=5",
+      "status": "DONE",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-30 13:21",
+      "timestamp": 1798636891.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQU2s4VmVCY1VseGJoeTlRU3I5aFZURW82RlNmS2loc3U4eE1RT1c4SVRiMVNRcXFWRWpwaDZ6Q3N1NzEwTnJRMl9MUWJNbmhhZktJdnJLdEtvM1dKVkJDLXNnNFM5eHVvdVo1Wld3ZlZMSVg4aTEzak9jVElxM3haZlMyMUNNMGE3dlo4WFl5Y3p0M3Q1ejlHaG5JWDZ2Z2xRR3dMN3AxUWxZaGQyeUxTcXlNdHZUcFI1M1E?oc=5",
+      "source": "Sportbladet",
+      "title": "Hammarby trippelvärvar",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQU2s4VmVCY1VseGJoeTlRU3I5aFZURW82RlNmS2loc3U4eE1RT1c4SVRiMVNRcXFWRWpwaDZ6Q3N1NzEwTnJRMl9MUWJNbmhhZktJdnJLdEtvM1dKVkJDLXNnNFM5eHVvdVo1Wld3ZlZMSVg4aTEzak9jVElxM3haZlMyMUNNMGE3dlo4WFl5Y3p0M3Q1ejlHaG5JWDZ2Z2xRR3dMN3AxUWxZaGQyeUxTcXlNdHZUcFI1M1E?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Hammarby"
+      ],
+      "published": "2026-12-30 13:13",
+      "timestamp": 1798636398.0
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPY29lMVBPaE80YlltTGRhWDBWX2ZQTlhfSkF6aFAxQnBLdXVGaVpZLTVNSVJuRmh1WktvM2dSb3dKMzlhd3NhWlhSUXJTdm9XU1h0emx4V1RGRlhXaG1YMUtoVmVTbE5yMzJSTmlOZ0RpYWN0cVJkblpPTUU1VlhwRTdiNTlVZ2swM1E?oc=5",
       "source": "Expressen",
@@ -1155,54 +1203,6 @@
       ],
       "published": "2026-12-11 08:31",
       "timestamp": 1796977900.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZW13QlhCZXZGal9zWmY4d1dOcDNrTXp3bDFlQmtjN3JXdVVMWDhuNGpQdHNMWnlLVl9JXy1fTHh4TUtiOG9saUVneGpENjlmYnRBX01JeXE1d3Mteml6eDZuNVlpNXZfRUVPRzNVb1ljVFdlcGhEWVZvUXlNdmZFUmRwZE5SdGN4a0E?oc=5",
-      "source": "Expressen",
-      "title": "Avslöjar orden: ”Hade problem”",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZW13QlhCZXZGal9zWmY4d1dOcDNrTXp3bDFlQmtjN3JXdVVMWDhuNGpQdHNMWnlLVl9JXy1fTHh4TUtiOG9saUVneGpENjlmYnRBX01JeXE1d3Mteml6eDZuNVlpNXZfRUVPRzNVb1ljVFdlcGhEWVZvUXlNdmZFUmRwZE5SdGN4a0E?oc=5",
-      "status": "RUMOR",
-      "teams": [
-        "Allsvenskan"
-      ],
-      "published": "2026-12-11 07:03",
-      "timestamp": 1796972628.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWVdnUVplUU9UczJ3SkF3THZTbUdoaE1iQkpNSXE0d3EyT3NsZnFtMUEwS0hDaVlrWnZTUXpjenJWTTV3azhnUzJPbU1VdmdGRHRqMnNTeVA5MnFaV2Zkd0VuQUE2MUJGUE9uajNTc2trQW4tUHZER3VjMF9qRnVaMjFsTExsdw?oc=5",
-      "source": "Expressen",
-      "title": "Har du haft någon åldersnojja?",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWVdnUVplUU9UczJ3SkF3THZTbUdoaE1iQkpNSXE0d3EyT3NsZnFtMUEwS0hDaVlrWnZTUXpjenJWTTV3azhnUzJPbU1VdmdGRHRqMnNTeVA5MnFaV2Zkd0VuQUE2MUJGUE9uajNTc2trQW4tUHZER3VjMF9qRnVaMjFsTExsdw?oc=5",
-      "status": "RUMOR",
-      "teams": [
-        "Allsvenskan"
-      ],
-      "published": "2026-12-10 20:00",
-      "timestamp": 1796932801.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZ1pwMXZlamF0bFZQYWdYaVlJNWJ2R2tRQW5LQ3lRTVJqdkJDaVA5UW9nOTJRcngwMlY2ZTFKblZUTTJyRVpWWHZIOGl0NzdUV0ZKRUc2WnJtal90OG51bVFoaUdlbm9LTHlPdTRLZEdLMUg4WktfU1ZDR2hOVzVBY1FB?oc=5",
-      "source": "Expressen",
-      "title": "Gnaget värvar – från allsvensk konkurrent",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZ1pwMXZlamF0bFZQYWdYaVlJNWJ2R2tRQW5LQ3lRTVJqdkJDaVA5UW9nOTJRcngwMlY2ZTFKblZUTTJyRVpWWHZIOGl0NzdUV0ZKRUc2WnJtal90OG51bVFoaUdlbm9LTHlPdTRLZEdLMUg4WktfU1ZDR2hOVzVBY1FB?oc=5",
-      "status": "RUMOR",
-      "teams": [
-        "AIK"
-      ],
-      "published": "2026-12-10 18:41",
-      "timestamp": 1796928113.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWW9rMUplcDFQYmxNRDR6bDM1S0sweTQwSG0zUW8tVDRoanAxdUJhMWNoMzVRM29wM1NUdEJpRFhialY0bEtIa0N6YzUteHJwNWxteU03d25oOUhvY042VmxuSS1FRnpKY3FxUUN2QVhIa1FYeTI5aUlUczc5Ymd0aFlIbTVYS00?oc=5",
-      "source": "Sportbladet",
-      "title": "Bekräftat: AIK värvar David Seger",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWW9rMUplcDFQYmxNRDR6bDM1S0sweTQwSG0zUW8tVDRoanAxdUJhMWNoMzVRM29wM1NUdEJpRFhialY0bEtIa0N6YzUteHJwNWxteU03d25oOUhvY042VmxuSS1FRnpKY3FxUUN2QVhIa1FYeTI5aUlUczc5Ymd0aFlIbTVYS00?oc=5",
-      "status": "RUMOR",
-      "teams": [
-        "AIK"
-      ],
-      "published": "2026-12-10 17:07",
-      "timestamp": 1796922429.0
     }
   ]
 }
