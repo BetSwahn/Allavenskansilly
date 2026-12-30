@@ -1,7 +1,19 @@
 {
-  "last_updated": "2026-12-30 16:53",
+  "last_updated": "2026-12-30 22:42",
   "count": 100,
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQUF3d21HRlpBaTdKVGh0VmFERmd5b09yUGpZNWhlc2NQam9pcU5uMS00c09RdHY4aXNWcVN4UGhvWWYwUThRY0pQWHZocGpySmVpcHBOeTc0ck5reUoySnRmSnk3ZXpWU1FiWmppX05JM0Itb1dQNm9iVmItWFBaX1FYZzNPWmNvVnRDM0dMYw?oc=5",
+      "source": "Expressen",
+      "title": "Felix Herngren avslöjar mörka tiden under ”Solsidan”-inspelningen",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQUF3d21HRlpBaTdKVGh0VmFERmd5b09yUGpZNWhlc2NQam9pcU5uMS00c09RdHY4aXNWcVN4UGhvWWYwUThRY0pQWHZocGpySmVpcHBOeTc0ck5reUoySnRmSnk3ZXpWU1FiWmppX05JM0Itb1dQNm9iVmItWFBaX1FYZzNPWmNvVnRDM0dMYw?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-30 18:03",
+      "timestamp": 1798653824.0
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbnRjRlZsbE5QTG9KQl8ySk5BSzFRb0kyaU10MlNla3RiOGRKaW1TdERyZHpiRXhjZGE4b1NWdXB0TWFONWlUTWFmVEF6SUlDU0Q2d1NNTWVaejlqaGxDVUtzcWN1d2s4U2drMndBc292SExqUTIxVFJqeEVMczJIb0s1YUdnbDg?oc=5",
       "source": "Sportbladet",
@@ -1191,18 +1203,6 @@
       ],
       "published": "2026-12-11 09:51",
       "timestamp": 1796982668.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeVBEYXpWbW9QNzFieDhtODhMVHpvMTNaYW1paUVWZS1uZWg3NE5vWE0zQk8yZkc1MTdCaUt2c3ZMUXlUaDJqWk1HdTVYVDJTNkVhSk9nUkxNT0M0bnFYLW5fdk8tY2tmX0lrSUF6UkFISG40bVI1YUpfTWtrdHcxMU1zY0stLXBQcWxF?oc=5",
-      "source": "Expressen",
-      "title": "Alex Schulman avslöjar Filip Hammars lögn: ”Bortgjord”",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeVBEYXpWbW9QNzFieDhtODhMVHpvMTNaYW1paUVWZS1uZWg3NE5vWE0zQk8yZkc1MTdCaUt2c3ZMUXlUaDJqWk1HdTVYVDJTNkVhSk9nUkxNT0M0bnFYLW5fdk8tY2tmX0lrSUF6UkFISG40bVI1YUpfTWtrdHcxMU1zY0stLXBQcWxF?oc=5",
-      "status": "RUMOR",
-      "teams": [
-        "Allsvenskan"
-      ],
-      "published": "2026-12-11 08:31",
-      "timestamp": 1796977900.0
     }
   ]
 }
