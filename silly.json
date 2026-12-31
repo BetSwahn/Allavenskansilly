@@ -1,7 +1,31 @@
 {
-  "last_updated": "2026-12-31 03:29",
+  "last_updated": "2026-12-31 11:29",
   "count": 100,
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQS19yLTZ2eFNXWWpxVUl3YXhab2NqUlpKOXNUS1hWMlRpdXNpeklZM0tHRDFDb3FDdnZ0bGpmOEJIZV9wdHkzc1Z0Mkt4MEh0VEk4a3hxSVRTM2xBbHd3d0pKY2U4eDdGanVPS3prX3FTUDcyUlI5bTAtVDBZbnZOZnJOd2JXVHhjQS1jWF9jNFhiMVhzR2lRaVlfd3dyX2h2?oc=5",
+      "source": "Expressen",
+      "title": "AVSLÖJAR: CL-klubben försöker värva Markus Karlsson",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQS19yLTZ2eFNXWWpxVUl3YXhab2NqUlpKOXNUS1hWMlRpdXNpeklZM0tHRDFDb3FDdnZ0bGpmOEJIZV9wdHkzc1Z0Mkt4MEh0VEk4a3hxSVRTM2xBbHd3d0pKY2U4eDdGanVPS3prX3FTUDcyUlI5bTAtVDBZbnZOZnJOd2JXVHhjQS1jWF9jNFhiMVhzR2lRaVlfd3dyX2h2?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-31 09:46",
+      "timestamp": 1798710410.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FTERXWm0xVC1Yc3FXZF9qbTZDN2JQcGZ4SFhUVElhUkRaVEk4cTI0QVRqMzhyWGU2QUszWkxOM3lNNjdjc0IyenBibVl2RDY5OVliOXZUOVloTFRrVHQ1dXAtYVMtWEZIekwzNm1VNGJKWUpGUVE?oc=5",
+      "source": "Expressen",
+      "title": "Hångelförbudet på nyår: ”Big no!”",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FTERXWm0xVC1Yc3FXZF9qbTZDN2JQcGZ4SFhUVElhUkRaVEk4cTI0QVRqMzhyWGU2QUszWkxOM3lNNjdjc0IyenBibVl2RDY5OVliOXZUOVloTFRrVHQ1dXAtYVMtWEZIekwzNm1VNGJKWUpGUVE?oc=5",
+      "status": "BID",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-31 07:49",
+      "timestamp": 1798703354.0
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQUF3d21HRlpBaTdKVGh0VmFERmd5b09yUGpZNWhlc2NQam9pcU5uMS00c09RdHY4aXNWcVN4UGhvWWYwUThRY0pQWHZocGpySmVpcHBOeTc0ck5reUoySnRmSnk3ZXpWU1FiWmppX05JM0Itb1dQNm9iVmItWFBaX1FYZzNPWmNvVnRDM0dMYw?oc=5",
       "source": "Expressen",
@@ -1179,30 +1203,6 @@
       ],
       "published": "2026-12-11 12:53",
       "timestamp": 1796993636.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOHZkMGhfS08xOWJGVW00ZWpxV1pTNGQ4UkpuWnJGZklaOVBCaDFXZXBaRjJqb2dtY2RCSTJqOGdyaGZDRlJ0WE9ReGQtNU9ob25HSktYd180dVN3ZllzRDBjaWtZRDQzOHRZaFVxMmRyZmVXZnhwZ29kRDVpemVLZllpSEtZY3VPUXR5QklKYnN1cDZ0dnJVOUU3NHFmU1k?oc=5",
-      "source": "Sportbladet",
-      "title": "Simon Thern klar för ny klubb – i division 5",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOHZkMGhfS08xOWJGVW00ZWpxV1pTNGQ4UkpuWnJGZklaOVBCaDFXZXBaRjJqb2dtY2RCSTJqOGdyaGZDRlJ0WE9ReGQtNU9ob25HSktYd180dVN3ZllzRDBjaWtZRDQzOHRZaFVxMmRyZmVXZnhwZ29kRDVpemVLZllpSEtZY3VPUXR5QklKYnN1cDZ0dnJVOUU3NHFmU1k?oc=5",
-      "status": "DONE",
-      "teams": [
-        "Allsvenskan"
-      ],
-      "published": "2026-12-11 10:44",
-      "timestamp": 1796985852.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSVVZV1ZlbEJWdkk4cTZXVmFDU01qbUZ4b2tDOFphakZDTGJfal9raDZTUG90Z3BZd0MzelNkaElibGhjdmtIODd1RDBfUmE2QTZsMjdRTmh3d1paSWVVVEwtRXJoOC1ONEU2eUZfT2FPdU9LNE4tdVFMSGc1ZXlLVi1WWks4dGM3LU5ENjVPNTlod2dGSWREZUxhcU1JWGEtQy11RnBZdHM5MUNkTVgtUFRfUVBjTndzb3ZhaGFtQ0xOb19OZVpjaHdfcC1oUQ?oc=5",
-      "source": "Sportbladet",
-      "title": "Klar för IK Sirius",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSVVZV1ZlbEJWdkk4cTZXVmFDU01qbUZ4b2tDOFphakZDTGJfal9raDZTUG90Z3BZd0MzelNkaElibGhjdmtIODd1RDBfUmE2QTZsMjdRTmh3d1paSWVVVEwtRXJoOC1ONEU2eUZfT2FPdU9LNE4tdVFMSGc1ZXlLVi1WWks4dGM3LU5ENjVPNTlod2dGSWREZUxhcU1JWGEtQy11RnBZdHM5MUNkTVgtUFRfUVBjTndzb3ZhaGFtQ0xOb19OZVpjaHdfcC1oUQ?oc=5",
-      "status": "DONE",
-      "teams": [
-        "IK Sirius"
-      ],
-      "published": "2026-12-11 09:51",
-      "timestamp": 1796982668.0
     }
   ]
 }
