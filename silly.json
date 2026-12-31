@@ -1,7 +1,55 @@
 {
-  "last_updated": "2026-12-31 11:29",
+  "last_updated": "2026-12-31 18:58",
   "count": 100,
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUmc4RXdhcjRMZDhIZGd5NDlZWmQybUdaTWFGWldlanhZdVotRTNUdHBza0lGcGQtR2V0dkJ6VXItaDdWODZvOUFsM2lQZXBsQ3VOMHhQaXdxbDd1MGRrdU81Q1FRMmpJWDJncDhvRWVNN0R2UG51ZnpoYXdMUW9MT3pDWDJqNG9lSmRZb2ZjQWVQWVpuRG93bDhn?oc=5",
+      "source": "Expressen",
+      "title": "Norska raseriet under Tour de ski: ”Helt jävla galet”",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUmc4RXdhcjRMZDhIZGd5NDlZWmQybUdaTWFGWldlanhZdVotRTNUdHBza0lGcGQtR2V0dkJ6VXItaDdWODZvOUFsM2lQZXBsQ3VOMHhQaXdxbDd1MGRrdU81Q1FRMmpJWDJncDhvRWVNN0R2UG51ZnpoYXdMUW9MT3pDWDJqNG9lSmRZb2ZjQWVQWVpuRG93bDhn?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-31 17:46",
+      "timestamp": 1798739194.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSEZHX2loTm9EVzF5QnBQazk0YU9BVGNiQU1nTUhMbml1bWxSdEVUSHNodnZfU2ZXX0wwOGx4OXBidlVRWFoxaGxIT09aY1U2bThnUVJCSTItZmNnd0czZGJNZVRvcXN6R1F1eGFwWEphQWdGb2pyUWN6Rlg2Qnl6WWgxTXB6bXIzUE1EQnVTZzhLZmQ0ZUozcGc4Ri1odmtaLXEtSw?oc=5",
+      "source": "Expressen",
+      "title": "Avslöjar: Återvänder till SHL – är klar för Skellefteå",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSEZHX2loTm9EVzF5QnBQazk0YU9BVGNiQU1nTUhMbml1bWxSdEVUSHNodnZfU2ZXX0wwOGx4OXBidlVRWFoxaGxIT09aY1U2bThnUVJCSTItZmNnd0czZGJNZVRvcXN6R1F1eGFwWEphQWdGb2pyUWN6Rlg2Qnl6WWgxTXB6bXIzUE1EQnVTZzhLZmQ0ZUozcGc4Ri1odmtaLXEtSw?oc=5",
+      "status": "DONE",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-31 16:39",
+      "timestamp": 1798735152.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM2o0aEk4dzRaM2xyejUwVXFSdFdubGp1YnI4aTlLa3JZUHUyczRpZmFmVGEwVmVqMDRIZ3NGRTRIMWU1V3FCRVdxaUNPWm1CWjR5NVlGQlJsOFBxb0NTZFhmWHlaSERPME9NRWZGX0hOU0pNRUwxY2lyYl9kcXJxNWplS0FuQ1RjSnBVRmRyNlhKSFphbFA0WFRPTFlDdk0?oc=5",
+      "source": "Sportbladet",
+      "title": "Norbert Gomis klar för AIK enligt Dakar FC",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM2o0aEk4dzRaM2xyejUwVXFSdFdubGp1YnI4aTlLa3JZUHUyczRpZmFmVGEwVmVqMDRIZ3NGRTRIMWU1V3FCRVdxaUNPWm1CWjR5NVlGQlJsOFBxb0NTZFhmWHlaSERPME9NRWZGX0hOU0pNRUwxY2lyYl9kcXJxNWplS0FuQ1RjSnBVRmRyNlhKSFphbFA0WFRPTFlDdk0?oc=5",
+      "status": "DONE",
+      "teams": [
+        "AIK"
+      ],
+      "published": "2026-12-31 16:35",
+      "timestamp": 1798734942.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQm1pOGQtSEMtdnV1ODBDVFk5aklqdG9zVmt6dkdnTkt4cWVha3dKb1FnRFJ1X24tRm9nQ0NkQTRid1pYdktXbld5SmFQQUVVbkYzUjJpc011bndTNXBqekkxbjJEOTJCQkpGbktPNlBqeUhuamYzdnJ2TFFiYXMxQl9xaVl5bFpnQkE?oc=5",
+      "source": "Expressen",
+      "title": "Avslöjar hemligt möte: ”Helt dygn”",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQm1pOGQtSEMtdnV1ODBDVFk5aklqdG9zVmt6dkdnTkt4cWVha3dKb1FnRFJ1X24tRm9nQ0NkQTRid1pYdktXbld5SmFQQUVVbkYzUjJpc011bndTNXBqekkxbjJEOTJCQkpGbktPNlBqeUhuamYzdnJ2TFFiYXMxQl9xaVl5bFpnQkE?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2026-12-31 16:28",
+      "timestamp": 1798734528.0
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQS19yLTZ2eFNXWWpxVUl3YXhab2NqUlpKOXNUS1hWMlRpdXNpeklZM0tHRDFDb3FDdnZ0bGpmOEJIZV9wdHkzc1Z0Mkt4MEh0VEk4a3hxSVRTM2xBbHd3d0pKY2U4eDdGanVPS3prX3FTUDcyUlI5bTAtVDBZbnZOZnJOd2JXVHhjQS1jWF9jNFhiMVhzR2lRaVlfd3dyX2h2?oc=5",
       "source": "Expressen",
@@ -1155,54 +1203,6 @@
       ],
       "published": "2026-12-11 18:17",
       "timestamp": 1797013072.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUFI3VUpKR1hzQkgzWkpDVndKWWp6Zjd3dTJiMFBmZTE3cTdVM2g4ZGg2V2lSMF9rR19HbWNTd1dsZG9uRzdlbXdaVEpLNk1pdm1KMEpFczFWV2hMVC1GeGpTdzFPVUpKZGQyeFVlcmNfd2VWaVJUX3d2T2w1ZGtjWXhOdWlua29KM1ZpR0lYZG42bzE5a2FGOTlR?oc=5",
-      "source": "Expressen",
-      "title": "Orden om dockorna avslöjar ritualmordet",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUFI3VUpKR1hzQkgzWkpDVndKWWp6Zjd3dTJiMFBmZTE3cTdVM2g4ZGg2V2lSMF9rR19HbWNTd1dsZG9uRzdlbXdaVEpLNk1pdm1KMEpFczFWV2hMVC1GeGpTdzFPVUpKZGQyeFVlcmNfd2VWaVJUX3d2T2w1ZGtjWXhOdWlua29KM1ZpR0lYZG42bzE5a2FGOTlR?oc=5",
-      "status": "RUMOR",
-      "teams": [
-        "Allsvenskan"
-      ],
-      "published": "2026-12-11 15:22",
-      "timestamp": 1797002542.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNU3lhLUFoeDluRWs3c244WjNHUkx5THdOcFdxRGJqdU9rS01ibHl4eUhqTlRsZzNVY0FnbURyUm9SUEI4SndHSDltUnB1UDJvTnVBMXN6MFN1dDdyaHFqUklkWWd0TTZxdEs5RU9sR0ttV215ZXB2WDVqNVlhV1lhRV9oNHp5b1NBS1ZLdTFqWnRCYWRDLVhRR0tsSXVSWWpuc2RTU0hiYmV2cVpJd3pERWtZS01aa05KYUlF?oc=5",
-      "source": "Sportbladet",
-      "title": "AVSLÖJAR: Helsingborg vill värva Freddie Lantz från IFK Göteborg",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNU3lhLUFoeDluRWs3c244WjNHUkx5THdOcFdxRGJqdU9rS01ibHl4eUhqTlRsZzNVY0FnbURyUm9SUEI4SndHSDltUnB1UDJvTnVBMXN6MFN1dDdyaHFqUklkWWd0TTZxdEs5RU9sR0ttV215ZXB2WDVqNVlhV1lhRV9oNHp5b1NBS1ZLdTFqWnRCYWRDLVhRR0tsSXVSWWpuc2RTU0hiYmV2cVpJd3pERWtZS01aa05KYUlF?oc=5",
-      "status": "RUMOR",
-      "teams": [
-        "IFK Göteborg"
-      ],
-      "published": "2026-12-11 14:19",
-      "timestamp": 1796998764.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVDVGUE1SSWtTYmEtZXVKeVpiU3JGbjBDeFN0V1RiQ1FIdlpXcEtGdFlCdms3UlZOcTRoV2tSMlMwVG9XeEE1TkhkdXRmX011Y1BjcFozUGlkeU5ILVNyTlRCSk80eF9EZnFCSExSUE1rcW1oeU5DcUNwaWFEa0I5S3otY2FOOXdwT0NnQXFGcVVMSUtsZ0lzdmsxX3gwUno5aTI0Wng1VnR2bnB2V0FmOHp1UU5rSEN4eTRlUTIyam9tZw?oc=5",
-      "source": "Sportbladet",
-      "title": "AVSLÖJAR: Mjällby har haft möte med finske mästartränaren Vesa Vasara",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVDVGUE1SSWtTYmEtZXVKeVpiU3JGbjBDeFN0V1RiQ1FIdlpXcEtGdFlCdms3UlZOcTRoV2tSMlMwVG9XeEE1TkhkdXRmX011Y1BjcFozUGlkeU5ILVNyTlRCSk80eF9EZnFCSExSUE1rcW1oeU5DcUNwaWFEa0I5S3otY2FOOXdwT0NnQXFGcVVMSUtsZ0lzdmsxX3gwUno5aTI0Wng1VnR2bnB2V0FmOHp1UU5rSEN4eTRlUTIyam9tZw?oc=5",
-      "status": "RUMOR",
-      "teams": [
-        "Mjällby AIF"
-      ],
-      "published": "2026-12-11 13:19",
-      "timestamp": 1796995174.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWTFNdGZtLTFnOFBnVWE3bTljMElnNmU5dFJUQ01JRF9BY0dFbkpKUVFqY2pwREE2TTdOdm8wQWp6eUg3YzRYUEQ0TE5Rbm9sSEZwOXNBenREeDcyTS1jSko2TzBadk1FQkV6cDdLMjEyM3J4bVB5R3ltejNJYjRsY281bFdfWTVwd2lHVFBoU0Q?oc=5",
-      "source": "Expressen",
-      "title": "Avslöjar: Djurgården förlänger med Bo Hegland",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWTFNdGZtLTFnOFBnVWE3bTljMElnNmU5dFJUQ01JRF9BY0dFbkpKUVFqY2pwREE2TTdOdm8wQWp6eUg3YzRYUEQ0TE5Rbm9sSEZwOXNBenREeDcyTS1jSko2TzBadk1FQkV6cDdLMjEyM3J4bVB5R3ltejNJYjRsY281bFdfWTVwd2lHVFBoU0Q?oc=5",
-      "status": "RUMOR",
-      "teams": [
-        "Djurgården"
-      ],
-      "published": "2026-12-11 12:53",
-      "timestamp": 1796993636.0
     }
   ]
 }
