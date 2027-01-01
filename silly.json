@@ -1,7 +1,43 @@
 {
-  "last_updated": "2027-01-01 07:29",
+  "last_updated": "2027-01-01 16:00",
   "count": 100,
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMU45eTZoYnlGMnQ2R2k5S3YwaDZyS1dKOUpPMHYyQmNtY3VIdGd2OWM5Zk9QTXVJZGs3TThhRzVHYURPdk5LY08wdVJEVjJNX1ViZHBfY3pkTGt1Wl9VNzAtSDRBSnRlamRnWHdFUlo2ME96T3Fsb1R6YWpzc2VmcHJtSmQtWWhjQ3lFZzVGT3JSY094ckg4ckUyMTZKUXd0RkdMbDUwZw?oc=5",
+      "source": "Expressen",
+      "title": "Moras krisdrag – lånar ut målvakten till Frölunda",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMU45eTZoYnlGMnQ2R2k5S3YwaDZyS1dKOUpPMHYyQmNtY3VIdGd2OWM5Zk9QTXVJZGs3TThhRzVHYURPdk5LY08wdVJEVjJNX1ViZHBfY3pkTGt1Wl9VNzAtSDRBSnRlamRnWHdFUlo2ME96T3Fsb1R6YWpzc2VmcHJtSmQtWWhjQ3lFZzVGT3JSY094ckg4ckUyMTZKUXd0RkdMbDUwZw?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2027-01-01 14:18",
+      "timestamp": 1798813137.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSk1zUWhrSW1IaWZieTVRaVppM19DVlp4NndjRUlQQWlLYnFCM0NTc25LaHN4X29xYXdDMktoSFk2NzFVdmVOZUptSmVNRXVUbUN2d3JPMHlRR1VfOUJaZ09mTHZ4R3pnSzVEMVU1SVEwQlhkaFdlY0h0YW5xSUcwYzNpcmxfU3pMdTlxNWtSa01EMVdkNHplaWJGT3QyTWtMYUdDX0pxYTI4RldvLUFhQzU2SGo?oc=5",
+      "source": "Sportbladet",
+      "title": "AVSLÖJAR: Hammarby tar in Sebastian Wändin – värvas till HTFF",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSk1zUWhrSW1IaWZieTVRaVppM19DVlp4NndjRUlQQWlLYnFCM0NTc25LaHN4X29xYXdDMktoSFk2NzFVdmVOZUptSmVNRXVUbUN2d3JPMHlRR1VfOUJaZ09mTHZ4R3pnSzVEMVU1SVEwQlhkaFdlY0h0YW5xSUcwYzNpcmxfU3pMdTlxNWtSa01EMVdkNHplaWJGT3QyTWtMYUdDX0pxYTI4RldvLUFhQzU2SGo?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Hammarby"
+      ],
+      "published": "2027-01-01 13:15",
+      "timestamp": 1798809334.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORFkwVDFPdXAwcUxJcXIyMHFyX2NoMWh6b2xkdmczd3NXNmNDYkpqenZHYzhJUUk5ekRIbXVZN1V5OGsySjB3UGEtWVJuMFRmYUE4WF9NczlxZkZvNl9TZmRDcm5NandIdnFNRzlpSmlKZ2hkWjlrV2NGY3ZoOURaa2RWOUpLMFFadF9NNjRJeXAyc0NaZ0E?oc=5",
+      "source": "Expressen",
+      "title": "Avslöjar dolda talangen: ”Ganska tomt i huvudet”",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORFkwVDFPdXAwcUxJcXIyMHFyX2NoMWh6b2xkdmczd3NXNmNDYkpqenZHYzhJUUk5ekRIbXVZN1V5OGsySjB3UGEtWVJuMFRmYUE4WF9NczlxZkZvNl9TZmRDcm5NandIdnFNRzlpSmlKZ2hkWjlrV2NGY3ZoOURaa2RWOUpLMFFadF9NNjRJeXAyc0NaZ0E?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2027-01-01 10:05",
+      "timestamp": 1798797942.0
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVjRyaVU4N2dQN293bVJWelpUUENESmNKZWRTbGQ2NmU1ZFRCQy10REMtc21CeWNNTjl4Qkd4OTY0aF9sZ29NX2xEQ1ZobFhTVzFQd2paN3ZVTHdFcFhPNFVodk85TnpucjlxcGZrbUdpbm9QOG5VV3lfY21pZko4Wkh1VS1SZERHTDA5eFhtMHViZw?oc=5",
       "source": "Expressen",
@@ -1167,42 +1203,6 @@
       ],
       "published": "2026-12-13 06:25",
       "timestamp": 1797143125.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQS3NOLWtIUnIxMWJ5b3ZlZDNSLXVQX2wyQmEzV3dRVjdEck9HallVSnF3TjVyMTNHU2hfSVJxeXpWUFNEN3J3X2tBd0REUXNHY3oxNmR2MEFsWW5YRXRka1NBcDhUUXRPeUNRaDh5bkNCYlhhR0dpemp0WjMwakIzR0I0WER2b05WeC1aSGdlWUpkcnc?oc=5",
-      "source": "Expressen",
-      "title": "Martin Plüss avslöjar 20 år senare: ”Fick kapa”",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQS3NOLWtIUnIxMWJ5b3ZlZDNSLXVQX2wyQmEzV3dRVjdEck9HallVSnF3TjVyMTNHU2hfSVJxeXpWUFNEN3J3X2tBd0REUXNHY3oxNmR2MEFsWW5YRXRka1NBcDhUUXRPeUNRaDh5bkNCYlhhR0dpemp0WjMwakIzR0I0WER2b05WeC1aSGdlWUpkcnc?oc=5",
-      "status": "RUMOR",
-      "teams": [
-        "Allsvenskan"
-      ],
-      "published": "2026-12-12 20:31",
-      "timestamp": 1797107506.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSFdkanF3MEt5aGFNdGNzdThiNVBhOGdMdmVNYlNicDlxSWJnNk9kRHNCU2QyNlprV1o3SGp4b1Btbm1IYnNBcWY0RGhSeF96QmFqMjc2RW4wSlM5YTFtSEo0bm50RzRLRUtRdG5wZkhOSzlhQmJPNFRIM0M3ZVFUQjU0NVF6ZEZmTlpPMVJoUnBtUnhVMEFUemx6cHZOdHla?oc=5",
-      "source": "Expressen",
-      "title": "Lämnar i panik – tröstas av ikon",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSFdkanF3MEt5aGFNdGNzdThiNVBhOGdMdmVNYlNicDlxSWJnNk9kRHNCU2QyNlprV1o3SGp4b1Btbm1IYnNBcWY0RGhSeF96QmFqMjc2RW4wSlM5YTFtSEo0bm50RzRLRUtRdG5wZkhOSzlhQmJPNFRIM0M3ZVFUQjU0NVF6ZEZmTlpPMVJoUnBtUnhVMEFUemx6cHZOdHla?oc=5",
-      "status": "DONE",
-      "teams": [
-        "Allsvenskan"
-      ],
-      "published": "2026-12-12 18:29",
-      "timestamp": 1797100155.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbzl5cGpLWWlKWGs1TEZrQ1dIZ0VXNTAzQnJLTVd2d09zWjBQLTN4YnZ6OUFSVDRNZnNvNHZzQnhSeVMxemdpTlQ0TWxKeHY2TUtjSGhJRVozeGdSeUVJSUNOUnVwaU55TGZ3UEdEek83OXQySTVwa0RrVDBMNng4TzBHNFg2VmkyYlplLW05TU9QYmVVOVFiQWJTNldsemVpTnliTGJrT0dJWWl5U0wzZjNOY3otb3R4dVE?oc=5",
-      "source": "Expressen",
-      "title": "Halvtidsanalys Malmö ✓ Tvingas sluta? ✓ Lånas förmodligen ut ✓ Lämnar för Schweiz",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbzl5cGpLWWlKWGs1TEZrQ1dIZ0VXNTAzQnJLTVd2d09zWjBQLTN4YnZ6OUFSVDRNZnNvNHZzQnhSeVMxemdpTlQ0TWxKeHY2TUtjSGhJRVozeGdSeUVJSUNOUnVwaU55TGZ3UEdEek83OXQySTVwa0RrVDBMNng4TzBHNFg2VmkyYlplLW05TU9QYmVVOVFiQWJTNldsemVpTnliTGJrT0dJWWl5U0wzZjNOY3otb3R4dVE?oc=5",
-      "status": "DONE",
-      "teams": [
-        "Allsvenskan"
-      ],
-      "published": "2026-12-11 20:28",
-      "timestamp": 1797020927.0
     }
   ]
 }
