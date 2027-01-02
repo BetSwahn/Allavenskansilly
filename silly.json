@@ -1,7 +1,55 @@
 {
-  "last_updated": "2027-01-02 02:51",
+  "last_updated": "2027-01-02 10:01",
   "count": 100,
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTmp4VFJSWjhXby1SVWdiR0Nyc3U1NmsyNVh2R0p2QkpKRXJxU1NnbUdnenVaekMtbUt2bTFsSFBtUmgyYl9YWF9OU1hyTFcybEVsSlJ0dDJZaWIxaV93SGR0Mk93amZQRjlnZVZRZlhwOFB3MFhfR1M5Y2lNRldjMGxGc0dsdnplLV9HNGNiM2tSY2xt?oc=5",
+      "source": "Expressen",
+      "title": "Glenn Strömberg får huvudroll i Viaplays travsatsning",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTmp4VFJSWjhXby1SVWdiR0Nyc3U1NmsyNVh2R0p2QkpKRXJxU1NnbUdnenVaekMtbUt2bTFsSFBtUmgyYl9YWF9OU1hyTFcybEVsSlJ0dDJZaWIxaV93SGR0Mk93amZQRjlnZVZRZlhwOFB3MFhfR1M5Y2lNRldjMGxGc0dsdnplLV9HNGNiM2tSY2xt?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2027-01-02 09:31",
+      "timestamp": 1798882317.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY0FIcEVSdnhrYXJfX3NwZnU3clNPMG1Ua2RhYmp1Y1ZZaXFOeHY4XzBCd1UzblBhbzVtXzl6YVEwalVJbVpaOFJFNHFQVkN4S2d1YWxzUTdiYlZ0dzFjeFhHOTRKcGpSUmswN0h6Zmc3dk1UNDN6Q3UyUDlXYnZ5VTJVTXB1aURO?oc=5",
+      "source": "Expressen",
+      "title": "Ebbas skam i tv – bilden avslöjar",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY0FIcEVSdnhrYXJfX3NwZnU3clNPMG1Ua2RhYmp1Y1ZZaXFOeHY4XzBCd1UzblBhbzVtXzl6YVEwalVJbVpaOFJFNHFQVkN4S2d1YWxzUTdiYlZ0dzFjeFhHOTRKcGpSUmswN0h6Zmc3dk1UNDN6Q3UyUDlXYnZ5VTJVTXB1aURO?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2027-01-02 09:10",
+      "timestamp": 1798881055.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMHI5eTRBSmlPcFp3a3Z3dVBKSVg4VDRac0l0MThxRUk4djJmeEdBZjg3dG9LTm1hZnVseDItdXEzNTNEeWdmN2ZKNjBQdWctSXlEeDhIVlQzRWpOTllndUxxcmYtX0toT3lUeUF4YW9kT3F1dlp4NWtrM3lkejFPNnJpZVMyZy1YU0pXcFZRQUhQTVNySUpTTA?oc=5",
+      "source": "Expressen",
+      "title": "Stjärnan skriver megakontrakt – lämnar Nike",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMHI5eTRBSmlPcFp3a3Z3dVBKSVg4VDRac0l0MThxRUk4djJmeEdBZjg3dG9LTm1hZnVseDItdXEzNTNEeWdmN2ZKNjBQdWctSXlEeDhIVlQzRWpOTllndUxxcmYtX0toT3lUeUF4YW9kT3F1dlp4NWtrM3lkejFPNnJpZVMyZy1YU0pXcFZRQUhQTVNySUpTTA?oc=5",
+      "status": "DONE",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2027-01-02 07:54",
+      "timestamp": 1798876474.0
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRlJjX3ZQbl9oblJfRHN4SV92aTY2bE9ZalpoRTR4VjZoc09GdjFYRnFWbG5odDhrbVh6ejNmS2MyY0NQeDh0ODZFS21iaWhDMy1LR0VrUXI4OUlvaGF5TmhBaDA0REZ0LWIzSnFRWUhBclFCQU9XU0stZl93NFZSR0c4S1ZlOGNvUXVnd0E5MFR4R0F6aW1tQjZFdW45QQ?oc=5",
+      "source": "Expressen",
+      "title": "Heinos hockey: Siffrorna avslöjar SHL:s bästa och sämsta",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRlJjX3ZQbl9oblJfRHN4SV92aTY2bE9ZalpoRTR4VjZoc09GdjFYRnFWbG5odDhrbVh6ejNmS2MyY0NQeDh0ODZFS21iaWhDMy1LR0VrUXI4OUlvaGF5TmhBaDA0REZ0LWIzSnFRWUhBclFCQU9XU0stZl93NFZSR0c4S1ZlOGNvUXVnd0E5MFR4R0F6aW1tQjZFdW45QQ?oc=5",
+      "status": "RUMOR",
+      "teams": [
+        "Allsvenskan"
+      ],
+      "published": "2027-01-02 04:00",
+      "timestamp": 1798862401.0
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMU45eTZoYnlGMnQ2R2k5S3YwaDZyS1dKOUpPMHYyQmNtY3VIdGd2OWM5Zk9QTXVJZGs3TThhRzVHYURPdk5LY08wdVJEVjJNX1ViZHBfY3pkTGt1Wl9VNzAtSDRBSnRlamRnWHdFUlo2ME96T3Fsb1R6YWpzc2VmcHJtSmQtWWhjQ3lFZzVGT3JSY094ckg4ckUyMTZKUXd0RkdMbDUwZw?oc=5",
       "source": "Expressen",
@@ -1155,54 +1203,6 @@
       ],
       "published": "2026-12-14 11:27",
       "timestamp": 1797247633.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMTN3YVR1VlJvdm1wMURVT2pWeUdrZEx5V3ZJTUJsRVJkWlJiLWxVckwyRW5FWjVUMV83R2FLN2dHbTFfSFlZeXRtVDBSWk5vRjNsLU5fU21JYUdGSGN4VHFVeFp1SkpCQi1kR2lVeE5xRWZRNjM0TVMwT1gtWHd4SlpkQWIwd3o2UlhEeQ?oc=5",
-      "source": "Expressen",
-      "title": "Putins ord om skräckroboten – efter fiaskot: Klar för strid",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMTN3YVR1VlJvdm1wMURVT2pWeUdrZEx5V3ZJTUJsRVJkWlJiLWxVckwyRW5FWjVUMV83R2FLN2dHbTFfSFlZeXRtVDBSWk5vRjNsLU5fU21JYUdGSGN4VHFVeFp1SkpCQi1kR2lVeE5xRWZRNjM0TVMwT1gtWHd4SlpkQWIwd3o2UlhEeQ?oc=5",
-      "status": "DONE",
-      "teams": [
-        "Allsvenskan"
-      ],
-      "published": "2026-12-14 10:26",
-      "timestamp": 1797243974.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTGQ5djM0a3BRU1RoaUtaTlBXUEE1bXlEb0FpZjZNSnRCZVVCM09GQTRFemFpTFRnMlZiTmtyUmxnaWx0NU12SVF5VjcxQ05PQmpQMHFiY2tNNFNSNEZkV1FLYl9oT3c5N3NkMUdLZ3dDR0czSFlZenIyOTJxSDZrUDFxVDhOeWc0X3RSZGVCYjZwM3hMU3BfQ0ZDY25VMkFGQXp3RVg4cGQ5dVppMzJIMmcyT2NfcktiZ0E?oc=5",
-      "source": "Expressen",
-      "title": "Avslöjar: Mittbacken som Dif kan värva i vinter ✓ Målvakt vill lämna",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTGQ5djM0a3BRU1RoaUtaTlBXUEE1bXlEb0FpZjZNSnRCZVVCM09GQTRFemFpTFRnMlZiTmtyUmxnaWx0NU12SVF5VjcxQ05PQmpQMHFiY2tNNFNSNEZkV1FLYl9oT3c5N3NkMUdLZ3dDR0czSFlZenIyOTJxSDZrUDFxVDhOeWc0X3RSZGVCYjZwM3hMU3BfQ0ZDY25VMkFGQXp3RVg4cGQ5dVppMzJIMmcyT2NfcktiZ0E?oc=5",
-      "status": "RUMOR",
-      "teams": [
-        "Djurgården"
-      ],
-      "published": "2026-12-14 08:31",
-      "timestamp": 1797237118.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUDhFOVdYRjFxQmZPak5ISko3Z1JBeDd0NXpMdGw4WUZWNU4yU3BUSG85UVJpU0pfWGg0S0NnQVo0clFOdzhyV0VuX0hiS01ZOF9JWGg3SzB3bGF2ZDBzc1NmQ0FUcTV4bDJZWlNLeE91ZTBNM3ExcHJRdWxXaFV1UlNYRzlHMW9R?oc=5",
-      "source": "Expressen",
-      "title": "Så länge har de varit gamers – Steam avslöjar",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUDhFOVdYRjFxQmZPak5ISko3Z1JBeDd0NXpMdGw4WUZWNU4yU3BUSG85UVJpU0pfWGg0S0NnQVo0clFOdzhyV0VuX0hiS01ZOF9JWGg3SzB3bGF2ZDBzc1NmQ0FUcTV4bDJZWlNLeE91ZTBNM3ExcHJRdWxXaFV1UlNYRzlHMW9R?oc=5",
-      "status": "RUMOR",
-      "teams": [
-        "Allsvenskan"
-      ],
-      "published": "2026-12-14 06:02",
-      "timestamp": 1797228177.0
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA5cDVITUtLekRic2R1Y003UVZqR1BZbUdkUkQxbUV4RWI3YURsUjJFMFNnX0Y2SEwwUmdWRUhCU0ZvTURPaFZnZFdQbVMzZllnejlGZ3o1Z1EzbzA5UEY3OVdxcGxDQ0d0UlEwZ3hmU2dtOVZ3WGp6XzE4a2J1QQ?oc=5",
-      "source": "Expressen",
-      "title": "Putins karta i tv förvirrar",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA5cDVITUtLekRic2R1Y003UVZqR1BZbUdkUkQxbUV4RWI3YURsUjJFMFNnX0Y2SEwwUmdWRUhCU0ZvTURPaFZnZFdQbVMzZllnejlGZ3o1Z1EzbzA5UEY3OVdxcGxDQ0d0UlEwZ3hmU2dtOVZ3WGp6XzE4a2J1QQ?oc=5",
-      "status": "RUMOR",
-      "teams": [
-        "Allsvenskan"
-      ],
-      "published": "2026-12-13 06:25",
-      "timestamp": 1797143125.0
     }
   ]
 }
